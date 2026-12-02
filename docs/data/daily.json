@@ -1,33 +1,33 @@
 {
-  "date": "2026-12-02",
-  "generatedAt": "2026-12-01T17:25:06.639Z",
-  "engine": "FREE-RSS-RULES-1.9.3.2",
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-02T22:44:35.462Z",
+  "engine": "HYBRID-RSS-GEMINI-1.0",
   "aiEnrichment": {
-    "status": "fallback",
+    "status": "success",
     "model": "gemini-3.1-flash-lite",
-    "attempted": 10,
-    "accepted": 0,
-    "batches": 1
+    "attempted": 30,
+    "accepted": 28,
+    "batches": 3
   },
   "leads": [
     {
-      "id": "da58e5a3538d",
-      "brandName": "Meta One",
-      "companyName": "Meta One",
-      "industry": "E-Commerce / Platform",
-      "brandType": "Emerging / Social-first",
-      "thailandEvidence": "Meta One เปิดตัวในไทยแล้ว Facebook, Instagram, WhatsApp เริ่มต้น 27 บาท/เดือน อัปเกรดฟีเจอร์ AI แบบจุใจ",
-      "buyingSignal": "Thailand market entry",
-      "signalDate": "2026-09-16",
-      "whyNow": "Meta One เปิดตัวในไทยแล้ว Facebook, Instagram, WhatsApp เริ่มต้น 27 บาท/เดือน อัปเกรดฟีเจอร์ AI แบบจุใจ",
+      "id": "215a280d78f7",
+      "brandName": "Honda Avancier",
+      "companyName": "Honda Avancier",
+      "industry": "Automotive",
+      "brandType": "Established / Growing",
+      "thailandEvidence": "เปิดตัว Honda Avancier ใหม่ ในไทยที่แรกของโลก ราคา 1.889 ล้านบาท",
+      "buyingSignal": "Major product launch",
+      "signalDate": "2026-12-01",
+      "whyNow": "เปิดตัว Honda Avancier ใหม่ ในไทยที่แรกของโลก ราคา 1.889 ล้านบาท",
       "momentum": "Active",
-      "revenueMinM": 3,
-      "revenueMaxM": 6,
-      "score": 87,
+      "revenueMinM": 5,
+      "revenueMaxM": 10,
+      "score": 88,
       "scores": {
         "thailand_relevance": 18,
-        "buying_signal_strength": 20,
-        "revenue_potential": 16,
+        "buying_signal_strength": 19,
+        "revenue_potential": 18,
         "ooh_fit": 14,
         "momentum": 4,
         "timing": 10,
@@ -38,305 +38,84 @@
       "isUpdated": true,
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FZ3A4TFBGWm5Ma0U4OHkxYWtseklFT2tUamVTU3A0VmdmQ2FmSy1HMEIzY1NnTlN4ZVI4UGFoc2dYRUtGd0dlNldoY1JJMTNrb0JTeHBfOEdEYlJlVEM5d3NIZWtDNXIwUVZ4OHE2VQ?oc=5",
-          "label": "DroidSans"
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRS1ydmtETzdvRmQ2Z3c1MUphSDM0Ql9obmVYTGpIQ1pLaEJkUERPaEx2MlFkUWFSUC0wRFZ0N21KVlRIaFBtbUJGTkRDeGtwd3hTNDd1d1J3d2hkSzJKZU9PUGpZSThJZUNtVjNrS1U5SmpfbEUzcXJrTWwxWEZSb2lfSGxYNUk?oc=5",
+          "label": "BiztalkNEWS"
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5DQkx3SUJnMFEzZDR0RW1nRnEwUXlvYkktOU5IVHZTdWU2N1RxaUVCV1hUa1dWbGpGWTFwUE5GVEZMVFFBY3hlYWozX0Zadw?oc=5",
-          "label": "BT beartai"
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORFBmNVpzOWxXRXBJclNaRmc4REZXSWdBN2F1c2RBdV8xdkl4R3pMRGdmT2xpbGppU3EtNFhMNXpReUJRd2tZM05kMG9yQ0ZGUUo2alFRZ2ZhUzZiTFE1eWhhcFNsa19sOWIxY1NwblZ4VWNWNHRXTlZPZVcteTZtUU1ZRWtMM2k0Z01OU0JOMXNBYUhVeTVGbE4zUzdjU3k3OWV4Y1RJSQ?oc=5",
+          "label": "HeadLight Magazine -"
         }
-      ]
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
+        "confidence": 1,
+        "businessContext": "ฮอนด้าเปิดตัวรถยนต์รุ่นใหม่ Honda Avancier ในประเทศไทยเป็นที่แรกของโลก พร้อมเริ่มเดินสายการผลิตในประเทศ",
+        "whyNow": "การเปิดตัวรถยนต์รุ่นเรือธงใหม่ในตลาดไทยสะท้อนถึงความสำคัญของฐานการผลิตและตลาดในประเทศ",
+        "salesAngle": "แบรนด์มีแผนการสื่อสารการตลาดอย่างไรเพื่อสร้างการรับรู้สำหรับรถยนต์รุ่นเรือธงที่ผลิตในไทยรุ่นนี้",
+        "nextBestAction": "นัดหมายพูดคุยกับทีมการตลาดเพื่อสอบถามถึงกลยุทธ์การเปิดตัวและการสร้างความแตกต่างในตลาด SUV",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
     },
     {
-      "id": "c32f99a5e41e",
-      "brandName": "anitech",
-      "companyName": "anitech",
-      "industry": "E-Commerce / Platform",
-      "brandType": "Emerging / Social-first",
-      "thailandEvidence": "anitech จับมือ TikTok Shop รุกตลาดออนไลน์ ตั้งเป้า Affiliate 10,000 ราย พร้อมเปิดตัว Cat Company และ Miffy",
-      "buyingSignal": "Major product launch",
-      "signalDate": "2026-10-23",
-      "whyNow": "anitech จับมือ TikTok Shop รุกตลาดออนไลน์ ตั้งเป้า Affiliate 10,000 ราย พร้อมเปิดตัว Cat Company และ Miffy",
-      "momentum": "Active",
-      "revenueMinM": 3,
-      "revenueMaxM": 6,
-      "score": 84,
-      "scores": {
-        "thailand_relevance": 16,
-        "buying_signal_strength": 19,
-        "revenue_potential": 16,
-        "ooh_fit": 14,
-        "momentum": 4,
-        "timing": 10,
-        "evidence_quality": 5
-      },
-      "priority": "HIGH",
-      "isNew": false,
-      "isUpdated": true,
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54RmowZEE5N1ptQmpZeU9nZlJ3YVltaFlCb0hic2RRLXlPZ09lZ3Z4THNoelRRTTFjc1d4TlRFQTNUS1JVREU2RlN2UU9YaHpSZ2NFWDhmVkhQalBhRC1naXh0aEdMU091b09zUkFHUlVQNUNHbFJidmprMURSZlE?oc=5",
-          "label": "Thaimobilecenter"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4tSEMwcFlHLXlyaGtyQWphRlkyUk1IWEMwUmhqeWJYczZYVHpHVlV6aHYzazhHMFJmVVd2VjlydUkzRlhhSXV3dnBHRmtCdw?oc=5",
-          "label": "BT beartai"
-        }
-      ]
-    },
-    {
-      "id": "3b7243df4bc0",
-      "brandName": "กรุงเทพธุรกิจ. . Thaimart เปิดเกมด้วย",
-      "companyName": "กรุงเทพธุรกิจ. . Thaimart เปิดเกมด้วย",
-      "industry": "Retail / Fashion",
-      "brandType": "Emerging / Social-first",
-      "thailandEvidence": "กรุงเทพธุรกิจ. . Thaimart เปิดเกมด้วย GP 0% ชูจุดขายสินค้าของแท้ กติกาที่เป็นธรรม และบริการจากคนจริง จนร้านค้าหลายหมื่นรายเข้าร่วม พร้อมยอดดาวน์โหลดแตะหลักแสน . แต่การดึงร้านค้าเข้าสู่ระบบเป็นเพียงด่านแรก โจทย์สำคัญคือจะสร้างเหตุผลอะไรให้ผู้ซื้อเปิดแอปและกลับมาซื้อซ้ำ ท่ามกลางตลาดที่ Shopee TikTok Shop และ Lazada ครองผู้บริโภคไว้แล้ว . วันนี้ The Unlock ชวนแกะแผน Thaimart ว่าจะกลายเป็นทางรอดของร้านค้าไทย หรือจบลงเมื่อกระแสช่วงเปิดตัวเงียบลง . #Thaimart #ไทยมาร์ท #Shopee #ธุรกิจออนไลน์ #TheUnlock",
-      "buyingSignal": "Major product launch",
-      "signalDate": "2026-09-18",
-      "whyNow": "กรุงเทพธุรกิจ. . Thaimart เปิดเกมด้วย GP 0% ชูจุดขายสินค้าของแท้ กติกาที่เป็นธรรม และบริการจากคนจริง จนร้านค้าหลายหมื่นรายเข้าร่วม พร้อมยอดดาวน์โหลดแตะหลักแสน . แต่การดึงร้านค้าเข้าสู่ระบบเป็นเพียงด่านแรก โจทย์สำคัญคือจะสร้างเหตุผลอะไรให้ผู้ซื้อเปิดแอปและกลับมาซื้อซ้ำ ท่ามกลางตลาดที่ Shopee TikTok Shop และ Lazada ครองผู้บริโภคไว้แล้ว . วันนี้ The Unlock ชวนแกะแผน Thaimart ว่าจะกลายเป็นทางรอดของร้านค้าไทย หรือจบลงเมื่อกระแสช่วงเปิดตัวเงียบลง . #Thaimart #ไทยมาร์ท #Shopee #ธุรกิจออนไลน์ #TheUnlock",
-      "momentum": "Active",
-      "revenueMinM": 3,
-      "revenueMaxM": 6,
-      "score": 82,
-      "scores": {
-        "thailand_relevance": 16,
-        "buying_signal_strength": 19,
-        "revenue_potential": 16,
-        "ooh_fit": 14,
-        "momentum": 4,
-        "timing": 10,
-        "evidence_quality": 3
-      },
-      "priority": "HIGH",
-      "isNew": true,
-      "isUpdated": false,
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiqgVBVV95cUxNRG9vd21FanNhS2FBdEM3MF9BR1ZHa19uSDBmQVBSVlFtdDEyb2ppWjFCeHBsZGNXQ0ZBcms0TG5sRWZTSVBvcnJiMHRGcS1lQlVqMXBsSl9MMDFwdzZ5dFZXdHJEUjMwdU9vQW01QWFXSlJZTVB3WEpocDRTczJHZ3AzTHBqVDNubk9BSlhUQ2NTRjFmc3FnbFFZN3VWSFZZSkxtUl9KVGF0Ulh1ak42d0VyNk5LNjI4bGZ1RkNrdUU1dmFzSURLdTVYMnJsWEh2bXY0U1V1RXZPNlUtMXB5c1d6T2Jrd3BwYzFxalhHV2JYYThnZ0dMck9udjlYZGlwak80WEhIRWVXTEZxOGpoVDYxbkpwVFkxN2JMSXd5VDFKOFVXdzVTVmlJY1pRZXVMNnFMVU9UdS0zUzUxT19EUmxIcE9JajRMNHhYRzNuVElrSWM4cjFwR2JRWHNJTEgyUWxGVWc1Y2xvUERUdzRuTGVHM2l1UWh6bHZoNlpQU3lReFk5ZG5oWXFIaTE0RGI0SUZMaHlULXNoR2t0WFdiMWx3MG54dHhtM3hTWC10bXpMeERfdW42b2ZCajdVTXZyQ2lHQThuMnlLQUltUGZrOEp2YV9CNVdfWU9nS2tXaldmbTJZdnRRUktrdndJNDA0aUY4N0g0WUlIT3lkZmdSVUpGUkhPYjd2TmIwcjV1clIyVy1UQUYxckgzZVkzeXhwZXFoeGd0MjBiOUVEZG9rbEJnczFwNEZfbkhPUHJDSUFUSmwxQWJrVGF2QWx5X3NxcEZJa3o0Um1zU0wtd1F1czNTdFdYcGVUMHB6bzREYU50RXpGQXRwUXhrY1NYbTF6b291SFpLcXJhZVE2bDJCYjl2cHA0TEtiZkFjZk5NbVEzMVdsVU8tWmx3?oc=5",
-          "label": "Facebook"
-        }
-      ]
-    },
-    {
-      "id": "70f42ae5079b",
-      "brandName": "ไวท์ไลน์ แอคทิเวชัน จำกัด ผู้ให้บริการด้าน",
-      "companyName": "ไวท์ไลน์ แอคทิเวชัน จำกัด ผู้ให้บริการด้าน",
-      "industry": "E-Commerce / Platform",
-      "brandType": "Emerging / Social-first",
-      "thailandEvidence": "บริษัท ไวท์ไลน์ แอคทิเวชัน จำกัด ผู้ให้บริการด้าน O2O Marketing และ E-Commerce เปิดตัวโครงการ \"หมอลำ Creator Camp\" แคมป์ฝึกทักษะ Affiliate Marketing ครั้งแรกของไทยสำหรับวงการหมอลำ จัดขึ้นระหว่างวันที่ 31 สิงหาคม - 2 กันยายน 2569 ที่ Graph Hotel รัชดา รวมศิลปินกว่า 150 คน จาก 7 คณะหมอลำทั่วประเทศ ได้แก่ ประถมบันเทิงศิลป์ อีสานนครศิลป์ ไหทองคำ หมอลำไอดอล สาวน้อยเพชรบ้านแพง แก่นนครบันเทิงศิลป์ และโฟล์คพระนคร รัชดา รวมถึงผู้เข้าแข่งขันจากรายการบัลลังก์หมอลำ รูปแบบแคมป์จัดขึ้น 3 วัน 3 คืน ให้ศิลปินเรียนรู้ทักษะการขายของออนไลน์ จากผู้เชี่ยวชาญ อาทิ ค่าย MCN Infinite Novaa และ Shopgenix, คุณพ่อมดติ๊กต็อกผู้เชี่ยวชาญ Video Clip Content, คุณปัง รณกร และ คุณ สิงโต สถาปนิกไลฟ์ นักไลฟ์มืออาชีพที่เชี่ยวชาญ Live Content และทีมเมนเทอร์มากประสบการณ์ ▪️ \"Isan White Space\" ตลาดที่แบรนด์เข้าไม่ถึง ตามข้อมูลของบริษัท GMV จาก TikTok Shop ในตลาด E-Commerce ไทยปี 2567 ทะลุ 700,000 ล้านบาท ใหญ่เป็นอันดับ 2 ของอาเซียน และโตเกือบเท่าตัวในปี 2568 ปัจจุบันมีครีเอเตอร์ที่ขายของบนแพลตฟอร์มนี้มากกว่า 10 ล้านคน แ",
-      "buyingSignal": "Major product launch",
-      "signalDate": "2026-09-07",
-      "whyNow": "บริษัท ไวท์ไลน์ แอคทิเวชัน จำกัด ผู้ให้บริการด้าน O2O Marketing และ E-Commerce เปิดตัวโครงการ \"หมอลำ Creator Camp\" แคมป์ฝึกทักษะ Affiliate Marketing ครั้งแรกของไทยสำหรับวงการหมอลำ จัดขึ้นระหว่างวันที่ 31 สิงหาคม - 2 กันยายน 2569 ที่ Graph Hotel รัชดา รวมศิลปินกว่า 150 คน จาก 7 คณะหมอลำทั่วประเทศ ได้แก่ ประถมบันเทิงศิลป์ อีสานนครศิลป์ ไหทองคำ หมอลำไอดอล สาวน้อยเพชรบ้านแพง แก่นนครบันเทิงศิลป์ และโฟล์คพระนคร รัชดา รวมถึงผู้เข้าแข่งขันจากรายการบัลลังก์หมอลำ รูปแบบแคมป์จัดขึ้น 3 วัน 3 คืน ให้ศิลปินเรียนรู้ทักษะการขายของออนไลน์ จากผู้เชี่ยวชาญ อาทิ ค่าย MCN Infinite Novaa และ Shopgenix, คุณพ่อมดติ๊กต็อกผู้เชี่ยวชาญ Video Clip Content, คุณปัง รณกร และ คุณ สิงโต สถาปนิกไลฟ์ นักไลฟ์มืออาชีพที่เชี่ยวชาญ Live Content และทีมเมนเทอร์มากประสบการณ์ ▪️ \"Isan White Space\" ตลาดที่แบรนด์เข้าไม่ถึง ตามข้อมูลของบริษัท GMV จาก TikTok Shop ในตลาด E-Commerce ไทยปี 2567 ทะลุ 700,000 ล้านบาท ใหญ่เป็นอันดับ 2 ของอาเซียน และโตเกือบเท่าตัวในปี 2568 ปัจจุบันมีครีเอเตอร์ที่ขายของบนแพลตฟอร์มนี้มากกว่า 10 ล้านคน แ",
-      "momentum": "Active",
-      "revenueMinM": 3,
-      "revenueMaxM": 6,
-      "score": 82,
-      "scores": {
-        "thailand_relevance": 16,
-        "buying_signal_strength": 19,
-        "revenue_potential": 16,
-        "ooh_fit": 14,
-        "momentum": 4,
-        "timing": 10,
-        "evidence_quality": 3
-      },
-      "priority": "HIGH",
-      "isNew": false,
-      "isUpdated": true,
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMi5AVBVV95cUxQNW5BQWw0a2VDQkhVV2c5Wld6ZU14dzRkMGlhQ3RLTkZCVDFEWDZIR0F3cXd3N0VKU1JIbW9qNzRoYlkyMVpNTjU4MUpoMl8xU2FDZU1NUm1DSm5mQWpETEhjUTBOekllNVB4RDhPQi1ESkd4QlpoektkdFF1VTZWTzdIUmNNU2x2NkF2TUNxYVN4TGI4dWQ2azJfajZWNmwzTU9HOEdQajctdGxLWGhoX3QtWmhVNEMyTXJpUWt4ME5lQmYxQWFGZWlxd0syQW5VNjJManNmZnFQR2JpdnpOQ09KYlFTa1Z0d3FaOXlMU2VoN3B5NjNxblplNXZYOVZzMUlrSnZhdFUzaVNvdjlubDRMM1lEMmNSNV9mM181V3o5TGFjd3lDcnV4VGk5WTJSdzFYMFJqTTJsZzVLZThjMEZyM1NieG9qRWZja3VZLWJ2Tzd3QWZ4UmFsSGRpOUtGVnRWUHoyd05uUnkzVzNsX0owSjB3T1hGcEFYN3JxTW9jUUZyY2U5SVo5b3FOdUI0RDM0T2pOLWdqbk8wR2pMMjk4T1A1X245SXo1TjNpejRoNEJxQmM1dnpwSDVJOTBzeldLenN3ZTIwRFk0elRKSDNoUmh6TnN2azRDbldTc1BzSWRfeUVnaHlDeGpyWDFRbXdFenFvbHhyMXVlODY1NzR4LW4yNV93RWxfbTNjaHFxN3RMYmVkd0xGeUZHX0VvbTVnYW51dDNCZk83TFdLT1hYVFZFRkhpUlA5RFJqMk1ZcmdjOF9ZZndaU1VMUHdzcFV6SFo4SFRBR3R3WGRYRU9maV9aSWNROENCUk5zdkQ3amlxckluZDY3UE5seTh3c1pXQ0VLTGkzTGNPQWo3Ui1IUndqSGFmUUI5eVZ0MDFnSHE4Rlo3YmhmTEw3Y2plTFRYR0dMN1ludlQwcjE1UXdZUUc1TEtDQmJIbFBpc3N5V1dyM1E1TUJkNXdpMWJjbnBTag?oc=5",
-          "label": "Facebook"
-        }
-      ]
-    },
-    {
-      "id": "aabc319a0bf8",
-      "brandName": "YONNY",
-      "companyName": "YONNY",
-      "industry": "Food / QSR",
+      "id": "315926cf9bb2",
+      "brandName": "CRC",
+      "companyName": "CRC",
+      "industry": "Banking / Finance",
       "brandType": "Established / Growing",
-      "thailandEvidence": "'YONNY' ยก 'ไทย-มาเลเซีย' ขุมทรัพย์ร้านอาหารจีนในต่างแดน ปักหมุดสาขาครบ 100",
+      "thailandEvidence": "Earnings Call : CRC กางแผนปี 70 ลุยเปิดสาขาใหม่ไทย-เวียดนาม ลั่น Q4 ไฮซีซั่น คาดปีนี้ GP Margin เพิ่ม 0.7%",
       "buyingSignal": "Expansion / new branches",
-      "signalDate": "2026-11-22",
-      "whyNow": "'YONNY' ยก 'ไทย-มาเลเซีย' ขุมทรัพย์ร้านอาหารจีนในต่างแดน ปักหมุดสาขาครบ 100",
-      "momentum": "Exploding",
-      "revenueMinM": 3,
-      "revenueMaxM": 6,
-      "score": 81,
+      "signalDate": "2026-11-12",
+      "whyNow": "Earnings Call : CRC กางแผนปี 70 ลุยเปิดสาขาใหม่ไทย-เวียดนาม ลั่น Q4 ไฮซีซั่น คาดปีนี้ GP Margin เพิ่ม 0.7%",
+      "momentum": "Rising",
+      "revenueMinM": 5,
+      "revenueMaxM": 10,
+      "score": 87,
       "scores": {
         "thailand_relevance": 18,
         "buying_signal_strength": 18,
-        "revenue_potential": 16,
+        "revenue_potential": 18,
         "ooh_fit": 14,
-        "momentum": 10,
-        "timing": 10,
-        "evidence_quality": 5
-      },
-      "priority": "HIGH",
-      "isNew": false,
-      "isUpdated": false,
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvQmlHc3NNbENCdERhM2dPcGpqYm9kMXhNci0tOW1FMTk2SUwzZFlOWGl1ZlBlX1BuRDJubXhsT3lEcm5ocHpwMmZlMXpnWDlSbkNFQU5VYXEzLU0?oc=5",
-          "label": "bangkokbiznews"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mUlFfWXlZRmU4LVNocG4xRUpBREE0VzAyMndjMzRhTm1rczlxWDhfZXNFQTE3d3BfRGwyWl9WakxfSzF2SjdhWEE4a0NVZ0V6SWRN?oc=5",
-          "label": "Positioningmag"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYd084U01URFpDZkJPV19WMVJYVzlPTl9jQ3hQZ2pOeTVhU3ZPOGFUQ1hZSmFYVjQzTTAyRlJfUW9rakVoTzBfa2hwYko4WkpQamVIYzFkeFdPR2lEZnRZb2lDV3RMTjZqdFI0ZjNYdTU?oc=5",
-          "label": "Brand Buffet"
-        }
-      ]
-    },
-    {
-      "id": "5b0f15647a59",
-      "brandName": "Vivienne Westwood",
-      "companyName": "Vivienne Westwood",
-      "industry": "Retail / Fashion",
-      "brandType": "Established / Growing",
-      "thailandEvidence": "หลังผ่านการจัดแสดงที่ นิวซีแลนด์ เซี่ยงไฮ้ เฉิงตู และมาเก๊า นิทรรศการ 'Vivienne Westwood & Jewellery' เปิดตัวครั้งแรกในประเทศไทย ที่เซ็นทรัลชิดลม พร้อมรวบรวมผลงานกว่า 600 ชิ้นจากคลังสะสมของแบรนด์ตลอด 4 ทศวรรษ Vivienne Westwood เป็นชื่อที่คนในวงการแฟชั่นรู้จักกันดีใ",
-      "buyingSignal": "Major product launch",
-      "signalDate": "2026-10-20",
-      "whyNow": "หลังผ่านการจัดแสดงที่ นิวซีแลนด์ เซี่ยงไฮ้ เฉิงตู และมาเก๊า นิทรรศการ 'Vivienne Westwood & Jewellery' เปิดตัวครั้งแรกในประเทศไทย ที่เซ็นทรัลชิดลม พร้อมรวบรวมผลงานกว่า 600 ชิ้นจากคลังสะสมของแบรนด์ตลอด 4 ทศวรรษ Vivienne Westwood เป็นชื่อที่คนในวงการแฟชั่นรู้จักกันดีใ",
-      "momentum": "Active",
-      "revenueMinM": 3,
-      "revenueMaxM": 6,
-      "score": 80,
-      "scores": {
-        "thailand_relevance": 14,
-        "buying_signal_strength": 19,
-        "revenue_potential": 16,
-        "ooh_fit": 14,
-        "momentum": 4,
-        "timing": 10,
-        "evidence_quality": 3
-      },
-      "priority": "HIGH",
-      "isNew": false,
-      "isUpdated": true,
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMihgdBVV95cUxPWVE0TThncDJueDNYelNDbEtDLTJwa2FlTHUwaENzTm42RGtiT3l2ZWw1ZjdnampmUmxuTEI2QWhqaTFiZ2dXV0tTQkZLNXhWVE1WYkdISTFaOXB0OXBEQTgzZ0l1RU8xdU1nM1NCZFR4c05nV3BwNXc0c2NhQnBKZzBsQ01LalVCdm1RTWRfa3JKVU9sZG9xMXlZR3hjVFdZNEtSc2tvQnI0aG9DcDhfV01aZWNJMWFGcjY0MUxfMlNlcFZTcHhRbnAwbDFzTlh0OHIzWGVoeWdUYTlkZXkzd3o3R05PSXZuYXM2NnlSWThNV0RwX2ZOelJ5bTJrdXdLVDF6NnpBSjVaQ2NUWGtfNkUwSEJfdEViUHk5SXhsZ0dURGVTYk8yNm90dlZ0MGJZNTFJSnpkTHhLRXFuYXlRZkRqb0JCRXRVS3BVbmREMk1ZbDMtUTE3NGZiaVA5b0ViS0xfQlZ4THVmMnhFQUtZNC03NG1FVEk1VzQ2Q21iWndMcjAtVE5yRnlkNUp2MXlOcmlQN1VWVzNhODM5UTJvVmlnS3lCaWx1MHBGc0phVkdQRjlrT2RQZzFYZnZwdnd0U3BxZENSN2RpV2paMmlqMUc0Tk5DR2syRDd1c1VYTkk0OGdURFczZkZmNTkyX3VjSU9JUkpSMXZRQjhBbGNCM2RiMWVTaGdxa25QbUNiTl9tX3ZBMVZoQjl2UUJBdldGSVBNb084UFkybUJfNVpqbDJ1bGl3Nm5Gd3NRSEt3NWxaYVloV1BLR2JBQjJjelI5cUc0OHN0Z1FMbi1LMGRnay1aQzZfdk84T2pwQW92TlJWQWNfN011M0V6b3prc3V6ZjVPTjRqTERDS1ZsT1BWaFlKaGV1SC04YVpCbUNtUUVrY1NJQTJuYi1vOWZhMHp3UC1GOWdkdFhJMEMycTM3WXpOX19sXzJTcFJ2dWktV042Sm56Z0pVTXJrQkdTOWNlTE9tdGJZbk45RFlyOWRVN1lpdFVBWl9Sb19WWU45RzlSdy1kSm5CRVNwSVQtMDFLMHJEY0xJMGo4Q1N2U1VXeVp0VTVUeVBGQ1FQemVEc3RwQzh3czBYSGdGMEJXNTFSR1IzeUMtMmpxcHZsSHRzSlZ4S0lrTndGUFdKajltSzl0ZFpIcnNMUkVmUzZxbWp0SHZiVHhaS01MeTI3LWNIblJPMWYxQQ?oc=5",
-          "label": "Facebook"
-        }
-      ]
-    },
-    {
-      "id": "171520c9c926",
-      "brandName": "ส้ม",
-      "companyName": "ส้ม",
-      "industry": "Food / QSR",
-      "brandType": "Established / Growing",
-      "thailandEvidence": "“ส้ม – อาทิตยา จีวะสุวรรณ” นักธุรกิจหญิงไทย เปิดตัว “BANON Thai” ณ Kew Gardens กรุงลอนดอน ชูอาหารไทยรสจัดจ้าน เครื่องแกงทำเอง ถ่ายทอดรสมือคุณยายจากนนทบุรีสู่ระดับสากล",
-      "buyingSignal": "Major product launch",
-      "signalDate": "2026-10-20",
-      "whyNow": "“ส้ม – อาทิตยา จีวะสุวรรณ” นักธุรกิจหญิงไทย เปิดตัว “BANON Thai” ณ Kew Gardens กรุงลอนดอน ชูอาหารไทยรสจัดจ้าน เครื่องแกงทำเอง ถ่ายทอดรสมือคุณยายจากนนทบุรีสู่ระดับสากล",
-      "momentum": "Active",
-      "revenueMinM": 3,
-      "revenueMaxM": 6,
-      "score": 80,
-      "scores": {
-        "thailand_relevance": 14,
-        "buying_signal_strength": 19,
-        "revenue_potential": 16,
-        "ooh_fit": 14,
-        "momentum": 4,
-        "timing": 10,
-        "evidence_quality": 3
-      },
-      "priority": "HIGH",
-      "isNew": true,
-      "isUpdated": false,
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83dFc5NmJ4UGY4M3BYN2t0Z3ljbDgwMXYyOFNISUl2cmxrSVMtdFctWmNMV2szRmNWX2pFVEJWcVhzcFMxcHpOZjVpNHBUMGZOOFhOTDB4SFZnYkJkaWxEcm50SC1EbUE?oc=5",
-          "label": "ผู้จัดการออนไลน์"
-        }
-      ]
-    },
-    {
-      "id": "d1c48426c0f6",
-      "brandName": "Calbee",
-      "companyName": "Calbee",
-      "industry": "Food / QSR",
-      "brandType": "Established / Growing",
-      "thailandEvidence": "Calbee เตรียมเปิดตัว POP LAYERS ในประเทศไทย กลยุทธ์การสร้างแบรนด์ใหม่ สำหรับธุรกิจขนมในเอเชียและโอเชียเนีย",
-      "buyingSignal": "Major product launch",
-      "signalDate": "2026-10-06",
-      "whyNow": "Calbee เตรียมเปิดตัว POP LAYERS ในประเทศไทย กลยุทธ์การสร้างแบรนด์ใหม่ สำหรับธุรกิจขนมในเอเชียและโอเชียเนีย",
-      "momentum": "Active",
-      "revenueMinM": 3,
-      "revenueMaxM": 6,
-      "score": 80,
-      "scores": {
-        "thailand_relevance": 14,
-        "buying_signal_strength": 19,
-        "revenue_potential": 16,
-        "ooh_fit": 14,
-        "momentum": 4,
-        "timing": 10,
-        "evidence_quality": 3
-      },
-      "priority": "HIGH",
-      "isNew": true,
-      "isUpdated": false,
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNal9ReUp3Z0oxb0FsU2tRNkYzMkNpRVFkX1Vvb3NIRV9fVnR6OHBqYU1YWEg4YlNCbXpZbURsYzljSUJYQU5CaERySFV4MF9PR191TURac0JaVlVsNHBZd290cnVIX3ZoVlpmRVB0WGdUYlNhQktJZFdmNnRrNjJ1U2hFaEd5TnBRX3c?oc=5",
-          "label": "PR Newswire"
-        }
-      ]
-    },
-    {
-      "id": "19ef9f1b23fe",
-      "brandName": "KANEKO HANNOSUKE",
-      "companyName": "KANEKO HANNOSUKE",
-      "industry": "Consumer / Other",
-      "brandType": "Established / Growing",
-      "thailandEvidence": "“KANEKO HANNOSUKE” ปักหมุดสาขาใหม่ “เซ็นทรัล นอร์ทวิลล์” เปิดสาขาที่ 4 ในไทย พร้อมปรับโฉมแบรนด์ใหม่ เพิ่มเมนูใหม่กว่า 10 รายการ [PR]",
-      "buyingSignal": "Major product launch",
-      "signalDate": "2026-09-15",
-      "whyNow": "“KANEKO HANNOSUKE” ปักหมุดสาขาใหม่ “เซ็นทรัล นอร์ทวิลล์” เปิดสาขาที่ 4 ในไทย พร้อมปรับโฉมแบรนด์ใหม่ เพิ่มเมนูใหม่กว่า 10 รายการ [PR]",
-      "momentum": "Rising",
-      "revenueMinM": 1.5,
-      "revenueMaxM": 4,
-      "score": 79,
-      "scores": {
-        "thailand_relevance": 18,
-        "buying_signal_strength": 19,
-        "revenue_potential": 13,
-        "ooh_fit": 10,
         "momentum": 6,
         "timing": 10,
         "evidence_quality": 3
       },
-      "priority": "HIGH",
+      "priority": "HOT",
       "isNew": false,
       "isUpdated": true,
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORFc1NTRRTmVXTmVPak90RDNyQUQtZUJ1d2d3R2hfclFSV1NUX0pMaF8yZ0poNUlkb056c0pJdFNiN3lVMGFnaGh5ZWJQWkJ6Ukw4UXdvS2E1aFRPTEN0MXMyV3EzN1Y0OFFuYjJJN2xXV0w0SjJUSnBNblVQRF9kSXZWMA?oc=5",
-          "label": "Brand Buffet"
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9EUDdkTzdtM1dTUV9rbE9HZG5ucElETEdFQWdvNnNYQjNVUFZrdGMwOXpzNU1jSTZqNU1JYzNFRkk3X0FlV19ZOXhqYlV3U3U4Mkhoa045M0NPbGJJVDVodmpB?oc=5",
+          "label": "efin.finance"
         }
-      ]
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
+        "confidence": 0.9,
+        "businessContext": "CRC ประกาศแผนธุรกิจปี 2570 มุ่งเน้นการขยายสาขาใหม่ทั้งในไทยและเวียดนาม",
+        "whyNow": "บริษัทกำลังวางแผนกลยุทธ์การเติบโตระยะยาวและเพิ่มประสิทธิภาพกำไร",
+        "salesAngle": "การขยายสาขาใหม่ในปี 2570 จะส่งผลต่อการปรับเปลี่ยนกลยุทธ์การตลาดในแต่ละพื้นที่อย่างไร",
+        "nextBestAction": "นัดพบกับฝ่ายวางแผนกลยุทธ์เพื่อสอบถามถึงทิศทางการขยายสาขา",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
     },
     {
-      "id": "7082ceb3393f",
-      "brandName": "กลุ่มธนบุรี",
-      "companyName": "กลุ่มธนบุรี",
+      "id": "0da39350a99e",
+      "brandName": "นิสสัน",
+      "companyName": "นิสสัน",
       "industry": "Automotive",
       "brandType": "Established / Growing",
-      "thailandEvidence": "กลุ่มธนบุรี คว้าสิทธิ์ผู้แทนจำหน่าย smart อย่างเป็นทางการ เตรียมเปิดตัว EV พรีเมียม 3 รุ่นรวดในไทย",
+      "thailandEvidence": "นิสสัน เปิดตัว “ELGRAND e-POWER ใหม่” ครั้งแรกในไทย ประเดิมเวที Motor Expo 2026 ราคาเริ่ม 2.989 ล้านบาท",
       "buyingSignal": "Major product launch",
-      "signalDate": "2026-10-05",
-      "whyNow": "กลุ่มธนบุรี คว้าสิทธิ์ผู้แทนจำหน่าย smart อย่างเป็นทางการ เตรียมเปิดตัว EV พรีเมียม 3 รุ่นรวดในไทย",
+      "signalDate": "2026-12-01",
+      "whyNow": "นิสสัน เปิดตัว “ELGRAND e-POWER ใหม่” ครั้งแรกในไทย ประเดิมเวที Motor Expo 2026 ราคาเริ่ม 2.989 ล้านบาท",
       "momentum": "Active",
       "revenueMinM": 5,
       "revenueMaxM": 10,
-      "score": 78,
+      "score": 86,
       "scores": {
         "thailand_relevance": 18,
         "buying_signal_strength": 19,
@@ -344,21 +123,245 @@
         "ooh_fit": 14,
         "momentum": 4,
         "timing": 10,
+        "evidence_quality": 3
+      },
+      "priority": "HOT",
+      "isNew": true,
+      "isUpdated": false,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNXI2Z1ZYVUxJV0xMc0NkS0l4Um84YmwybHRkLUFPTUx0cUV3WHlzZVc0bzBDN1NtYld3WEphcy1WcWdnYTlKU19STWxkcjZWRjByNWNZczR4cWplcDh4Y0FWdTRVQ1A2cTZ2V0doMnJsUWtTQXpoSVAzUU55ek9RYWdyMjNwekRQWTUtcjZHbzVaYzZHWHFULUFCUFNSc0ctSjgyRA?oc=5",
+          "label": "BiztalkNEWS"
+        }
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
+        "confidence": 1,
+        "businessContext": "นิสสันเปิดตัวรถยนต์รุ่น ELGRAND e-POWER ใหม่ ครั้งแรกในไทยภายในงาน Motor Expo 2026",
+        "whyNow": "การเปิดตัวในงานแสดงรถยนต์ระดับประเทศเป็นช่วงเวลาสำคัญในการกระตุ้นยอดขายและสร้างภาพลักษณ์แบรนด์",
+        "salesAngle": "นิสสันมีแนวทางในการสื่อสารจุดเด่นของเทคโนโลยี e-POWER ในรถยนต์รุ่นใหม่นี้อย่างไรให้เข้าถึงกลุ่มเป้าหมายในไทย",
+        "nextBestAction": "ติดต่อทีมบริหารแบรนด์เพื่อสอบถามถึงแผนการทำกิจกรรมส่งเสริมการขายหลังจบงาน Motor Expo",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
+    },
+    {
+      "id": "a9af3ccc97d2",
+      "brandName": "GAC Thailand",
+      "companyName": "GAC Thailand",
+      "industry": "Automotive",
+      "brandType": "Established / Growing",
+      "thailandEvidence": "GAC Thailand เปิดตัว GAC AION i60 ราคาเริ่มต้น 929,900 บาท พร้อมกลยุทธ์ Thailand Action 2.0 ในงาน Motor Expo 2026",
+      "buyingSignal": "Major product launch",
+      "signalDate": "2026-12-01",
+      "whyNow": "GAC Thailand เปิดตัว GAC AION i60 ราคาเริ่มต้น 929,900 บาท พร้อมกลยุทธ์ Thailand Action 2.0 ในงาน Motor Expo 2026",
+      "momentum": "Active",
+      "revenueMinM": 5,
+      "revenueMaxM": 10,
+      "score": 82,
+      "scores": {
+        "thailand_relevance": 14,
+        "buying_signal_strength": 19,
+        "revenue_potential": 18,
+        "ooh_fit": 14,
+        "momentum": 4,
+        "timing": 10,
+        "evidence_quality": 3
+      },
+      "priority": "HIGH",
+      "isNew": true,
+      "isUpdated": false,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSUFlRzFCNlFqckl3dEYyMEtCSFBnbEdGdFdtSVUyNVlad1JPVnZXVXp1VDdwTEZ5UTBVUkhHVWMybjN5Y0EtcGlVekNLWG9LMnBsMGd1Ukt2MHN1YkxKVEF4WWdNSnVkanNzWmFlTEJGOTJWR2JLMG9ZWUVpMHFQSTIzeG9pMVI2QlZveS1VN1RoT3lfNGF4Um1wWlprRTZRRHc?oc=5",
+          "label": "Autostation.com"
+        }
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
+        "confidence": 1,
+        "businessContext": "GAC Thailand เปิดตัวรถยนต์รุ่น GAC AION i60 พร้อมประกาศกลยุทธ์ Thailand Action 2.0 ในงาน Motor Expo 2026",
+        "whyNow": "การประกาศกลยุทธ์ใหม่พร้อมเปิดตัวสินค้าแสดงถึงความมุ่งมั่นในการขยายธุรกิจในไทยอย่างจริงจัง",
+        "salesAngle": "กลยุทธ์ Thailand Action 2.0 มีเป้าหมายหลักในการสร้างการเติบโตในตลาดไทยอย่างไร",
+        "nextBestAction": "ติดต่อทีมกลยุทธ์เพื่อสอบถามถึงรายละเอียดและทิศทางของแผนการดำเนินงานในไทย",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
+    },
+    {
+      "id": "38a007151abe",
+      "brandName": "Product",
+      "companyName": "Product",
+      "industry": "E-Commerce / Platform",
+      "brandType": "Established / Growing",
+      "thailandEvidence": "เปิดตัว Product (RED) สินค้าใหม่ 5 รายการ Apple Watch, AirPods, AirTag และ HomePod พร้อมราคาไทย",
+      "buyingSignal": "Major product launch",
+      "signalDate": "2026-12-01",
+      "whyNow": "เปิดตัว Product (RED) สินค้าใหม่ 5 รายการ Apple Watch, AirPods, AirTag และ HomePod พร้อมราคาไทย",
+      "momentum": "Active",
+      "revenueMinM": 3,
+      "revenueMaxM": 6,
+      "score": 80,
+      "scores": {
+        "thailand_relevance": 14,
+        "buying_signal_strength": 19,
+        "revenue_potential": 16,
+        "ooh_fit": 14,
+        "momentum": 4,
+        "timing": 10,
+        "evidence_quality": 3
+      },
+      "priority": "HIGH",
+      "isNew": true,
+      "isUpdated": false,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBNQW1wZ21VZVNjRVR6N09UQ3dxOUNwSG5QTjZxbWZGWWFJeUZqTEkwME4xRDdYc3U4NVQwb1Npanlpc2xyTTZnMDdkWFBfZWNSOE5NLWxUejVHd2tMcjN6ZUw0eUZHcXV0U3lCQmFDOU42dw?oc=5",
+          "label": "DroidSans"
+        }
+      ]
+    },
+    {
+      "id": "7c12b03f7852",
+      "brandName": "ปลา iberry’ เปิดใหม่อีกแล้ว",
+      "companyName": "ปลา iberry’ เปิดใหม่อีกแล้ว",
+      "industry": "Food / QSR",
+      "brandType": "Established / Growing",
+      "thailandEvidence": "‘ปลา iberry’ เปิดใหม่อีกแล้ว! ขายอาหารไทย ชื่อ ‘เบญจมิน’ ชูอาหารฝีมือคุณยายจากเชฟเบนซ์ สาขาแรกแถวทองหล่อ เปิด 21 ตุลาคมนี้ . ไปต่อกับแบรนด์ที่ 24! “ปลา iberry” ผงาดแบรนด์ใหม่ชื่อ “เบญจมิน” จับมือกับ “เชฟเบนซ์-อัครเดช” เจ้าของร้าน “Seasoning 36” ขายอาหารไทยฝีมือคุณยาย-พบเห็นได้ไม่บ่อย ประเดิมสาขาแรก “มาร์เก็ตเพลส ทองหล่อ” วันที่ 21 ตุลาคมนี้ . เพิ่งเปิดตัว “มามามองน์” (MAMAMÁNN) แบรนด์ขนมหวานที่มีทอฟฟี่เค้กเป็นตัวชูโรงได้ไม่นาน ล่าสุด “ปลา-อัจฉรา บุรารักษ์” หรือ “ปลา iberry” เปิดตัวแบรนด์ใหม่อีก โดยจะถือเป็นแบรนด์ลำดับที่ 24 ในกรุ๊ปแล้ว ครั้งนี้เป็นอาหารคาวตำรับไทยที่ร่วมมือกับ “เชฟเบนซ์-อัครเดช เตชะเกสรี” เจ้าของร้าน Seasoning 36 นำเสนออาหารไทยในชื่อร้าน “เบญจมิน” (BENJAMIN) . แนวคิดการทำร้าน “เบญจมิน” มีจุดเริ่มต้นจากอาหารฝีมือคุณยายของเชฟเบนซ์ที่คุ้นเคยมาตั้งแต่วัยเด็ก ผสมผสานกับประสบการณ์การทำอาหารของเชฟเอง ซึ่งเมนูที่ดึงมารังสรรค์ภายในร้านจะเป็นเมนูอาหารไทยที่พบเห็นได้ไม่บ่อยนัก บวกกับมีการหยิบเมนูมาพัฒนาผ่านการเลือกวัตถุดิบและเทคนิคการปรุงต่อ เพื่อถ่ายทอดรสชาติอาหารไทยในแบบฉบับรสม",
+      "buyingSignal": "Major product launch",
+      "signalDate": "2026-10-18",
+      "whyNow": "‘ปลา iberry’ เปิดใหม่อีกแล้ว! ขายอาหารไทย ชื่อ ‘เบญจมิน’ ชูอาหารฝีมือคุณยายจากเชฟเบนซ์ สาขาแรกแถวทองหล่อ เปิด 21 ตุลาคมนี้ . ไปต่อกับแบรนด์ที่ 24! “ปลา iberry” ผงาดแบรนด์ใหม่ชื่อ “เบญจมิน” จับมือกับ “เชฟเบนซ์-อัครเดช” เจ้าของร้าน “Seasoning 36” ขายอาหารไทยฝีมือคุณยาย-พบเห็นได้ไม่บ่อย ประเดิมสาขาแรก “มาร์เก็ตเพลส ทองหล่อ” วันที่ 21 ตุลาคมนี้ . เพิ่งเปิดตัว “มามามองน์” (MAMAMÁNN) แบรนด์ขนมหวานที่มีทอฟฟี่เค้กเป็นตัวชูโรงได้ไม่นาน ล่าสุด “ปลา-อัจฉรา บุรารักษ์” หรือ “ปลา iberry” เปิดตัวแบรนด์ใหม่อีก โดยจะถือเป็นแบรนด์ลำดับที่ 24 ในกรุ๊ปแล้ว ครั้งนี้เป็นอาหารคาวตำรับไทยที่ร่วมมือกับ “เชฟเบนซ์-อัครเดช เตชะเกสรี” เจ้าของร้าน Seasoning 36 นำเสนออาหารไทยในชื่อร้าน “เบญจมิน” (BENJAMIN) . แนวคิดการทำร้าน “เบญจมิน” มีจุดเริ่มต้นจากอาหารฝีมือคุณยายของเชฟเบนซ์ที่คุ้นเคยมาตั้งแต่วัยเด็ก ผสมผสานกับประสบการณ์การทำอาหารของเชฟเอง ซึ่งเมนูที่ดึงมารังสรรค์ภายในร้านจะเป็นเมนูอาหารไทยที่พบเห็นได้ไม่บ่อยนัก บวกกับมีการหยิบเมนูมาพัฒนาผ่านการเลือกวัตถุดิบและเทคนิคการปรุงต่อ เพื่อถ่ายทอดรสชาติอาหารไทยในแบบฉบับรสม",
+      "momentum": "Active",
+      "revenueMinM": 3,
+      "revenueMaxM": 6,
+      "score": 80,
+      "scores": {
+        "thailand_relevance": 14,
+        "buying_signal_strength": 19,
+        "revenue_potential": 16,
+        "ooh_fit": 14,
+        "momentum": 4,
+        "timing": 10,
+        "evidence_quality": 3
+      },
+      "priority": "HIGH",
+      "isNew": true,
+      "isUpdated": false,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMisgdBVV95cUxPcW5nYWFiakxEVkw0a0pJalI0RFBBSGRjaXNfUU5fd1U3RkEyOEFabFBzcVVPOS1BNEE2bmkyd2ZhM2h6b0hFcTVrdkhHLXBSTVo4OXJ6WmZldXpLVFVkWUk5RmEzS1BjRVFFazltYmt1SkpmYTdXamRlT3F6Z29FemtmRFZoZFliWERKd1VlSnRfSU9ocExhWWJObEZnWERFSlpERDlaWWI2WHNHaURfMWc0Q0pYanhwbTRuOUZUS0FCdjhJRUZQLUlyQ3pBell3MFhVWTZoT3IzSWU4QnZtX0JkTUpGSU5TZTI1UGlWblRkNzVuRFJVOXRDTFFieWhCMnYtVmNhZzN6MDM2UUJTMlMwRDNWeHNzMGMzSS01OUxYQnJVWmZzMkhmeGxMT2pGVHNQV2FkbW92WHM3akxhb1FDVWE1cVdfQWdIQUlkcTRfR185WkIwSGZZNmpMYmxpM3RMdS1XY3VkM2JKT2pSYUNvY01MSWF5ekVfNVFKWE9MeGRuZlZMRERpMzV1LUt5QkJfNURvT1dGUjR0VjNpdk0tTUg5OUJBVGRPZFVxRkJCbE5KcFZ2ZjJwamsxWXZzSm5hMmZ5d0tPREtFUW1IcUpWeFE5RTA3ZHdnWUJEX2lncUZDZ19mQWpLUXJfMDRJLUQ4UU82eUFpUFh2bngzcU56VWtKZENPcVpZS2JQSGZfNy1QWEh3S1dJbWZzUExSdldHRWtwdF9zVXF0SlI2elc3M040clJrX1RPcjJ0ZWRXU2hJOXZkRkE2eDNQSXZfQjJDZWEtVUpCRjQyOXVCRmFneGhkOThyUlE3Wm9ZNHJTS2g5V19raGk3b1ZiWld1ZnBKa2IxdVlINkczbHk2RFFIYWt3REVBMXBqT2hSck4zdUhTaWQ0OHlKQkkxVEhpbjRXenk5dmpyNGxITTRRdFJrcWdfaTctSE9VVHFVdURSd1hKRUcxZVZvWkRmTXotOXRRR3luQ0ljY01KYlc0aFA0eVJwYm1wTTl3Ry1hMXh5ZlNQN2c5a2tMOFlzcmlHcjh6Rzl6RUxmWDE4bHlIRjZ2Wk9XOG5RU2tId19PdXVyRldEYU52R1Nhejdmb1c2R0szV0w3QXpaOW5RVFo0NWpuNzl3NnpZdXh5ZkxZeElKcDRqM2FlNGdvTEFzNWJHRURBTmNlSjNqMXA3ZlhYNXAyNHRjVkhDa3phNjZBTmxSMEh3MGxYZGhUMlBrbEFNYjZLSXoyaFliTFEwby10UTB3?oc=5",
+          "label": "Facebook"
+        }
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
+        "confidence": 1,
+        "businessContext": "ปลา iberry เปิดตัวแบรนด์ร้านอาหารใหม่ชื่อ เบญจมิน สาขาแรกที่มาร์เก็ตเพลส ทองหล่อ",
+        "whyNow": "การขยายพอร์ตโฟลิโอแบรนด์ร้านอาหารอย่างต่อเนื่องแสดงถึงความแข็งแกร่งของกลุ่มธุรกิจ",
+        "salesAngle": "แบรนด์มีแนวทางในการสร้างความแตกต่างให้กับแบรนด์ใหม่นี้ในตลาดร้านอาหารไทยที่มีการแข่งขันสูงอย่างไร",
+        "nextBestAction": "ติดต่อทีมบริหารแบรนด์เพื่อสอบถามถึงแผนการขยายสาขาของแบรนด์ใหม่",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
+    },
+    {
+      "id": "19ef9f1b23fe",
+      "brandName": "KANEKO HANNOSUKE",
+      "companyName": "KANEKO HANNOSUKE",
+      "industry": "Consumer / Other",
+      "brandType": "Established / Growing",
+      "thailandEvidence": "“KANEKO HANNOSUKE” ปักหมุดสาขาใหม่ “เซ็นทรัล นอร์ทวิลล์” เปิดสาขาที่ 4 ในไทย พร้อมปรับโฉมแบรนด์ใหม่ เพิ่มเมนูใหม่กว่า 10 รายการ",
+      "buyingSignal": "Expansion / new branches",
+      "signalDate": "2026-09-15",
+      "whyNow": "“KANEKO HANNOSUKE” ปักหมุดสาขาใหม่ “เซ็นทรัล นอร์ทวิลล์” เปิดสาขาที่ 4 ในไทย พร้อมปรับโฉมแบรนด์ใหม่ เพิ่มเมนูใหม่กว่า 10 รายการ",
+      "momentum": "Rising",
+      "revenueMinM": 1.5,
+      "revenueMaxM": 4,
+      "score": 80,
+      "scores": {
+        "thailand_relevance": 18,
+        "buying_signal_strength": 18,
+        "revenue_potential": 13,
+        "ooh_fit": 10,
+        "momentum": 6,
+        "timing": 10,
         "evidence_quality": 5
       },
       "priority": "HIGH",
       "isNew": false,
+      "isUpdated": true,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQOEo3U216Vmo5d3pGN0tFaURqZE5CTXhud2ZpdzUyMzF3OVB5WTBOOXFuMFExM3hvVFlWRFhwcGZnYm9KWFZ0TERtbTRORENJT09j?oc=5",
+          "label": "Positioningmag"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORFc1NTRRTmVXTmVPak90RDNyQUQtZUJ1d2d3R2hfclFSV1NUX0pMaF8yZ0poNUlkb056c0pJdFNiN3lVMGFnaGh5ZWJQWkJ6Ukw4UXdvS2E1aFRPTEN0MXMyV3EzN1Y0OFFuYjJJN2xXV0w0SjJUSnBNblVQRF9kSXZWMA?oc=5",
+          "label": "Brand Buffet"
+        }
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
+        "confidence": 1,
+        "businessContext": "KANEKO HANNOSUKE ขยายสาขาที่ 4 ที่เซ็นทรัล นอร์ทวิลล์ พร้อมปรับโฉมแบรนด์และเพิ่มเมนูใหม่",
+        "whyNow": "การขยายสาขาและปรับโฉมแบรนด์เป็นสัญญาณของการเติบโตและการปรับตัวให้เข้ากับความต้องการของผู้บริโภค",
+        "salesAngle": "แบรนด์มีแผนการสื่อสารอย่างไรในการสร้างความตื่นเต้นให้กับลูกค้าจากการปรับโฉมและเมนูใหม่",
+        "nextBestAction": "นัดหมายพูดคุยกับผู้บริหารแบรนด์เพื่อสอบถามถึงแผนการขยายสาขาในอนาคต",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
+    },
+    {
+      "id": "006839d264a3",
+      "brandName": "Samsung",
+      "companyName": "Samsung",
+      "industry": "Entertainment",
+      "brandType": "Established / Growing",
+      "thailandEvidence": "Samsung เปิดตัวหนังโฆษณาวันพ่อ 2569 “บอก…สิ่งที่ไม่เคยบอก” ชวนคนไทยโทรหาพ่ออีกครั้ง",
+      "buyingSignal": "New campaign",
+      "signalDate": "2026-12-01",
+      "whyNow": "Samsung เปิดตัวหนังโฆษณาวันพ่อ 2569 “บอก…สิ่งที่ไม่เคยบอก” ชวนคนไทยโทรหาพ่ออีกครั้ง",
+      "momentum": "Rising",
+      "revenueMinM": 3,
+      "revenueMaxM": 6,
+      "score": 79,
+      "scores": {
+        "thailand_relevance": 14,
+        "buying_signal_strength": 16,
+        "revenue_potential": 16,
+        "ooh_fit": 14,
+        "momentum": 6,
+        "timing": 8,
+        "evidence_quality": 5
+      },
+      "priority": "HIGH",
+      "isNew": true,
       "isUpdated": false,
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rZ1o2NlhlcW4xeGRFZFdpUkZqeDhfeVQwblhvbnk2bndza1ZPTW1iWDN1cGF1VTFYRHBadVQyNDgzZF9PUFNwVEVjS1I3d3VJXzBBdGY5U2FIQWplRUhmdkdfMkUzNkJySFB2YVJoNWlERUhNVDdZMUduWkx5YWM?oc=5",
-          "label": "iMoD"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9za2NTUnRVWExhX2h2Z242Y1BHWlhkQ1Atcl9Jb1VUcnBYaFNGQXJvVENMRE5sTEZPOG9LQ0hfSllWVW5pRHd3NWxCemE5Q3EwQnV0eHhCSGFZTW5wOURmbWxxMUwxODBQS3hfSjZ5c09nOFlCeEttaw?oc=5",
+          "label": "Thaimobilecenter"
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPamlQbmpTWVVnN1RhcjJmYURzYWptbm1JbW1reHJwZGlLRklLdEs0ODhrQUlMc0MtV1dVRm5NWEdfcUFaX05UVXluTFZaM1hmZU9XckFETkZLQ1RyYUpXc1Z2dU0tQkdFb2Q1VnF1enotX015MExiZkJFcGlOYWFWaklrOFdzdnZJT2FSYkUwZmJRLXVucnZ3?oc=5",
-          "label": "Autolifethailand.tv"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSkRKSnlZeFNvTEVFeW9MaDZNdWh3ai00R2EyNmYxSHJxT05Id3FXYjZPV1pJVGctTFM0VzlLN0NlNnhqbjI5VXlsZzRfNVZMR2RGbGV5UTFLcjBGQ2JWMkhXZUdwWjVhU21xQVJhQktoS3d6U2V0eEsxN2RzMTJQNUt5emlpUQ?oc=5",
+          "label": "Thaimobilecenter"
         }
-      ]
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
+        "confidence": 0.95,
+        "businessContext": "Samsung เปิดตัวหนังโฆษณาต้อนรับวันพ่อปี 2569 ภายใต้แนวคิดการเชื่อมต่อความสัมพันธ์ในครอบครัว",
+        "whyNow": "การใช้เทศกาลวันพ่อเป็นโอกาสในการสร้าง Emotional Connection กับผู้บริโภคชาวไทย",
+        "salesAngle": "แบรนด์มีแผนการต่อยอดแคมเปญนี้ไปสู่การสร้าง Engagement ในช่องทางดิจิทัลอย่างไร",
+        "nextBestAction": "สอบถามทีมการตลาดเกี่ยวกับผลตอบรับของแคมเปญและแผนการสื่อสารต่อเนื่องในช่วงปลายปี",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
     },
     {
       "id": "04635a9b6bad",
@@ -391,111 +394,67 @@
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPN2R1N1FxYnZYeS16OTFyRGowMXVKUU9CTXYxMXg0Y2NIc1M0NVlmSHZpMHFfY3I3RjdaYk9jamZXWVV4dlBSRGNkbHBaUFNyNF82aEdIbzNpVTNwUi1hVmI1cGh0dVBYS0d5OUdWRFRnMXpRYWxnQ29NaTBUeUFCQ3NjT19sQ3hTX3ptUGpaSFduOHNJeF84UmtwaG9WWmc?oc=5",
           "label": "BiztalkNEWS"
         }
-      ]
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
+        "confidence": 1,
+        "businessContext": "LEAPMOTOR B03X เปิดตัวในไทยพร้อมราคาพิเศษและแผนการลงทุนในประเทศ",
+        "whyNow": "การเปิดตัวรถยนต์ไฟฟ้าในราคาที่เข้าถึงได้พร้อมแผนลงทุนสะท้อนถึงความจริงจังในการบุกตลาดไทย",
+        "salesAngle": "แบรนด์มีกลยุทธ์อย่างไรในการสร้างความเชื่อมั่นให้กับผู้บริโภคไทยในด้านบริการหลังการขาย",
+        "nextBestAction": "นัดหมายพูดคุยกับทีมบริหารเพื่อสอบถามถึงแผนการลงทุนและกลยุทธ์การตลาดในไทย",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
     },
     {
-      "id": "dc6cc87bc8ea",
-      "brandName": "YO-CHI",
-      "companyName": "YO-CHI",
-      "industry": "Consumer / Other",
+      "id": "6cf59bfcae86",
+      "brandName": "Apple Music",
+      "companyName": "Apple Music",
+      "industry": "E-Commerce / Platform",
       "brandType": "Established / Growing",
-      "thailandEvidence": "YO-CHI โฟรเซ่นโยเกิร์ต สัญชาติออสเตรเลีย บุกเปิดสาขาแรกในไทยแล้ว",
-      "buyingSignal": "Expansion / new branches",
-      "signalDate": "2026-10-20",
-      "whyNow": "YO-CHI โฟรเซ่นโยเกิร์ต สัญชาติออสเตรเลีย บุกเปิดสาขาแรกในไทยแล้ว",
-      "momentum": "Rising",
-      "revenueMinM": 1.5,
-      "revenueMaxM": 4,
+      "thailandEvidence": "Apple Music เปิดตัวอัตลักษณ์แบรนด์และโลโก้โฉมใหม่ภายใต้แนวคิด made by sound พร้อมมอบสิทธิ์ใช้งานฟรี 3 เดือนในไทย",
+      "buyingSignal": "Rebrand",
+      "signalDate": "2026-10-23",
+      "whyNow": "Apple Music เปิดตัวอัตลักษณ์แบรนด์และโลโก้โฉมใหม่ภายใต้แนวคิด made by sound พร้อมมอบสิทธิ์ใช้งานฟรี 3 เดือนในไทย",
+      "momentum": "Active",
+      "revenueMinM": 3,
+      "revenueMaxM": 6,
       "score": 78,
       "scores": {
         "thailand_relevance": 18,
-        "buying_signal_strength": 18,
-        "revenue_potential": 13,
-        "ooh_fit": 10,
-        "momentum": 6,
-        "timing": 10,
-        "evidence_quality": 3
-      },
-      "priority": "HIGH",
-      "isNew": false,
-      "isUpdated": true,
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PSTNqRUhSTENTV0RlbEQ4Z0w3V2F0cnUtS0dYeGdISVhnd1NGa3lSYUhia1JJZ2lFamdibWlVOG83cFBwSXhZLXRpVTlpYzRPQkxRMzhKWVpjVlh6cW52ZThtSmJQNGR1eTVmYjh3?oc=5",
-          "label": "Brand Inside"
-        }
-      ]
-    },
-    {
-      "id": "65789655ea1e",
-      "brandName": "Earnings Call",
-      "companyName": "Earnings Call",
-      "industry": "Banking / Finance",
-      "brandType": "Established / Growing",
-      "thailandEvidence": "Earnings Call : CRC กางแผนปี 70 ลุยเปิดสาขาใหม่ไทย-เวียดนาม ลั่น Q4 ไฮซีซั่น คาดปีนี้ GP Margin เพิ่ม 0.7%",
-      "buyingSignal": "Expansion / new branches",
-      "signalDate": "2026-11-12",
-      "whyNow": "Earnings Call : CRC กางแผนปี 70 ลุยเปิดสาขาใหม่ไทย-เวียดนาม ลั่น Q4 ไฮซีซั่น คาดปีนี้ GP Margin เพิ่ม 0.7%",
-      "momentum": "Rising",
-      "revenueMinM": 5,
-      "revenueMaxM": 10,
-      "score": 77,
-      "scores": {
-        "thailand_relevance": 18,
-        "buying_signal_strength": 18,
-        "revenue_potential": 18,
-        "ooh_fit": 14,
-        "momentum": 6,
-        "timing": 10,
-        "evidence_quality": 3
-      },
-      "priority": "HIGH",
-      "isNew": false,
-      "isUpdated": false,
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9EUDdkTzdtM1dTUV9rbE9HZG5ucElETEdFQWdvNnNYQjNVUFZrdGMwOXpzNU1jSTZqNU1JYzNFRkk3X0FlV19ZOXhqYlV3U3U4Mkhoa045M0NPbGJJVDVodmpB?oc=5",
-          "label": "efin.finance"
-        }
-      ]
-    },
-    {
-      "id": "645522f0742e",
-      "brandName": "Li Auto VOYAH",
-      "companyName": "Li Auto VOYAH",
-      "industry": "Automotive",
-      "brandType": "Established / Growing",
-      "thailandEvidence": "รถจีนไม่หวั่นขึ้นภาษี EV 3 แบรนด์ใหม่จ่อเข้าไทย Li Auto VOYAH LUXEED",
-      "buyingSignal": "Thailand market entry",
-      "signalDate": "2026-09-17",
-      "whyNow": "รถจีนไม่หวั่นขึ้นภาษี EV 3 แบรนด์ใหม่จ่อเข้าไทย Li Auto VOYAH LUXEED",
-      "momentum": "Active",
-      "revenueMinM": 5,
-      "revenueMaxM": 10,
-      "score": 77,
-      "scores": {
-        "thailand_relevance": 18,
-        "buying_signal_strength": 20,
-        "revenue_potential": 18,
+        "buying_signal_strength": 15,
+        "revenue_potential": 16,
         "ooh_fit": 14,
         "momentum": 4,
-        "timing": 10,
+        "timing": 8,
         "evidence_quality": 3
       },
       "priority": "HIGH",
-      "isNew": false,
+      "isNew": true,
       "isUpdated": false,
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE92RHhDbGpUR2RiUDVPeEc1ZGN6bGV5Q3BZOGdCWFVoeFdVZFVtbmpDMVF1TEtteGRmc0FQeHNXcy1sQkRnMkVZT3FmdVJnejlhMVZ4VnAwQQ?oc=5",
-          "label": "Thansettakij"
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9GZldCZC1na3hvSXE2enp6elgzTm5jeWxKalNEdWNzMFFPN2YzNE1HTnJDdGNHWXJNdkpIekMyaUROdV9TUlZjcUo4Vmw?oc=5",
+          "label": "Siamphone"
         }
-      ]
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
+        "confidence": 0.95,
+        "businessContext": "Apple Music ปรับอัตลักษณ์แบรนด์และโลโก้ใหม่ภายใต้แนวคิด made by sound พร้อมจัดโปรโมชั่นทดลองใช้งานฟรีในไทย",
+        "whyNow": "การปรับภาพลักษณ์แบรนด์ใหม่ต้องการการสื่อสารที่ชัดเจนเพื่อสร้างการจดจำในตลาดที่มีการแข่งขันสูง",
+        "salesAngle": "Apple Music มีกลยุทธ์อย่างไรในการดึงดูดผู้ใช้งานใหม่ผ่านโปรโมชั่นทดลองใช้งานฟรีในครั้งนี้",
+        "nextBestAction": "นัดหมายเพื่อพูดคุยถึงแนวทางการสื่อสารแบรนด์ใหม่ในตลาดไทย",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
     },
     {
-      "id": "f4a3d4a200a1",
-      "brandName": "แฟชั่นเกาหลี MUSINSA STANDARD",
-      "companyName": "แฟชั่นเกาหลี MUSINSA STANDARD",
+      "id": "38c022ea57eb",
+      "brandName": "MUSINSA STANDARD",
+      "companyName": "MUSINSA STANDARD",
       "industry": "Retail / Fashion",
       "brandType": "Established / Growing",
       "thailandEvidence": "แบรนด์แฟชั่นเกาหลี MUSINSA STANDARD บุกไทย เครือเซ็นทรัลคว้าสิทธิ์ตัวแทนจำหน่าย เตรียมเปิดสาขาแรกปี 2570",
@@ -523,12 +482,23 @@
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRjRyWVUtN0J1UkZ2d2JJOFUyWUJjUVRfdXRuVzM2U0FrakRNenhWQy1BOFlLTlJfcnZiOFU4dVJXMUYyV0dzc0VsNmJqSUcySWhhQkRvSUxQc0sxYTBzY0JCb1lpRGk5UWR2M3hkYUZPR3BuSEhnWkQ4MGI0ZmRVOWVQTFA?oc=5",
           "label": "Forbes Thailand"
         }
-      ]
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
+        "confidence": 0.95,
+        "businessContext": "MUSINSA STANDARD แบรนด์แฟชั่นเกาหลีได้เซ็นสัญญากับเครือเซ็นทรัลเพื่อเข้ามาทำตลาดในไทย",
+        "whyNow": "อยู่ในช่วงเตรียมความพร้อมก่อนเปิดสาขาแรกในปี 2570",
+        "salesAngle": "แนวทางการสร้างฐานลูกค้าใหม่ในไทยผ่านช่องทางของเครือเซ็นทรัลมีทิศทางอย่างไร",
+        "nextBestAction": "ติดต่อทีมบริหารแบรนด์เพื่อทำความเข้าใจกลยุทธ์การเข้าสู่ตลาดไทย",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
     },
     {
-      "id": "894611ba4254",
-      "brandName": "Nara Group เจ้าของ ‘ร้านอาหารไทย’",
-      "companyName": "Nara Group เจ้าของ ‘ร้านอาหารไทย’",
+      "id": "880e5be2a6af",
+      "brandName": "Nara Group",
+      "companyName": "Nara Group",
       "industry": "Food / QSR",
       "brandType": "Established / Growing",
       "thailandEvidence": "Nara Group เจ้าของ ‘ร้านอาหารไทย’ ที่คนไทยไม่ค่อยรู้จัก แต่ต่างชาติรัก มีสาขาทั่วโลก งัดแผนลุยตลาดไทย ลงทุน ‘แบรนด์แมส’ ตอนนี้มี 14 แบรนด์แล้ว",
@@ -556,18 +526,169 @@
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBQWXR0cFNNbWV5VnlhdEROWTJuSjJHa3lBdG5NbGNEUTV1NThQV1FKb2NiYUZ5Y3N3QWJjdWM2NWRfX1RsWDFreFFEUWtFalppd21PSHRqRnBiYkRGcUstTGRZa01YUQ?oc=5",
           "label": "Brand Inside"
         }
-      ]
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
+        "confidence": 0.85,
+        "businessContext": "Nara Group เจ้าของร้านอาหารไทยที่มีชื่อเสียงในต่างประเทศ กำลังวางแผนรุกตลาดไทยด้วยแบรนด์แมส",
+        "whyNow": "บริษัทกำลังปรับโครงสร้างและขยายพอร์ตโฟลิโอแบรนด์ในไทย",
+        "salesAngle": "กลยุทธ์การสร้างแบรนด์แมสเพื่อเข้าถึงผู้บริโภคชาวไทยมีความแตกต่างจากตลาดต่างประเทศอย่างไร",
+        "nextBestAction": "นัดหมายพูดคุยกับผู้บริหารเพื่อสอบถามถึงแผนการเปิดตัวแบรนด์ใหม่ในไทย",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
     },
     {
-      "id": "77543460e60c",
-      "brandName": "MIXUE",
-      "companyName": "MIXUE",
+      "id": "da58e5a3538d",
+      "brandName": "Meta One",
+      "companyName": "Meta One",
+      "industry": "E-Commerce / Platform",
+      "brandType": "Emerging / Social-first",
+      "thailandEvidence": "Meta One เปิดตัวในไทยแล้ว Facebook, Instagram, WhatsApp เริ่มต้น 27 บาท/เดือน อัปเกรดฟีเจอร์ AI แบบจุใจ",
+      "buyingSignal": "Thailand market entry",
+      "signalDate": "2026-09-16",
+      "whyNow": "Meta One เปิดตัวในไทยแล้ว Facebook, Instagram, WhatsApp เริ่มต้น 27 บาท/เดือน อัปเกรดฟีเจอร์ AI แบบจุใจ",
+      "momentum": "Active",
+      "revenueMinM": 3,
+      "revenueMaxM": 6,
+      "score": 77,
+      "scores": {
+        "thailand_relevance": 18,
+        "buying_signal_strength": 20,
+        "revenue_potential": 16,
+        "ooh_fit": 14,
+        "momentum": 4,
+        "timing": 10,
+        "evidence_quality": 5
+      },
+      "priority": "HIGH",
+      "isNew": false,
+      "isUpdated": false,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FZ3A4TFBGWm5Ma0U4OHkxYWtseklFT2tUamVTU3A0VmdmQ2FmSy1HMEIzY1NnTlN4ZVI4UGFoc2dYRUtGd0dlNldoY1JJMTNrb0JTeHBfOEdEYlJlVEM5d3NIZWtDNXIwUVZ4OHE2VQ?oc=5",
+          "label": "DroidSans"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcXg1c1ZvZmZZSUFjZ3pnWEl0bzNkNGV5Z1FraEtCQ2NmbWVPbkd3SnZlOFdCZmd6VEZxek9uX2MzV0l0aUozaS1fR01oME9WN2VFWEluTlVpeHVMcEl6Tk9KcVJwY3c2TTlYWlZQSFY1RnVKTHdMVXlTbkVidkhCTVAzTzN1ajYtcUNYOWlWczR5RDRqWko3T3hnZVdDeGZNeUF5OGhqdw?oc=5",
+          "label": "การตลาดวันละตอน"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5DQkx3SUJnMFEzZDR0RW1nRnEwUXlvYkktOU5IVHZTdWU2N1RxaUVCV1hUa1dWbGpGWTFwUE5GVEZMVFFBY3hlYWozX0Zadw?oc=5",
+          "label": "BT beartai"
+        }
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
+        "confidence": 0.95,
+        "businessContext": "Meta One เปิดตัวบริการแบบเสียค่าสมาชิกในไทยสำหรับ Facebook, Instagram และ WhatsApp",
+        "whyNow": "เป็นการขยายบริการเสริมเพื่อเพิ่มรายได้จากผู้ใช้งานในไทย",
+        "salesAngle": "การปรับเปลี่ยนรูปแบบบริการเป็นแบบเสียค่าสมาชิกส่งผลต่อพฤติกรรมการใช้งานของผู้บริโภคไทยอย่างไร",
+        "nextBestAction": "สอบถามข้อมูลเพิ่มเติมจากทีมงาน Meta เกี่ยวกับแผนการตลาดในไทย",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
+    },
+    {
+      "id": "9fed63f2ac73",
+      "brandName": "LEPAS L6 Dynamic",
+      "companyName": "LEPAS L6 Dynamic",
       "industry": "Consumer / Other",
       "brandType": "Established / Growing",
-      "thailandEvidence": "MIXUE ไม่ได้หายไปไหน เปิดตัว ‘MIXUE ICON BANGSAEN’ แฟลกชิปสโตร์ริมทะเลที่แรกในไทย",
+      "thailandEvidence": "เปิดตัวแล้ว LEPAS L6 Dynamic ผลิตในไทย ราคาคาดการณ์ 7.29 แสน",
+      "buyingSignal": "Major product launch",
+      "signalDate": "2026-12-02",
+      "whyNow": "เปิดตัวแล้ว LEPAS L6 Dynamic ผลิตในไทย ราคาคาดการณ์ 7.29 แสน",
+      "momentum": "Active",
+      "revenueMinM": 1.5,
+      "revenueMaxM": 4,
+      "score": 77,
+      "scores": {
+        "thailand_relevance": 18,
+        "buying_signal_strength": 19,
+        "revenue_potential": 13,
+        "ooh_fit": 10,
+        "momentum": 4,
+        "timing": 10,
+        "evidence_quality": 3
+      },
+      "priority": "HIGH",
+      "isNew": true,
+      "isUpdated": false,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwcGNnUWVCem1Dbi05Zmdxdk9LeGJ3ZWQ4TmdRX2Fqd2FublJLMlVpT2d1a0ppVS1QRmpJTVZ3OHd6V2dMY3doRVBrUEE4Z0VUcEE1OFZn?oc=5",
+          "label": "posttoday"
+        }
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
+        "confidence": 0.95,
+        "businessContext": "LEPAS L6 Dynamic เปิดตัวอย่างเป็นทางการโดยเน้นการผลิตภายในประเทศไทย",
+        "whyNow": "เป็นการเปิดตัวผลิตภัณฑ์ใหม่สู่ตลาดไทยเพื่อสร้างยอดขายในช่วงปลายปี",
+        "salesAngle": "กลยุทธ์การสื่อสารการตลาดเพื่อสร้างการรับรู้ในกลุ่มผู้บริโภคที่สนใจรถยนต์ผลิตในไทยคืออะไร",
+        "nextBestAction": "นัดหมายพูดคุยกับผู้บริหารฝ่ายการตลาดเพื่อสอบถามถึงแผนการสร้างแบรนด์หลังการเปิดตัว",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
+    },
+    {
+      "id": "3ea8c9887ed1",
+      "brandName": "ทรูคอฟฟี่ สร้างปรากฎการณ์ใหม่ แบรนด์แรกในไทย",
+      "companyName": "ทรูคอฟฟี่ สร้างปรากฎการณ์ใหม่ แบรนด์แรกในไทย",
+      "industry": "Consumer / Other",
+      "brandType": "Established / Growing",
+      "thailandEvidence": "ทรูคอฟฟี่ สร้างปรากฎการณ์ใหม่ แบรนด์แรกในไทยเปิดตัว “Edible Cup”",
       "buyingSignal": "Major product launch",
       "signalDate": "2026-12-01",
-      "whyNow": "MIXUE ไม่ได้หายไปไหน เปิดตัว ‘MIXUE ICON BANGSAEN’ แฟลกชิปสโตร์ริมทะเลที่แรกในไทย",
+      "whyNow": "ทรูคอฟฟี่ สร้างปรากฎการณ์ใหม่ แบรนด์แรกในไทยเปิดตัว “Edible Cup”",
+      "momentum": "Active",
+      "revenueMinM": 1.5,
+      "revenueMaxM": 4,
+      "score": 77,
+      "scores": {
+        "thailand_relevance": 18,
+        "buying_signal_strength": 19,
+        "revenue_potential": 13,
+        "ooh_fit": 10,
+        "momentum": 4,
+        "timing": 10,
+        "evidence_quality": 3
+      },
+      "priority": "HIGH",
+      "isNew": true,
+      "isUpdated": false,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TMFpqMjFTUGVvOWdDVkRtZnV4YWpGRUM5R3BPd0RFbHFzM2dOUUtKcjN5MjF1UFJHcTVsM1hWZUJmMFB0aGJKa0xJUzVUcTZoekVHanV1RURUQQ?oc=5",
+          "label": "TNN Thailand"
+        }
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
+        "confidence": 0.9,
+        "businessContext": "ทรูคอฟฟี่เปิดตัว Edible Cup หรือถ้วยที่ทานได้เป็นแบรนด์แรกในไทย",
+        "whyNow": "เป็นการสร้างความแตกต่างและภาพลักษณ์ด้านความยั่งยืนให้กับแบรนด์",
+        "salesAngle": "การนำนวัตกรรม Edible Cup มาใช้ช่วยส่งเสริมภาพลักษณ์แบรนด์ในมุมมองผู้บริโภคอย่างไร",
+        "nextBestAction": "ติดต่อฝ่ายการตลาดเพื่อสอบถามถึงผลตอบรับจากผู้บริโภคต่อผลิตภัณฑ์ใหม่",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
+    },
+    {
+      "id": "2662ef830c28",
+      "brandName": "LUXEED",
+      "companyName": "LUXEED",
+      "industry": "Consumer / Other",
+      "brandType": "Established / Growing",
+      "thailandEvidence": "LUXEED แบรนด์หรู Chery จับมือ 9 พันธมิตรยักษ์ใหญ่ ปักหมุด 12 โชว์รูมในไทย ลุยเปิดตัว Q1 ปี 2027!",
+      "buyingSignal": "Major product launch",
+      "signalDate": "2026-11-06",
+      "whyNow": "LUXEED แบรนด์หรู Chery จับมือ 9 พันธมิตรยักษ์ใหญ่ ปักหมุด 12 โชว์รูมในไทย ลุยเปิดตัว Q1 ปี 2027!",
       "momentum": "Active",
       "revenueMinM": 1.5,
       "revenueMaxM": 4,
@@ -586,48 +707,70 @@
       "isUpdated": true,
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00UmpBTFhLN1VzZXhRX1FIdndCRlVwU3FoR0lIeWIwNlZHc3R4Tm9hSUExbUk3NXZEbmk2S0wyVGVFX1cyT2JjRDBwNjZ5dmlneVFFUDBoLXZTREhZQWVIblpMUFpJaXNPX0p3?oc=5",
-          "label": "workpointTODAY"
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUEhSODNoN1F6NEN0ZGltOENESS1yLWhmdF81VWNWdk5JN3Y5M0U3TW1nMjhUU3I0eVpNNFUyWXlObmt4ZkNIYnBCckEzQ21vSVpuOTJBdWd2aW9IODZHV0F3WWVKcUNqNkNyTjh0VE05R01rM0dBaE9UTFdYNVhIMFg2MGw?oc=5",
+          "label": "iMoD"
         }
-      ]
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
+        "confidence": 0.9,
+        "businessContext": "LUXEED แบรนด์หรูจาก Chery เตรียมเปิดตัวในไทยพร้อมโชว์รูม 12 แห่งในไตรมาส 1 ปี 2027",
+        "whyNow": "อยู่ในช่วงเตรียมความพร้อมด้านเครือข่ายโชว์รูมก่อนการเปิดตัวอย่างเป็นทางการ",
+        "salesAngle": "กลยุทธ์การสร้างแบรนด์หรูในตลาดรถยนต์ไฟฟ้าไทยมีแนวทางอย่างไร",
+        "nextBestAction": "นัดหมายกับทีมบริหารแบรนด์เพื่อสอบถามถึงแผนการเปิดตัว",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
     },
     {
-      "id": "7d8e8f07da2d",
-      "brandName": "ลีปมอเตอร์",
-      "companyName": "ลีปมอเตอร์",
-      "industry": "Automotive",
+      "id": "0b3768e5b4cd",
+      "brandName": "Thaimart",
+      "companyName": "Thaimart",
+      "industry": "E-Commerce / Platform",
       "brandType": "Established / Growing",
-      "thailandEvidence": "ลีปมอเตอร์ประกาศแผนตั้งโรงงานประกอบรถยนต์ในไทยและเปิดตัว LEAPMOTOR C10 งานมอเตอร์เอ็กซ์โป 2026",
-      "buyingSignal": "Major product launch",
-      "signalDate": "2026-11-27",
-      "whyNow": "ลีปมอเตอร์ประกาศแผนตั้งโรงงานประกอบรถยนต์ในไทยและเปิดตัว LEAPMOTOR C10 งานมอเตอร์เอ็กซ์โป 2026",
+      "thailandEvidence": "Thaimart ฉลองครบ 120 วัน ประกาศเปิดตัว “โซล-โมเน่” เป็นพรีเซนเตอร์คู่แรก . Thaimart (ไทยมาร์ท) แพลตฟอร์มมาร์เก็ตเพลสแห่งใหม่ ประกาศความสำเร็จหลังเปิดตัวแคมเปญ “บ้านหลังแรกของคนไทย” ครบ 120 วัน เดินหน้าตอกย้ำจุดยืนแพลตฟอร์มของคนไทยเพื่อคนไทย เปิดตัวคู่แฝดพ่อค้าแม่ค้าร้อยล้าน “โซล-โมเน่” ในฐานะพรีเซนเตอร์คู่แรกของแบรนด์ และเปิดตัวมาสคอตประจำแพลตฟอร์ม “น้องโชคดี” เพื่อสะท้อนภาพลักษณ์ความสนิทสนมและเข้าใจผู้ประกอบการอย่างจริงใจ . ทั้งนี้ นอท พันธ์ธวัช นาควิสุทธิ์ CEO Thaimart ชวนให้ทุกคนรอติดตามชมโฆษณาชุดใหม่ของ Thaimart ที่จะปล่อยอย่างเป็นทางการในวันที่ 16 ธันวาคม 2569 นี้ . . อ่านต่อ https://www.bangkokbiznews.com/pr-news/news/prnews/1259909 . #Thaimart #โซล #โมเน่ #โซลโมเน่ #ไทยมาร์ท",
+      "buyingSignal": "New presenter / ambassador",
+      "signalDate": "2026-11-09",
+      "whyNow": "Thaimart ฉลองครบ 120 วัน ประกาศเปิดตัว “โซล-โมเน่” เป็นพรีเซนเตอร์คู่แรก . Thaimart (ไทยมาร์ท) แพลตฟอร์มมาร์เก็ตเพลสแห่งใหม่ ประกาศความสำเร็จหลังเปิดตัวแคมเปญ “บ้านหลังแรกของคนไทย” ครบ 120 วัน เดินหน้าตอกย้ำจุดยืนแพลตฟอร์มของคนไทยเพื่อคนไทย เปิดตัวคู่แฝดพ่อค้าแม่ค้าร้อยล้าน “โซล-โมเน่” ในฐานะพรีเซนเตอร์คู่แรกของแบรนด์ และเปิดตัวมาสคอตประจำแพลตฟอร์ม “น้องโชคดี” เพื่อสะท้อนภาพลักษณ์ความสนิทสนมและเข้าใจผู้ประกอบการอย่างจริงใจ . ทั้งนี้ นอท พันธ์ธวัช นาควิสุทธิ์ CEO Thaimart ชวนให้ทุกคนรอติดตามชมโฆษณาชุดใหม่ของ Thaimart ที่จะปล่อยอย่างเป็นทางการในวันที่ 16 ธันวาคม 2569 นี้ . . อ่านต่อ https://www.bangkokbiznews.com/pr-news/news/prnews/1259909 . #Thaimart #โซล #โมเน่ #โซลโมเน่ #ไทยมาร์ท",
       "momentum": "Active",
-      "revenueMinM": 5,
-      "revenueMaxM": 10,
+      "revenueMinM": 3,
+      "revenueMaxM": 6,
       "score": 76,
       "scores": {
-        "thailand_relevance": 18,
-        "buying_signal_strength": 19,
-        "revenue_potential": 18,
+        "thailand_relevance": 14,
+        "buying_signal_strength": 17,
+        "revenue_potential": 16,
         "ooh_fit": 14,
         "momentum": 4,
-        "timing": 10,
+        "timing": 8,
         "evidence_quality": 3
       },
       "priority": "HIGH",
       "isNew": false,
-      "isUpdated": false,
+      "isUpdated": true,
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1JZjgyZWVzVmFvUzdNMlpPVW9Tb1lKSHpQNFRIQmNtX1ZScl9oR0ZSZEphZWMxdnFLTVpxQjJzYkgzYzVJY0N6XzRDblhoRWxBdERsOUJENEVRbFNzalJnZHZYZVZtT09FOEFTMlhR?oc=5",
-          "label": "Head Topics"
+          "url": "https://news.google.com/rss/articles/CBMihgZBVV95cUxPa1RoNHpZWmJoMjh0b2E1dFlnUkVEV2RRLXUzMjNVMWw4SU9wTnNET0x2WmVJVkZwRFA5eHAwRWxnUmVrUGxZOGlPenRvUE9MM3RlRU1HZWpvMmd1U19uTmFSOTA1dThFczdFbnFKcnJYVDVNdl9OZUp0dnVlUUg1ZjlodjBpeTBfNG9wdlhyNWNjWXljWEJMVTJQN3U4STZyZC1wN3dNRktlbUhTcWlnWmFFb09jNGhURlhhc0JfOG16WkktcEtoQjdneURsVnlNeXBSVU95Ym1VaVpIdkpSWnlUVHFQdEI4Ny1WZnVZbERJUExLbVRrVThRYmVNWUpkS2lsLWVvMjNSanJ1MzVBSDYzVnEyclExR0R4cjMzSkdRVmNkcHpSNk9PTXJzUWVlTUFYcEJMX3ZRcHVvR1dEMUUwczlnYzVfTlNiU1ZhTHpwaGdEN2RFSGdPMk5BQnJERjFDNVlPOXVNRF8yUnV2M1dveWE2YnJZbU16UW1CTVYzV2ZtRW9yN0F4dklWcGo1c2d5UE8wbkJMQ2hxY19sUFBlbHlBTDROUnR2aEtsbnBGMFFzTUNnWWxPaGdpUkd1N0FkS1FtcEd0VFF4dmw5R3ZMMXIwZm14Y25rNlVXd21QVkNmdHZuM2l2dXJSR051VFFieW5udjR5ekt6NVd3VWhodlN1MzJyUmtnMDZOMjltR2lxOUg0UGUxZmtpYTBfVnBuc0xVVk1qWGJzODBXR3ZPNkFWRlRiSmRFcFBpVUN0TEExYmgwVzItd3dTTmgtTFRmbmxzeC1fbmhISlUzQ2hydlZkcThNMEExRk44ZkdjcHN3cEcxblYyVURZbzRvdk9rY1B1U0NNNHpfSXpreGhWaTZaem1taldQWjFsck9VZ3VfVVFrOFRIQXhVUDM2US1YNzJyel9OWnp2d1hrMjl4WVprSzVxQ2E4ZVNMN0lDelphcEZIaWRiM2VyN3EwT2VWalF5SjdPNnc0MEo1ZGRSeVpTRGk0S0tlX1FtbHlTTmo4OWc?oc=5",
+          "label": "Facebook"
         }
-      ]
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
+        "confidence": 1,
+        "businessContext": "Thaimart เปิดตัวพรีเซนเตอร์คู่แรก โซล-โมเน่ และมาสคอตใหม่ เพื่อตอกย้ำจุดยืนแพลตฟอร์มของคนไทย",
+        "whyNow": "การใช้พรีเซนเตอร์ที่มีชื่อเสียงเป็นกลยุทธ์สำคัญในการสร้างความเชื่อมั่นและเข้าถึงกลุ่มเป้าหมายใหม่",
+        "salesAngle": "แบรนด์มีแผนการใช้พรีเซนเตอร์ในการสื่อสารแคมเปญโฆษณาชุดใหม่ที่จะปล่อยในเดือนธันวาคมอย่างไร",
+        "nextBestAction": "นัดหมายพูดคุยกับทีมการตลาดเพื่อสอบถามถึงทิศทางการสื่อสารผ่านพรีเซนเตอร์",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
     },
     {
-      "id": "1396cc40dc38",
-      "brandName": "ทำความรู้จัก TSUTAYA BOOKSTORE ก่อน",
-      "companyName": "ทำความรู้จัก TSUTAYA BOOKSTORE ก่อน",
+      "id": "b73b1a6e29f3",
+      "brandName": "TSUTAYA BOOKSTORE",
+      "companyName": "TSUTAYA BOOKSTORE",
       "industry": "Entertainment",
       "brandType": "Established / Growing",
       "thailandEvidence": "ทำความรู้จัก TSUTAYA BOOKSTORE ก่อนเปิดสาขาแรกในไทย และคุณค่าของร้านหนังสือที่มีต่อคนและพื้นที่",
@@ -655,7 +798,18 @@
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tdUdEMWFyZTgzMGQ0cFh2S0t2VlhtNlhoaFZueE50SVNjQjBhUVJDeER5RzliYUhnMHZHMU0wWklIWFRLeEw1LXp1eWEyS25EYVk3VDVXd0FuM1p2ZHJn?oc=5",
           "label": "The Momentum"
         }
-      ]
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
+        "confidence": 0.95,
+        "businessContext": "TSUTAYA BOOKSTORE กำลังเตรียมเปิดสาขาแรกในประเทศไทย",
+        "whyNow": "อยู่ในช่วงเตรียมความพร้อมก่อนเปิดให้บริการสาขาแรกอย่างเป็นทางการ",
+        "salesAngle": "กลยุทธ์การสร้างประสบการณ์ลูกค้าในร้านหนังสือและพื้นที่ไลฟ์สไตล์ในไทยเป็นอย่างไร",
+        "nextBestAction": "นัดหมายพูดคุยกับผู้บริหารฝ่ายการตลาดเพื่อทำความเข้าใจเป้าหมายการสร้างแบรนด์ในไทย",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
     },
     {
       "id": "8dc1dea5392a",
@@ -688,7 +842,62 @@
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1mcUprcXh5Wjl5TDRYQVB2U29QazY5aGJpUXQxYmZkOTZyQUpsMjhXYWtkMloyZi0ya1FsQ2ZfcFZBLVFOS3NaQVdlQVQ?oc=5",
           "label": "Sanook"
         }
-      ]
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
+        "confidence": 0.85,
+        "businessContext": "แบรนด์เสื้อผ้าจากประเทศจีนกำลังขยายธุรกิจเข้าสู่ตลาดไทยและเริ่มประกาศรับสมัครพนักงาน",
+        "whyNow": "อยู่ในขั้นตอนการจัดตั้งทีมงานและเตรียมความพร้อมสำหรับการดำเนินธุรกิจในไทย",
+        "salesAngle": "แผนการสร้างการรับรู้แบรนด์และช่องทางการจัดจำหน่ายในไทยมีทิศทางอย่างไร",
+        "nextBestAction": "ติดต่อฝ่ายทรัพยากรบุคคลหรือผู้จัดการโครงการเพื่อสอบถามความต้องการด้านการสื่อสารองค์กร",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
+    },
+    {
+      "id": "85a5aed4461e",
+      "brandName": "Komeda",
+      "companyName": "Komeda",
+      "industry": "Food / QSR",
+      "brandType": "Established / Growing",
+      "thailandEvidence": "Komeda’s Coffee คาเฟ่ดังญี่ปุ่นเปิดสาขาแรกอโศก ดึงเสน่ห์คาเฟ่นั่งยาวสู้ตลาดร้านกาแฟ ใช้ไทยเป็นฐานขยายตลาดอาเซียน",
+      "buyingSignal": "Expansion / new branches",
+      "signalDate": "2026-11-20",
+      "whyNow": "Komeda’s Coffee คาเฟ่ดังญี่ปุ่นเปิดสาขาแรกอโศก ดึงเสน่ห์คาเฟ่นั่งยาวสู้ตลาดร้านกาแฟ ใช้ไทยเป็นฐานขยายตลาดอาเซียน",
+      "momentum": "Rising",
+      "revenueMinM": 3,
+      "revenueMaxM": 6,
+      "score": 75,
+      "scores": {
+        "thailand_relevance": 18,
+        "buying_signal_strength": 18,
+        "revenue_potential": 16,
+        "ooh_fit": 14,
+        "momentum": 6,
+        "timing": 10,
+        "evidence_quality": 3
+      },
+      "priority": "HIGH",
+      "isNew": false,
+      "isUpdated": false,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5BenRycWFPNFBTaDN4VFU1WUpka1U3Vkdnd3NFUk11SEZUblN5LWdySDEyYUpqb2dRX1I0M1pVNlZRRnNiWW5XQW1LeUIwV3U5bDJLcg?oc=5",
+          "label": "Marketeer Online"
+        }
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
+        "confidence": 0.95,
+        "businessContext": "Komeda’s Coffee เปิดสาขาแรกที่อโศกและวางแผนใช้ไทยเป็นฐานขยายตลาดในอาเซียน",
+        "whyNow": "เพิ่งเปิดสาขาแรกและมีแผนขยายธุรกิจในระดับภูมิภาค",
+        "salesAngle": "การปรับตัวของแบรนด์คาเฟ่ญี่ปุ่นให้เข้ากับพฤติกรรมผู้บริโภคไทยมีแนวทางอย่างไร",
+        "nextBestAction": "นัดพบผู้จัดการสาขาหรือทีมบริหารเพื่อทำความเข้าใจแผนการขยายสาขาในอนาคต",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
     }
   ]
 }

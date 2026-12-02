@@ -86,9 +86,9 @@
     },
     "crc": {
       "firstSeen": "2026-08-11",
-      "lastSeen": "2026-11-26",
-      "timesDetected": 8,
-      "lastSignalHash": "78c07e46be",
+      "lastSeen": "2026-12-03",
+      "timesDetected": 9,
+      "lastSignalHash": "4f28b79fd2",
       "lastSignal": "Expansion / new branches"
     },
     "r": {
@@ -156,10 +156,10 @@
     },
     "luxeed": {
       "firstSeen": "2026-08-11",
-      "lastSeen": "2026-11-28",
-      "timesDetected": 25,
-      "lastSignalHash": "1010144601",
-      "lastSignal": "Thailand market entry"
+      "lastSeen": "2026-12-03",
+      "timesDetected": 26,
+      "lastSignalHash": "b6a8753256",
+      "lastSignal": "Major product launch"
     },
     "subway": {
       "firstSeen": "2026-08-11",
@@ -611,10 +611,10 @@
     },
     "thaimart": {
       "firstSeen": "2026-08-15",
-      "lastSeen": "2026-11-21",
-      "timesDetected": 20,
-      "lastSignalHash": "141aa231be",
-      "lastSignal": "Major product launch"
+      "lastSeen": "2026-12-03",
+      "timesDetected": 21,
+      "lastSignalHash": "336dcc2859",
+      "lastSignal": "New presenter / ambassador"
     },
     "คนละครึ่ง พลัส": {
       "firstSeen": "2026-08-15",
@@ -1528,15 +1528,15 @@
     },
     "tsutaya bookstore": {
       "firstSeen": "2026-09-16",
-      "lastSeen": "2026-11-30",
-      "timesDetected": 35,
+      "lastSeen": "2026-12-03",
+      "timesDetected": 36,
       "lastSignalHash": "62516397cc",
       "lastSignal": "Expansion / new branches"
     },
     "meta one": {
       "firstSeen": "2026-09-17",
-      "lastSeen": "2026-12-02",
-      "timesDetected": 79,
+      "lastSeen": "2026-12-03",
+      "timesDetected": 80,
       "lastSignalHash": "73595823e8",
       "lastSignal": "Thailand market entry"
     },
@@ -1899,10 +1899,10 @@
     },
     "kaneko hannosuke": {
       "firstSeen": "2026-10-04",
-      "lastSeen": "2026-12-02",
-      "timesDetected": 32,
-      "lastSignalHash": "1b3c23ad24",
-      "lastSignal": "Major product launch"
+      "lastSeen": "2026-12-03",
+      "timesDetected": 33,
+      "lastSignalHash": "2bc64b80d3",
+      "lastSignal": "Expansion / new branches"
     },
     "boots thailand": {
       "firstSeen": "2026-10-04",
@@ -2578,8 +2578,8 @@
     },
     "leapmotor b03x": {
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-12-02",
-      "timesDetected": 15,
+      "lastSeen": "2026-12-03",
+      "timesDetected": 16,
       "lastSignalHash": "1b11207808",
       "lastSignal": "Major product launch"
     },
@@ -2732,8 +2732,8 @@
     },
     "เสื้อผ้าจีน": {
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-02",
-      "timesDetected": 14,
+      "lastSeen": "2026-12-03",
+      "timesDetected": 15,
       "lastSignalHash": "23b2be8e21",
       "lastSignal": "Thailand market entry"
     },
@@ -2900,8 +2900,8 @@
     },
     "musinsa standard": {
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-30",
-      "timesDetected": 5,
+      "lastSeen": "2026-12-03",
+      "timesDetected": 6,
       "lastSignalHash": "de56cdedd1",
       "lastSignal": "Thailand market entry"
     },
@@ -2942,8 +2942,8 @@
     },
     "nara group": {
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-30",
-      "timesDetected": 4,
+      "lastSeen": "2026-12-03",
+      "timesDetected": 5,
       "lastSignalHash": "44667c28dd",
       "lastSignal": "Thailand market entry"
     },
@@ -2970,8 +2970,8 @@
     },
     "komeda": {
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-11-21",
-      "timesDetected": 1,
+      "lastSeen": "2026-12-03",
+      "timesDetected": 2,
       "lastSignalHash": "7df65bb8fd",
       "lastSignal": "Expansion / new branches"
     },
@@ -3012,9 +3012,9 @@
     },
     "honda avancier": {
       "firstSeen": "2026-11-22",
-      "lastSeen": "2026-11-29",
-      "timesDetected": 5,
-      "lastSignalHash": "85d65e35b2",
+      "lastSeen": "2026-12-03",
+      "timesDetected": 6,
+      "lastSignalHash": "d147bcded7",
       "lastSignal": "Major product launch"
     },
     "the stock exchange": {
@@ -3204,6 +3204,62 @@
       "lastSeen": "2026-12-02",
       "timesDetected": 1,
       "lastSignalHash": "cebd451c09",
+      "lastSignal": "Major product launch"
+    },
+    "นิสสัน": {
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "timesDetected": 1,
+      "lastSignalHash": "c11b8c2a3e",
+      "lastSignal": "Major product launch"
+    },
+    "gac thailand": {
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "timesDetected": 1,
+      "lastSignalHash": "d5522ce596",
+      "lastSignal": "Major product launch"
+    },
+    "product": {
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "timesDetected": 1,
+      "lastSignalHash": "ef7d1a3cc5",
+      "lastSignal": "Major product launch"
+    },
+    "ปลา iberry’ เปิดใหม่อีกแล้ว": {
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "timesDetected": 1,
+      "lastSignalHash": "2763a89391",
+      "lastSignal": "Major product launch"
+    },
+    "samsung": {
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "timesDetected": 1,
+      "lastSignalHash": "d7d9c97d69",
+      "lastSignal": "New campaign"
+    },
+    "apple music": {
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "timesDetected": 1,
+      "lastSignalHash": "33a5631f40",
+      "lastSignal": "Rebrand"
+    },
+    "lepas l6 dynamic": {
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "timesDetected": 1,
+      "lastSignalHash": "b6ba173848",
+      "lastSignal": "Major product launch"
+    },
+    "ทรูคอฟฟี่ สร้างปรากฎการณ์ใหม่ แบรนด์แรกในไทย": {
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "timesDetected": 1,
+      "lastSignalHash": "4e166156fd",
       "lastSignal": "Major product launch"
     }
   }
