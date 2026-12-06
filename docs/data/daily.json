@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-05",
-  "generatedAt": "2026-12-05T09:05:32.695Z",
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T08:52:42.374Z",
   "engine": "HYBRID-RSS-GEMINI-1.0",
   "aiEnrichment": {
     "status": "success",
@@ -11,77 +11,25 @@
   },
   "leads": [
     {
-      "id": "70781841ee63",
-      "brandName": "TikTok Shop",
-      "companyName": "TikTok Shop",
-      "industry": "E-Commerce / Platform",
-      "brandType": "Emerging / Social-first",
-      "thailandEvidence": "TikTok Shop เข้าไทยแค่ 3 ปี แต่รายได้โตแซง Lazada แล้ว ส่วน Shopee ยังครองเบอร์ 1 แม้กำไรหดเกือบครึ่ง",
-      "buyingSignal": "Thailand market entry",
-      "signalDate": "2026-12-04",
-      "whyNow": "TikTok Shop เข้าไทยแค่ 3 ปี แต่รายได้โตแซง Lazada แล้ว ส่วน Shopee ยังครองเบอร์ 1 แม้กำไรหดเกือบครึ่ง",
-      "momentum": "Exploding",
-      "revenueMinM": 3,
-      "revenueMaxM": 6,
-      "score": 93,
-      "scores": {
-        "thailand_relevance": 20,
-        "buying_signal_strength": 20,
-        "revenue_potential": 16,
-        "ooh_fit": 14,
-        "momentum": 8,
-        "timing": 10,
-        "evidence_quality": 5
-      },
-      "priority": "HOT",
-      "isNew": false,
-      "isUpdated": true,
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORXV4a3Y3TjlTX2xpamZxWTlhYzVmTy1Xcm5CLUhYb1pxYnJZb0J5aDNIa2FZOWFWemlEYjI1ZllySGNjc0ZCdExfeWhfaURHRmg0WEllaFhxb0d5QVJXdjFNWkd4djJPTjBuMGRETFdEa2tsZFBRVklwN3NMZkJpSEp2LTNEdHdHRzhOSjdCTkd3MlZGTkhqeA?oc=5",
-          "label": "Brand Inside"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43VktCR1hnclVRaVkyN084S2VrSVNQdU8tZGdCbU1GcXhmanNMZG16azd2SldncHAtb1dKUzQxZktJUWNwTFpVM0thNDFub1N4R2xmSVNyemw5RnM?oc=5",
-          "label": "ผู้จัดการออนไลน์"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX2RnaGR1ZHpocHhuby1uQ1g3ZVl6bGlZWkFFUzhrQW5zMzZfY093S3VKTk5PMmV0MXFRWTFGZXp0cHFLcHlGTkNnQ21JVEUyQXNXZllwenh2TkdubmZ5UnV5TURkTy1MeGtOZGhVaWU0c2Q2MFctRjNPREFEbVZhMU9RbzRiTG85RFJPNTBBa0xxa3VPczBhanNxeEw?oc=5",
-          "label": "BiztalkNEWS"
-        }
-      ],
-      "ai": {
-        "status": "validated",
-        "model": "gemini-3.1-flash-lite",
-        "confidence": 0.95,
-        "businessContext": "TikTok Shop เติบโตอย่างรวดเร็วในไทยภายใน 3 ปี โดยมีรายได้แซงหน้าคู่แข่งในตลาดอีคอมเมิร์ซ",
-        "whyNow": "การฉลองครบรอบ 3 ปีและการร่วมมือกับภาครัฐเพื่อผลักดันสินค้า OTOP แสดงถึงความพร้อมในการขยายฐานลูกค้าและสร้างความเชื่อมั่นในตลาดไทย",
-        "salesAngle": "กลยุทธ์การขยายฐานผู้ค้าและสินค้าท้องถิ่นในอนาคตของ TikTok Shop มีทิศทางอย่างไร",
-        "nextBestAction": "นัดหมายพูดคุยกับผู้บริหารฝ่ายพัฒนาธุรกิจเพื่อสอบถามถึงทิศทางการสนับสนุนผู้ประกอบการไทยในปีถัดไป",
-        "sourceBasis": "Public RSS headlines only",
-        "interpretation": "AI analysis / sales hypothesis; verify against source"
-      }
-    },
-    {
       "id": "b0e59f9be845",
       "brandName": "เซ็นทรัล รีเทล",
       "companyName": "เซ็นทรัล รีเทล",
-      "industry": "Property",
+      "industry": "Automotive",
       "brandType": "Established / Growing",
-      "thailandEvidence": "UPDATE: เซ็นทรัล รีเทล กวาดรายได้ 9 เดือน 1.87 แสนล้าน กำไร Q3 พุ่ง 72% พร้อมลุยขยายสาขาในไทย-เวียดนาม รับโอกาสโต เซ็นทรัล รีเทล คอร์ปอเรชั่น (CRC) เผยผลดำเนินงานไตรมาส 3/2569 รายได้รวม 61,185 ล้านบาท เพิ่มขึ้น 5% จากช่วงเดียวกันปีก่อน ส่วนกำไรสุทธิหลังรายการ",
+      "thailandEvidence": "UPDATE: เซ็นทรัล รีเทล กวาดรายได้ 9 เดือน 1.87 แสนล้าน กำไร Q3 พุ่ง 72% พร้อมลุยขยายสาขาในไทย-เวียดนาม รับโอกาสโต เซ็นทรัล รีเทล คอร์ปอเรชั่น (CRC) เผยผลดำเนินงานไตรมาส 3/2569 รายได้รวม 61,185 ล้านบาท เพิ่มขึ้น 5% จากช่วงเดียวกันปีก่อน ส่วนกำไรสุทธิหลังรายการปรับปรุงจากการดำเนินงานต่อเนื่อง อยู่ที่ 2,051 ล้านบาท โตขึ้น 72% เมื่อเทียบปีก่อน โดยรวมแล้ว งวด 9 เดือนแรกของปี บริษัทมีรายได้รวม 187,818 ล้านบาท เพิ่มขึ้น 3% และมีกำไรสุทธิ 7,053 ล้านบาท เพิ่มขึ้น 50% สะท้อนความแข็งแกร่งของโมเดลธุรกิจท่ามกลางกำลังซื้อที่ยังเปราะบาง สุทธิสาร จิราธิวัฒน์ ประธานเจ้าหน้าที่บริหาร บริษัท เซ็นทรัล รีเทล คอร์ปอเรชั่น จำกัด (มหาชน) กล่าวว่า ปี 2569 เป็นปีที่เศรษฐกิจโลกยังเผชิญความท้าทาย ผู้บริโภคจึงใช้จ่ายอย่างระมัดระวัง ขณะเดียวกัน พฤติกรรมการซื้อก็เปลี่ยนแปลงรวดเร็วขึ้น ภายใต้วิสัยทัศน์ “Retail and Wholesale for All” บริษัทมุ่งสร้างคุณค่าให้กับเศรษฐกิจในวงกว้าง โดยทำให้ลูกค้าเข้าถึงสินค้าได้สะดวกผ่านเครือข่ายร้านค้าใน 65 จังหวัดของไทยและ 26 จังหวัดของเวียดนาม พร้อมพัฒนาสินค้าภายใต้แบรนด์ของบริษัทใ",
       "buyingSignal": "Expansion / new branches",
       "signalDate": "2026-11-12",
-      "whyNow": "UPDATE: เซ็นทรัล รีเทล กวาดรายได้ 9 เดือน 1.87 แสนล้าน กำไร Q3 พุ่ง 72% พร้อมลุยขยายสาขาในไทย-เวียดนาม รับโอกาสโต เซ็นทรัล รีเทล คอร์ปอเรชั่น (CRC) เผยผลดำเนินงานไตรมาส 3/2569 รายได้รวม 61,185 ล้านบาท เพิ่มขึ้น 5% จากช่วงเดียวกันปีก่อน ส่วนกำไรสุทธิหลังรายการ",
-      "momentum": "Rising",
+      "whyNow": "UPDATE: เซ็นทรัล รีเทล กวาดรายได้ 9 เดือน 1.87 แสนล้าน กำไร Q3 พุ่ง 72% พร้อมลุยขยายสาขาในไทย-เวียดนาม รับโอกาสโต เซ็นทรัล รีเทล คอร์ปอเรชั่น (CRC) เผยผลดำเนินงานไตรมาส 3/2569 รายได้รวม 61,185 ล้านบาท เพิ่มขึ้น 5% จากช่วงเดียวกันปีก่อน ส่วนกำไรสุทธิหลังรายการปรับปรุงจากการดำเนินงานต่อเนื่อง อยู่ที่ 2,051 ล้านบาท โตขึ้น 72% เมื่อเทียบปีก่อน โดยรวมแล้ว งวด 9 เดือนแรกของปี บริษัทมีรายได้รวม 187,818 ล้านบาท เพิ่มขึ้น 3% และมีกำไรสุทธิ 7,053 ล้านบาท เพิ่มขึ้น 50% สะท้อนความแข็งแกร่งของโมเดลธุรกิจท่ามกลางกำลังซื้อที่ยังเปราะบาง สุทธิสาร จิราธิวัฒน์ ประธานเจ้าหน้าที่บริหาร บริษัท เซ็นทรัล รีเทล คอร์ปอเรชั่น จำกัด (มหาชน) กล่าวว่า ปี 2569 เป็นปีที่เศรษฐกิจโลกยังเผชิญความท้าทาย ผู้บริโภคจึงใช้จ่ายอย่างระมัดระวัง ขณะเดียวกัน พฤติกรรมการซื้อก็เปลี่ยนแปลงรวดเร็วขึ้น ภายใต้วิสัยทัศน์ “Retail and Wholesale for All” บริษัทมุ่งสร้างคุณค่าให้กับเศรษฐกิจในวงกว้าง โดยทำให้ลูกค้าเข้าถึงสินค้าได้สะดวกผ่านเครือข่ายร้านค้าใน 65 จังหวัดของไทยและ 26 จังหวัดของเวียดนาม พร้อมพัฒนาสินค้าภายใต้แบรนด์ของบริษัทใ",
+      "momentum": "Exploding",
       "revenueMinM": 5,
       "revenueMaxM": 10,
-      "score": 89,
+      "score": 93,
       "scores": {
         "thailand_relevance": 18,
         "buying_signal_strength": 18,
         "revenue_potential": 18,
         "ooh_fit": 14,
-        "momentum": 6,
+        "momentum": 10,
         "timing": 10,
         "evidence_quality": 5
       },
@@ -98,7 +46,7 @@
           "label": "Facebook"
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMiiwdBVV95cUxPeDdXSlNMenp6UGdCS3c5TXdIb0l0UmlWMThnUnBhTl81OElZcXBrdmx5TVg1SXBUOUdOQ2hUdE5CckJCX3ctQjl0b2VZcFhFUVI5YlM5akpheElnS0wtRmNUTUVScmJhclNRQ1lyV0tKRFpyTnotQXROcjdwX3FZVEJPdWZqU3M4Q0JXVS1EQVYwRTk3Q1NMN0Y4NWhzN252czhFc1RtNW5IYmVGMlBSMGltcHpwZDRaVmNEQWFWcDBfRDN2cXc1bXA1TWR0WDJvd1Fvcnk0cGJoUHBobkNpbGRNTjRVS19OYWNHd1Y1Q1ZxRm53R1AtRHByMVFUMmJZS093YXBfTUFUWmV3VzBpam1iZXY2Tjlza0F1YnMwOGhGNmtmYVlLN0FSdDQ1LVc4UXZYZUh3WWZGdGYxZmVzZklmRTBaX3JWbWVjdU9WVnV1d0FkaVFDcFdtczYzTUpXMEJSVXpPZkVMR3RIcTh4em0tUUlhd3lzU043WTZ0X1hPLWVwSktXLWo3bmtNclUxVDROTzFKU1ZkUXZ5MnhYTWxiZERRSXQ3M2s3NzRTb3pYaC1QcWtWYThKd2xzckdiWlBnc0VCQ19yd2FiZnJMSU45a000ckl2d3U3RkxaekhHeWg4X2JZUC04LUpWN2gxZy1UMHRYeEFiR0E4OHBMRHhHMjRCcnlwV0tUQ3VaSnpfd25kSGV3OEhNTFoxSXZRRFYxdENFRTc3T1ZEak9uY1hGYzRWdjhSeWtyazFHTVg4SkRIMlpNWl9SbTRRZF9NcEVtWDROUnRYcHZtWXdjQXVHOV9JQmV5Qm5SNm5DUUVmOEZsX1hxNkxtN1RHWFhTN1ZkTTk0VWlJV3A4MTZUazc5cHFBU2VFNzI3Uk9fXzZMelQta0lfMXZuN2pIN3ExS2YyT3docmJQb010bGVfVFQ1VzI5TW0yZlFQRFhpVGlxNF9FcjkzY0Q2am5xOEl0RW1ENlZUeTZGclBwTkJmVmRfOE5xX1ViOEhpWE5KSXZ2N0hjdlFjRzFhQWJZZ3RxMlNlZHBBN216WWlRRWc3RkJBSWtXX3NMVGtuRVRkNTQ2NmlNYzl4clE0RmxSSzB1dy05YUdNWVVpdTlpVm9veU1heDYzdjVENWJVOUlMNlJCamxwbE02b01aa1FPNTFJZjhQeUp4M2twVnR5bkZJY3FaN3BGcHVJRlE0?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiqwZBVV95cUxOa0tYc1FlSFRuV2NqZ2dia1ZHNy15OHV4R2xJa0RRT1l4aDl0cjNOWkRHZmpRMVFSV3FxOV9Fdml5NHpaZ0xYSTNkOWIwR1Y0TFoxWTVoTGtSS1g3dmk0Zk9YYmV0dVBJVWNUODBseGM4WHVBMnVTLXgxUUJ0SmhlcXB5YkthQ0xSRkI3Mk5FVG8wejRpNzRMT1dlakJnX0JyQWxzOFF2UXBKdlMyay0yN2xCbnlsRHEyZ1ROdTAwd1o1QjEzVUdlV1BwSU43b3dYNWpfLVYtRzRCQldvY3RKdDJyYlNoMGNZbzkzMllnblBleTZRbjRhZnVYVFJjY2RrS2VHYjlZMXBiNG1SOHVqOTgwdzlyS21TeW1MWjdXdzFIX1RnM1Q4S2pFcG5MbkR0cHk0cm01NW90aFktdHh6aGZUVDh3U1BIb3MyRFZGUUNqVXdqT3FWaXhZdjVFdEJZNXl5MlhpenpiREl5Z2NVYW9XWU9YMm9tbGNZRVFWNENnZGhMY21zWDRXQXg3ak9XTkJDZE45dFNZb08wZXlpMHgxYUUxekN4S3VmWEYyTVg3R1prd1RXWHUtMjBUVVZyTVVBdDJtRThVamY1djBxUEthT2RmZDVrS3pEdXpuZDdPc1E4NHVCRnYxZENCSzNYSG50LV84cGlma09lMWhscS0yOWtUQ25KblhxajZmNnI1M2RZZG9Qc2lpWWtsVDdBUEFoQ0lHT19yR2hUNlpWNTkwdWdlcWNmM0MyV0NOOHc2ZGp5d2gzVUVlc0lkVUdSUmhhY0V3eU9GdFJXbk5UX0trSEhNXzAtaW5ZNzhFcVRCcHVzbjRpT29GNFVYTkhtTkFsa0toem5oalhicE4yS2szcl9LVXgtSjRORVRWdW4zcGF4VXpmYTMwVC0xUmd5b0ZqamNPNVpOcUM3NXRoZ055TGxrSzJGSmliNWFMRVpjbVBPLTZrZ1pkZ1NQSnU4bVVFQmMtRnhxMDJ1YzVMUERPOGVhNUVubEl0WHA0YTJwSWE3OFJWU29PMWpsbVNWMXV1b0tzMlk5bVlmc1hCZTdGS1RmLXRpZXVR?oc=5",
           "label": "Facebook"
         }
       ],
@@ -106,24 +54,128 @@
         "status": "validated",
         "model": "gemini-3.1-flash-lite",
         "confidence": 0.95,
-        "businessContext": "เซ็นทรัล รีเทล มีผลประกอบการเติบโตแข็งแกร่งและประกาศแผนขยายสาขาในไทยและเวียดนาม",
-        "whyNow": "ผลกำไรไตรมาส 3 ที่พุ่งสูงขึ้นเป็นปัจจัยสนับสนุนให้บริษัทเดินหน้าขยายการลงทุนและสาขาอย่างต่อเนื่อง",
-        "salesAngle": "ทิศทางการขยายสาขาและกลุ่มธุรกิจที่จะเน้นเป็นพิเศษในปีหน้าคือกลุ่มใด",
-        "nextBestAction": "นัดหมายกับทีมวางแผนกลยุทธ์ของเซ็นทรัล รีเทล เพื่อทำความเข้าใจทิศทางการขยายสาขาในไทย",
+        "businessContext": "เซ็นทรัล รีเทล (CRC) รายงานผลประกอบการ 9 เดือนแรกปี 2569 มีรายได้รวม 1.87 แสนล้านบาท และกำไรสุทธิเติบโต 50% พร้อมเดินหน้าขยายสาขาในไทยและเวียดนามภายใต้วิสัยทัศน์ Retail and Wholesale for All",
+        "whyNow": "บริษัทต้องการรักษาความแข็งแกร่งของโมเดลธุรกิจและตอบสนองพฤติกรรมผู้บริโภคที่เปลี่ยนแปลงรวดเร็วท่ามกลางสภาวะเศรษฐกิจที่ท้าทาย",
+        "salesAngle": "กลยุทธ์การขยายเครือข่ายร้านค้าใน 65 จังหวัดของไทยมีแนวทางในการเพิ่มประสิทธิภาพการเข้าถึงลูกค้าอย่างไรในยุคที่กำลังซื้อยังเปราะบาง",
+        "nextBestAction": "นัดหมายพูดคุยกับทีมบริหารกลยุทธ์เพื่อทำความเข้าใจแผนการขยายสาขาและโอกาสในการสนับสนุนการดำเนินงาน",
         "sourceBasis": "Public RSS headlines only",
         "interpretation": "AI analysis / sales hypothesis; verify against source"
       }
     },
     {
-      "id": "4e8be987c392",
-      "brandName": "BITETO",
-      "companyName": "BITETO",
-      "industry": "FMCG",
+      "id": "70781841ee63",
+      "brandName": "TikTok Shop",
+      "companyName": "TikTok Shop",
+      "industry": "E-Commerce / Platform",
+      "brandType": "Emerging / Social-first",
+      "thailandEvidence": "TikTok Shop เข้าไทยแค่ 3 ปี แต่รายได้โตแซง Lazada แล้ว ส่วน Shopee ยังครองเบอร์ 1 แม้กำไรหดเกือบครึ่ง",
+      "buyingSignal": "Thailand market entry",
+      "signalDate": "2026-12-04",
+      "whyNow": "TikTok Shop เข้าไทยแค่ 3 ปี แต่รายได้โตแซง Lazada แล้ว ส่วน Shopee ยังครองเบอร์ 1 แม้กำไรหดเกือบครึ่ง",
+      "momentum": "Exploding",
+      "revenueMinM": 3,
+      "revenueMaxM": 6,
+      "score": 83,
+      "scores": {
+        "thailand_relevance": 20,
+        "buying_signal_strength": 20,
+        "revenue_potential": 16,
+        "ooh_fit": 14,
+        "momentum": 8,
+        "timing": 10,
+        "evidence_quality": 5
+      },
+      "priority": "HIGH",
+      "isNew": false,
+      "isUpdated": false,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORXV4a3Y3TjlTX2xpamZxWTlhYzVmTy1Xcm5CLUhYb1pxYnJZb0J5aDNIa2FZOWFWemlEYjI1ZllySGNjc0ZCdExfeWhfaURHRmg0WEllaFhxb0d5QVJXdjFNWkd4djJPTjBuMGRETFdEa2tsZFBRVklwN3NMZkJpSEp2LTNEdHdHRzhOSjdCTkd3MlZGTkhqeA?oc=5",
+          "label": "Brand Inside"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43VktCR1hnclVRaVkyN084S2VrSVNQdU8tZGdCbU1GcXhmanNMZG16azd2SldncHAtb1dKUzQxZktJUWNwTFpVM0thNDFub1N4R2xmSVNyemw5RnM?oc=5",
+          "label": "ผู้จัดการออนไลน์"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzbHplVlYxalRGa044b1dXUXRKZzNyQnVSeE1XN0EyZGJFc1NQeTYyRWRaWlJHb3JsUEZLbzJ0ZnFZaW9wTFNJSm83TzJWTm4zTm4tY2xCdkZHYTg?oc=5",
+          "label": "ผู้จัดการออนไลน์"
+        }
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
+        "confidence": 0.85,
+        "businessContext": "TikTok Shop ดำเนินธุรกิจในไทยครบ 3 ปี โดยมีรายได้เติบโตแซงหน้าคู่แข่งและมุ่งเน้นการปั้นแบรนด์ไทยผ่านแคมเปญ #ThaiRisers 2026",
+        "whyNow": "บริษัทกำลังสร้างโมเมนตัมการเติบโตอย่างต่อเนื่องและต้องการยกระดับสินค้าไทยผ่านแพลตฟอร์มโซเชียลคอมเมิร์ซ",
+        "salesAngle": "แนวทางการสนับสนุนแบรนด์ไทยผ่านแคมเปญ #ThaiRisers มีเกณฑ์การคัดเลือกและรูปแบบการสนับสนุนอย่างไรในระยะยาว",
+        "nextBestAction": "ประสานงานกับฝ่ายพัฒนาธุรกิจเพื่อหารือเกี่ยวกับโอกาสในการร่วมมือส่งเสริมแบรนด์ไทยบนแพลตฟอร์ม",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
+    },
+    {
+      "id": "0b3768e5b4cd",
+      "brandName": "Thaimart",
+      "companyName": "Thaimart",
+      "industry": "E-Commerce / Platform",
       "brandType": "Established / Growing",
-      "thailandEvidence": "จาก “ข้าวหอมมะลิไทย” สู่ Rice Snack ดีไซน์ใหม่เพื่อคนรุ่นใหม่ MultiplyByEight (X8) เปิดตัวแบรนด์ “BITETO (ไบท์โตะ)” [PR]",
+      "thailandEvidence": "Thaimart ฉลองครบ 120 วัน ประกาศเปิดตัว “โซล-โมเน่” เป็นพรีเซนเตอร์คู่แรก . Thaimart (ไทยมาร์ท) แพลตฟอร์มมาร์เก็ตเพลสแห่งใหม่ ประกาศความสำเร็จหลังเปิดตัวแคมเปญ “บ้านหลังแรกของคนไทย” ครบ 120 วัน เดินหน้าตอกย้ำจุดยืนแพลตฟอร์มของคนไทยเพื่อคนไทย เปิดตัวคู่แฝดพ่อค้",
       "buyingSignal": "Major product launch",
-      "signalDate": "2026-10-15",
-      "whyNow": "จาก “ข้าวหอมมะลิไทย” สู่ Rice Snack ดีไซน์ใหม่เพื่อคนรุ่นใหม่ MultiplyByEight (X8) เปิดตัวแบรนด์ “BITETO (ไบท์โตะ)” [PR]",
+      "signalDate": "2026-11-09",
+      "whyNow": "Thaimart ฉลองครบ 120 วัน ประกาศเปิดตัว “โซล-โมเน่” เป็นพรีเซนเตอร์คู่แรก . Thaimart (ไทยมาร์ท) แพลตฟอร์มมาร์เก็ตเพลสแห่งใหม่ ประกาศความสำเร็จหลังเปิดตัวแคมเปญ “บ้านหลังแรกของคนไทย” ครบ 120 วัน เดินหน้าตอกย้ำจุดยืนแพลตฟอร์มของคนไทยเพื่อคนไทย เปิดตัวคู่แฝดพ่อค้",
+      "momentum": "Active",
+      "revenueMinM": 3,
+      "revenueMaxM": 6,
+      "score": 82,
+      "scores": {
+        "thailand_relevance": 14,
+        "buying_signal_strength": 19,
+        "revenue_potential": 16,
+        "ooh_fit": 14,
+        "momentum": 4,
+        "timing": 10,
+        "evidence_quality": 5
+      },
+      "priority": "HIGH",
+      "isNew": false,
+      "isUpdated": true,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgZBVV95cUxPa1RoNHpZWmJoMjh0b2E1dFlnUkVEV2RRLXUzMjNVMWw4SU9wTnNET0x2WmVJVkZwRFA5eHAwRWxnUmVrUGxZOGlPenRvUE9MM3RlRU1HZWpvMmd1U19uTmFSOTA1dThFczdFbnFKcnJYVDVNdl9OZUp0dnVlUUg1ZjlodjBpeTBfNG9wdlhyNWNjWXljWEJMVTJQN3U4STZyZC1wN3dNRktlbUhTcWlnWmFFb09jNGhURlhhc0JfOG16WkktcEtoQjdneURsVnlNeXBSVU95Ym1VaVpIdkpSWnlUVHFQdEI4Ny1WZnVZbERJUExLbVRrVThRYmVNWUpkS2lsLWVvMjNSanJ1MzVBSDYzVnEyclExR0R4cjMzSkdRVmNkcHpSNk9PTXJzUWVlTUFYcEJMX3ZRcHVvR1dEMUUwczlnYzVfTlNiU1ZhTHpwaGdEN2RFSGdPMk5BQnJERjFDNVlPOXVNRF8yUnV2M1dveWE2YnJZbU16UW1CTVYzV2ZtRW9yN0F4dklWcGo1c2d5UE8wbkJMQ2hxY19sUFBlbHlBTDROUnR2aEtsbnBGMFFzTUNnWWxPaGdpUkd1N0FkS1FtcEd0VFF4dmw5R3ZMMXIwZm14Y25rNlVXd21QVkNmdHZuM2l2dXJSR051VFFieW5udjR5ekt6NVd3VWhodlN1MzJyUmtnMDZOMjltR2lxOUg0UGUxZmtpYTBfVnBuc0xVVk1qWGJzODBXR3ZPNkFWRlRiSmRFcFBpVUN0TEExYmgwVzItd3dTTmgtTFRmbmxzeC1fbmhISlUzQ2hydlZkcThNMEExRk44ZkdjcHN3cEcxblYyVURZbzRvdk9rY1B1U0NNNHpfSXpreGhWaTZaem1taldQWjFsck9VZ3VfVVFrOFRIQXhVUDM2US1YNzJyel9OWnp2d1hrMjl4WVprSzVxQ2E4ZVNMN0lDelphcEZIaWRiM2VyN3EwT2VWalF5SjdPNnc0MEo1ZGRSeVpTRGk0S0tlX1FtbHlTTmo4OWc?oc=5",
+          "label": "Facebook"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ydF9ZWUI5a3VQZE5tWWdkYTliNEdpYkxpT1QwZXpIaFpyR05fY3FXdjJ0QWJTVVFxSDJPbHgzVUplMjVpckV5RE5QZTNoc0F6RExIVzZRRThucjRaUlpCXzV0WWZuekE2Rm1YYg?oc=5",
+          "label": "workpointtoday.com"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QX1otT1RwczJtcFdYWHBuMG5tb3daY0JOWHQ5QkhiWVQ3bUF3ZDczckd1aDBlQkFPR0pSUm8yQ2hYZm8xS21jTFlTaHhnTkNkN0R6TXN5YlMtQ0xFRFZ4NnBVdW0wUlZJclE?oc=5",
+          "label": "bangkokbiznews"
+        }
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
+        "confidence": 0.9,
+        "businessContext": "Thaimart แพลตฟอร์มมาร์เก็ตเพลสเปิดตัวพรีเซนเตอร์คู่แรก 'โซล-โมเน่' หลังเปิดดำเนินการครบ 120 วัน พร้อมชูโมเดล Affiliate",
+        "whyNow": "บริษัทต้องการสร้างการรับรู้แบรนด์ในวงกว้างและกระตุ้นยอดขายผ่านกลยุทธ์พรีเซนเตอร์และ Affiliate Marketing",
+        "salesAngle": "การใช้พรีเซนเตอร์คู่แรกมีเป้าหมายในการสร้างความเชื่อมั่นต่อกลุ่มผู้บริโภคอย่างไรเมื่อเทียบกับคู่แข่งในตลาดมาร์เก็ตเพลส",
+        "nextBestAction": "นัดพบทีมการตลาดเพื่อสอบถามถึงทิศทางการสร้างแบรนด์และการขยายฐานผู้ใช้งานผ่านกลยุทธ์ Affiliate",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
+    },
+    {
+      "id": "5b0f15647a59",
+      "brandName": "Vivienne Westwood",
+      "companyName": "Vivienne Westwood",
+      "industry": "Retail / Fashion",
+      "brandType": "Established / Growing",
+      "thailandEvidence": "หลังผ่านการจัดแสดงที่ นิวซีแลนด์ เซี่ยงไฮ้ เฉิงตู และมาเก๊า นิทรรศการ 'Vivienne Westwood & Jewellery' เปิดตัวครั้งแรกในประเทศไทย ที่เซ็นทรัลชิดลม พร้อมรวบรวมผลงานกว่า 600 ชิ้นจากคลังสะสมของแบรนด์ตลอด 4 ทศวรรษ Vivienne Westwood เป็นชื่อที่คนในวงการแฟชั่นรู้จักกันดีในฐานะผู้บุกเบิกขบวนการพังก์ของอังกฤษในช่วงปลายทศวรรษ 1970 ก่อนจะกลายเป็นหนึ่งในดีไซเนอร์ที่ทรงอิทธิพลที่สุดของโลก ผลงานการออกแบบของเธอผสมผสานประวัติศาสตร์และงานคลาสสิกเข้ากับอนาคต พร้อมเป็นเครื่องมือในการตั้งคำถามต่อค่านิยมสังคม นิทรรศการครั้งนี้ ให้ความสำคัญกับผลงานการออกแบบเครื่องประดับโดยเฉพาะ Giuseppe Aragoni ประธานเจ้าหน้าที่ฝ่ายปฏิบัติการของ Vivienne Westwood เล่าถึงเหตุผลที่แบรนด์เลือกจัดนิทรรศการโดยให้ความสำคัญกับจิวเวลรี “จิวเวลรีเป็นส่วนสำคัญของตัวตนแบรนด์เรามาโดยตลอด Vivienne เริ่มออกแบบจิวเวลรีตั้งแต่ช่วงแรกเริ่ม และมีวิธีสร้างสรรค์โปรดักต์ไลน์นี้ที่แตกต่างออกไปจากไลน์อื่น จิวเวลรีของ Vivienne ไม่ได้เป็นแบบคลาสสิกเสมอไป แต่คือการหลอมรวมประสบการณ์อันหลากหลายจากต่างประเทศ ต่างสภาพแวดล้อมเข้าไว้ด้วยกัน” เขากล่าว “",
+      "buyingSignal": "Major product launch",
+      "signalDate": "2026-10-20",
+      "whyNow": "หลังผ่านการจัดแสดงที่ นิวซีแลนด์ เซี่ยงไฮ้ เฉิงตู และมาเก๊า นิทรรศการ 'Vivienne Westwood & Jewellery' เปิดตัวครั้งแรกในประเทศไทย ที่เซ็นทรัลชิดลม พร้อมรวบรวมผลงานกว่า 600 ชิ้นจากคลังสะสมของแบรนด์ตลอด 4 ทศวรรษ Vivienne Westwood เป็นชื่อที่คนในวงการแฟชั่นรู้จักกันดีในฐานะผู้บุกเบิกขบวนการพังก์ของอังกฤษในช่วงปลายทศวรรษ 1970 ก่อนจะกลายเป็นหนึ่งในดีไซเนอร์ที่ทรงอิทธิพลที่สุดของโลก ผลงานการออกแบบของเธอผสมผสานประวัติศาสตร์และงานคลาสสิกเข้ากับอนาคต พร้อมเป็นเครื่องมือในการตั้งคำถามต่อค่านิยมสังคม นิทรรศการครั้งนี้ ให้ความสำคัญกับผลงานการออกแบบเครื่องประดับโดยเฉพาะ Giuseppe Aragoni ประธานเจ้าหน้าที่ฝ่ายปฏิบัติการของ Vivienne Westwood เล่าถึงเหตุผลที่แบรนด์เลือกจัดนิทรรศการโดยให้ความสำคัญกับจิวเวลรี “จิวเวลรีเป็นส่วนสำคัญของตัวตนแบรนด์เรามาโดยตลอด Vivienne เริ่มออกแบบจิวเวลรีตั้งแต่ช่วงแรกเริ่ม และมีวิธีสร้างสรรค์โปรดักต์ไลน์นี้ที่แตกต่างออกไปจากไลน์อื่น จิวเวลรีของ Vivienne ไม่ได้เป็นแบบคลาสสิกเสมอไป แต่คือการหลอมรวมประสบการณ์อันหลากหลายจากต่างประเทศ ต่างสภาพแวดล้อมเข้าไว้ด้วยกัน” เขากล่าว “",
       "momentum": "Active",
       "revenueMinM": 3,
       "revenueMaxM": 6,
@@ -142,70 +194,18 @@
       "isUpdated": true,
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tTDZhal9xbDR5T1FOc0F6Y0pDX1d2SFRJbHlIU2t5QktEYkRyNHVZVy1xcnk3WWpROVM3OEpwQllNX21QdE9EYmpHN1ZEa1dmMHptc2c4eFpyOVdNMlk4TU5lVWI4YjQ?oc=5",
-          "label": "Brand Buffet"
+          "url": "https://news.google.com/rss/articles/CBMihgdBVV95cUxPWVE0TThncDJueDNYelNDbEtDLTJwa2FlTHUwaENzTm42RGtiT3l2ZWw1ZjdnampmUmxuTEI2QWhqaTFiZ2dXV0tTQkZLNXhWVE1WYkdISTFaOXB0OXBEQTgzZ0l1RU8xdU1nM1NCZFR4c05nV3BwNXc0c2NhQnBKZzBsQ01LalVCdm1RTWRfa3JKVU9sZG9xMXlZR3hjVFdZNEtSc2tvQnI0aG9DcDhfV01aZWNJMWFGcjY0MUxfMlNlcFZTcHhRbnAwbDFzTlh0OHIzWGVoeWdUYTlkZXkzd3o3R05PSXZuYXM2NnlSWThNV0RwX2ZOelJ5bTJrdXdLVDF6NnpBSjVaQ2NUWGtfNkUwSEJfdEViUHk5SXhsZ0dURGVTYk8yNm90dlZ0MGJZNTFJSnpkTHhLRXFuYXlRZkRqb0JCRXRVS3BVbmREMk1ZbDMtUTE3NGZiaVA5b0ViS0xfQlZ4THVmMnhFQUtZNC03NG1FVEk1VzQ2Q21iWndMcjAtVE5yRnlkNUp2MXlOcmlQN1VWVzNhODM5UTJvVmlnS3lCaWx1MHBGc0phVkdQRjlrT2RQZzFYZnZwdnd0U3BxZENSN2RpV2paMmlqMUc0Tk5DR2syRDd1c1VYTkk0OGdURFczZkZmNTkyX3VjSU9JUkpSMXZRQjhBbGNCM2RiMWVTaGdxa25QbUNiTl9tX3ZBMVZoQjl2UUJBdldGSVBNb084UFkybUJfNVpqbDJ1bGl3Nm5Gd3NRSEt3NWxaYVloV1BLR2JBQjJjelI5cUc0OHN0Z1FMbi1LMGRnay1aQzZfdk84T2pwQW92TlJWQWNfN011M0V6b3prc3V6ZjVPTjRqTERDS1ZsT1BWaFlKaGV1SC04YVpCbUNtUUVrY1NJQTJuYi1vOWZhMHp3UC1GOWdkdFhJMEMycTM3WXpOX19sXzJTcFJ2dWktV042Sm56Z0pVTXJrQkdTOWNlTE9tdGJZbk45RFlyOWRVN1lpdFVBWl9Sb19WWU45RzlSdy1kSm5CRVNwSVQtMDFLMHJEY0xJMGo4Q1N2U1VXeVp0VTVUeVBGQ1FQemVEc3RwQzh3czBYSGdGMEJXNTFSR1IzeUMtMmpxcHZsSHRzSlZ4S0lrTndGUFdKajltSzl0ZFpIcnNMUkVmUzZxbWp0SHZiVHhaS01MeTI3LWNIblJPMWYxQQ?oc=5",
+          "label": "Facebook"
         }
       ],
       "ai": {
         "status": "validated",
         "model": "gemini-3.1-flash-lite",
-        "confidence": 0.95,
-        "businessContext": "MultiplyByEight (X8) เปิดตัวแบรนด์ขนมขบเคี้ยวใหม่ BITETO ที่ทำจากข้าวหอมมะลิไทยเพื่อเจาะกลุ่มคนรุ่นใหม่",
-        "whyNow": "เป็นการเปิดตัวผลิตภัณฑ์ใหม่เพื่อสร้างความแตกต่างในตลาดขนมขบเคี้ยวโดยชูจุดเด่นวัตถุดิบไทย",
-        "salesAngle": "แผนการสร้างการรับรู้แบรนด์ (Brand Awareness) สำหรับผลิตภัณฑ์ใหม่ในกลุ่มคนรุ่นใหม่มีแนวทางอย่างไร",
-        "nextBestAction": "ติดต่อฝ่ายการตลาดของ MultiplyByEight เพื่อสอบถามถึงแผนการทำกิจกรรมส่งเสริมการขายสำหรับแบรนด์ใหม่",
-        "sourceBasis": "Public RSS headlines only",
-        "interpretation": "AI analysis / sales hypothesis; verify against source"
-      }
-    },
-    {
-      "id": "24a1733ca8bb",
-      "brandName": "Direct",
-      "companyName": "Direct",
-      "industry": "Consumer / Other",
-      "brandType": "Emerging / Social-first",
-      "thailandEvidence": "Meta เปิดตัว Direct แอปแชตตัวใหม่ของ Instagram ประเดิมให้คนไทยได้ลองเล่นก่อนใคร",
-      "buyingSignal": "Major product launch",
-      "signalDate": "2026-11-30",
-      "whyNow": "Meta เปิดตัว Direct แอปแชตตัวใหม่ของ Instagram ประเดิมให้คนไทยได้ลองเล่นก่อนใคร",
-      "momentum": "Active",
-      "revenueMinM": 1.5,
-      "revenueMaxM": 4,
-      "score": 79,
-      "scores": {
-        "thailand_relevance": 18,
-        "buying_signal_strength": 19,
-        "revenue_potential": 13,
-        "ooh_fit": 10,
-        "momentum": 4,
-        "timing": 10,
-        "evidence_quality": 5
-      },
-      "priority": "HIGH",
-      "isNew": false,
-      "isUpdated": true,
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE84UzJXVENUOTllR0FOSGQyalB3Vm5rWGx1SkphQ05wOHZvNG1IQVk0V1RwNjhOZDlwaW9VZU5sUE5PREpJaFVVaGRYUl9IZnVZclBNbmxJdU5Lam1JSzAwUTFEQnE4Q09kTmxLNThlWUYtU3VSSHpfQW1KNFBqZw?oc=5",
-          "label": "Thisisgame Thailand"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRVV0Z29XbW1mdmItbEdxdVozVklQb1U0SXgwR2hkc042MUpFTlQ4LVFJU2xBR1pEeEJzNXdWRzhVUnpLREtmLUpyVGRaeGdQM0REenR0c2RoZzVmNERaanVKSWtHSTBBQTV4Y2ZYSjdfeHlIaU5FZDY2TWNuVEFKTmpBUQ?oc=5",
-          "label": "DroidSans"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9YbWFLRXhnaUc1WG00Z09aMGtmSGNnNHB0U0lSUlQ2OGJ4ci1SSDJjNGwxREE5cS15WGpDcGFiWHpVaUpLcFdzRm5SbXhUTGVEdlNqbndrUzF3NWtuNEZMdkNPT2ZVajdZelNv?oc=5",
-          "label": "springnews"
-        }
-      ],
-      "ai": {
-        "status": "validated",
-        "model": "gemini-3.1-flash-lite",
-        "confidence": 0.95,
-        "businessContext": "Meta เปิดตัวแอปแชต Direct แยกจาก Instagram โดยเลือกไทยเป็นตลาดทดสอบกลุ่มแรก",
-        "whyNow": "การเลือกไทยเป็นตลาดทดสอบแสดงถึงความสำคัญของฐานผู้ใช้ Instagram ในไทยต่อการพัฒนาฟีเจอร์ใหม่ของ Meta",
-        "salesAngle": "เป้าหมายหลักของการทดสอบแอป Direct ในตลาดไทยคือการเพิ่ม Engagement หรือการสร้างฟีเจอร์ใหม่",
-        "nextBestAction": "สอบถามข้อมูลจากตัวแทน Meta Thailand เกี่ยวกับวัตถุประสงค์ของการทดสอบแอปในไทย",
+        "confidence": 0.9,
+        "businessContext": "Vivienne Westwood จัดนิทรรศการ 'Vivienne Westwood & Jewellery' ครั้งแรกในไทยที่เซ็นทรัลชิดลม รวบรวมผลงานกว่า 600 ชิ้น",
+        "whyNow": "แบรนด์ต้องการสร้างประสบการณ์พิเศษและตอกย้ำตัวตนผ่านไลน์สินค้าจิวเวลรีในตลาดไทย",
+        "salesAngle": "การจัดนิทรรศการระดับโลกในไทยมีวัตถุประสงค์ในการสร้างความผูกพันกับกลุ่มลูกค้าลักชูรีอย่างไร",
+        "nextBestAction": "ติดต่อตัวแทนแบรนด์เพื่อสอบถามถึงกิจกรรมส่งเสริมการขายที่เกี่ยวข้องกับนิทรรศการ",
         "sourceBasis": "Public RSS headlines only",
         "interpretation": "AI analysis / sales hypothesis; verify against source"
       }
@@ -250,10 +250,10 @@
         "status": "validated",
         "model": "gemini-3.1-flash-lite",
         "confidence": 0.95,
-        "businessContext": "Honda เปิดตัวและเริ่มผลิตรถยนต์รุ่น Avancier ในไทยเป็นที่แรกของโลก",
-        "whyNow": "การเปิดตัวรถรุ่นใหม่ในไทยสะท้อนถึงความสำคัญของฐานการผลิตไทยในกลยุทธ์รถยนต์ Hybrid ของ Honda",
-        "salesAngle": "กลยุทธ์การทำตลาดรถยนต์ Hybrid รุ่นใหม่ในไทยมีจุดเน้นที่กลุ่มลูกค้ากลุ่มใด",
-        "nextBestAction": "ติดต่อฝ่ายสื่อสารองค์กรของ Honda เพื่อสอบถามถึงแผนการเปิดตัวและกิจกรรมส่งเสริมการขาย",
+        "businessContext": "Honda เปิดตัวรถยนต์รุ่นใหม่ Honda Avancier ในไทยเป็นที่แรกของโลก พร้อมเริ่มเดินสายการผลิตในประเทศ",
+        "whyNow": "บริษัทต้องการรุกตลาด SUV ระดับ Flagship ด้วยเทคโนโลยี Hybrid เพื่อตอบสนองความต้องการรถยนต์พลังงานสะอาด",
+        "salesAngle": "การเลือกไทยเป็นฐานการผลิตและเปิดตัวที่แรกของโลกสะท้อนถึงความสำคัญของตลาดไทยต่อกลยุทธ์ระดับภูมิภาคอย่างไร",
+        "nextBestAction": "ประสานงานกับฝ่ายสื่อสารองค์กรเพื่อสอบถามถึงแผนการตลาดและการสร้างความเชื่อมั่นในรุ่นใหม่",
         "sourceBasis": "Public RSS headlines only",
         "interpretation": "AI analysis / sales hypothesis; verify against source"
       }
@@ -293,11 +293,11 @@
       "ai": {
         "status": "validated",
         "model": "gemini-3.1-flash-lite",
-        "confidence": 0.95,
-        "businessContext": "LEAPMOTOR เปิดตัวรถยนต์ไฟฟ้า B03X ในไทยพร้อมแผนการลงทุนในประเทศ",
-        "whyNow": "การเปิดตัวด้วยราคาพิเศษแสดงถึงความต้องการชิงส่วนแบ่งการตลาดรถยนต์ไฟฟ้าในไทยอย่างจริงจัง",
-        "salesAngle": "แผนการสร้างความเชื่อมั่นในแบรนด์และบริการหลังการขายสำหรับรถยนต์ไฟฟ้าแบรนด์ใหม่ในไทยเป็นอย่างไร",
-        "nextBestAction": "นัดหมายพูดคุยกับผู้บริหารของ LEAPMOTOR ในไทยเพื่อสอบถามถึงแผนการขยายตลาด",
+        "confidence": 0.9,
+        "businessContext": "LEAPMOTOR เปิดตัวรถยนต์ไฟฟ้า B-SUV รุ่น B03X ในราคาพิเศษ 499,000 บาท พร้อมเผยแผนการลงทุนในไทย",
+        "whyNow": "บริษัทต้องการชิงส่วนแบ่งตลาดรถยนต์ไฟฟ้าในกลุ่มราคาเข้าถึงง่ายและสร้างฐานการผลิตในไทย",
+        "salesAngle": "แผนการลงทุนในไทยของ LEAPMOTOR มีเป้าหมายในการสร้างความยั่งยืนให้กับแบรนด์ในระยะยาวอย่างไร",
+        "nextBestAction": "นัดหมายทีมบริหารเพื่อสอบถามถึงแผนการขยายเครือข่ายศูนย์บริการและกลยุทธ์การตลาด",
         "sourceBasis": "Public RSS headlines only",
         "interpretation": "AI analysis / sales hypothesis; verify against source"
       }
@@ -337,11 +337,11 @@
       "ai": {
         "status": "validated",
         "model": "gemini-3.1-flash-lite",
-        "confidence": 0.85,
-        "businessContext": "แบรนด์รถยนต์ไฟฟ้าจีน 3 แบรนด์ ได้แก่ Li Auto, VOYAH และ LUXEED มีแผนเข้าสู่ตลาดไทย",
-        "whyNow": "แม้จะมีปัจจัยเรื่องภาษี แต่แบรนด์รถยนต์ไฟฟ้าจีนยังคงให้ความสนใจตลาดไทยอย่างต่อเนื่อง",
-        "salesAngle": "ความพร้อมของแบรนด์ในการรับมือกับสภาวะการแข่งขันในตลาดรถยนต์ไฟฟ้าไทยเป็นอย่างไร",
-        "nextBestAction": "ติดตามข่าวสารการจดทะเบียนบริษัทหรือการแต่งตั้งตัวแทนจำหน่ายอย่างเป็นทางการในไทย",
+        "confidence": 0.95,
+        "businessContext": "แบรนด์รถยนต์ไฟฟ้าจากจีน Li Auto และ VOYAH มีแผนเตรียมเข้าทำตลาดในประเทศไทย",
+        "whyNow": "เป็นการขยายฐานการผลิตและจำหน่ายในตลาดรถยนต์ไฟฟ้าไทยที่กำลังเติบโต",
+        "salesAngle": "กลยุทธ์การสร้างแบรนด์และการสื่อสารการตลาดเพื่อรองรับการเปิดตัวแบรนด์ใหม่ในไทยเป็นอย่างไร",
+        "nextBestAction": "นัดหมายพูดคุยกับทีมวางแผนกลยุทธ์การตลาดเพื่อทำความเข้าใจเป้าหมายการเข้าสู่ตลาด",
         "sourceBasis": "Public RSS headlines only",
         "interpretation": "AI analysis / sales hypothesis; verify against source"
       }
@@ -382,10 +382,10 @@
         "status": "validated",
         "model": "gemini-3.1-flash-lite",
         "confidence": 0.95,
-        "businessContext": "แบรนด์แฟชั่นเกาหลี MUSINSA STANDARD เตรียมเข้าไทยผ่านเครือเซ็นทรัล โดยมีแผนเปิดสาขาแรกในปี 2570",
-        "whyNow": "การคว้าสิทธิ์ตัวแทนจำหน่ายเป็นก้าวสำคัญในการขยายธุรกิจแฟชั่นต่างประเทศเข้าสู่ตลาดไทย",
-        "salesAngle": "กลยุทธ์การวางตำแหน่งแบรนด์ในตลาดไทยจะเป็นอย่างไรเมื่อเทียบกับคู่แข่งในกลุ่มแฟชั่น",
-        "nextBestAction": "ติดต่อฝ่ายพัฒนาธุรกิจของเครือเซ็นทรัลเพื่อสอบถามถึงทิศทางการทำตลาดแบรนด์ใหม่",
+        "businessContext": "เครือเซ็นทรัลคว้าสิทธิ์ตัวแทนจำหน่ายแบรนด์แฟชั่นเกาหลี MUSINSA STANDARD เตรียมเปิดสาขาแรกในไทยปี 2570",
+        "whyNow": "ความนิยมในแฟชั่นเกาหลีในไทยยังคงสูงและบริษัทต้องการขยายพอร์ตโฟลิโอแบรนด์แฟชั่นให้ครอบคลุม",
+        "salesAngle": "การนำแบรนด์แฟชั่นเกาหลีเข้ามาทำตลาดมีแผนการปรับตัวให้เข้ากับพฤติกรรมผู้บริโภคไทยอย่างไร",
+        "nextBestAction": "ติดต่อฝ่ายบริหารแบรนด์ในเครือเซ็นทรัลเพื่อสอบถามถึงความคืบหน้าและการเตรียมความพร้อมก่อนเปิดตัว",
         "sourceBasis": "Public RSS headlines only",
         "interpretation": "AI analysis / sales hypothesis; verify against source"
       }
@@ -425,59 +425,11 @@
       "ai": {
         "status": "validated",
         "model": "gemini-3.1-flash-lite",
-        "confidence": 0.95,
-        "businessContext": "Nara Group เจ้าของร้านอาหารหลายแบรนด์เตรียมรุกตลาดไทยด้วยการลงทุนในแบรนด์ระดับแมส",
-        "whyNow": "การปรับแผนมาลุยตลาดไทยหลังจากประสบความสำเร็จในต่างประเทศเป็นโอกาสในการขยายฐานธุรกิจในประเทศ",
-        "salesAngle": "แผนการขยายแบรนด์ระดับแมสในไทยจะเน้นไปที่รูปแบบร้านอาหารประเภทใด",
-        "nextBestAction": "นัดหมายกับผู้บริหาร Nara Group เพื่อสอบถามถึงแผนการขยายธุรกิจในไทย",
-        "sourceBasis": "Public RSS headlines only",
-        "interpretation": "AI analysis / sales hypothesis; verify against source"
-      }
-    },
-    {
-      "id": "2a2e21d43435",
-      "brandName": "KFC",
-      "companyName": "KFC",
-      "industry": "Food / QSR",
-      "brandType": "Established / Growing",
-      "thailandEvidence": "KFC ไม่หวั่นน้ำท่วม เดินหน้าขยายสาขา-รีแบรนด์ใหญ่",
-      "buyingSignal": "Expansion / new branches",
-      "signalDate": "2026-10-06",
-      "whyNow": "KFC ไม่หวั่นน้ำท่วม เดินหน้าขยายสาขา-รีแบรนด์ใหญ่",
-      "momentum": "Rising",
-      "revenueMinM": 3,
-      "revenueMaxM": 6,
-      "score": 77,
-      "scores": {
-        "thailand_relevance": 18,
-        "buying_signal_strength": 18,
-        "revenue_potential": 16,
-        "ooh_fit": 14,
-        "momentum": 6,
-        "timing": 10,
-        "evidence_quality": 5
-      },
-      "priority": "HIGH",
-      "isNew": false,
-      "isUpdated": false,
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5c1FqaTcwSkNUTFBUNTE3OHVELTJIX3lVVWlzdkJBWmdmYTlOZWRsSjlCV0ZkZW1BMzhrd201SFd4ckRCb1ptZm9UWlloOUFNVG5NTFpobFhVV1ZSZ3RfRQ?oc=5",
-          "label": "ผู้จัดการออนไลน์"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5qSkg2dmpTTTNab29UdHVBaVlRbXNhUDhIeXUxWUM4dXNYYmF0bGZrNFZhckd6b3ppMFNZMU9YdzV4MjdiTzllZU9HSnJwUEljSW1n?oc=5",
-          "label": "Positioningmag"
-        }
-      ],
-      "ai": {
-        "status": "validated",
-        "model": "gemini-3.1-flash-lite",
-        "confidence": 0.95,
-        "businessContext": "KFC ประเทศไทยประกาศเข้าสู่ยุคใหม่ด้วยการขยายสาขาและรีแบรนด์ครั้งใหญ่",
-        "whyNow": "การประกาศยกระดับประสบการณ์แบรนด์และเปิดสาขาใหม่ที่สยามเซ็นเตอร์เป็นสัญญาณของการปรับตัวครั้งสำคัญ",
-        "salesAngle": "ทิศทางการปรับภาพลักษณ์แบรนด์ (Rebrand) จะส่งผลต่อการสื่อสารการตลาดอย่างไร",
-        "nextBestAction": "ติดต่อฝ่ายการตลาดของ KFC ประเทศไทยเพื่อสอบถามถึงทิศทางการสื่อสารแบรนด์ในยุคใหม่",
+        "confidence": 0.85,
+        "businessContext": "Nara Group เจ้าของ 14 แบรนด์ร้านอาหารไทยที่มีชื่อเสียงในต่างประเทศ ประกาศแผนรุกตลาดไทยด้วยการลงทุนใน 'แบรนด์แมส'",
+        "whyNow": "บริษัทต้องการขยายฐานธุรกิจกลับมายังตลาดในประเทศหลังจากประสบความสำเร็จในระดับสากล",
+        "salesAngle": "การนำแบรนด์ที่ประสบความสำเร็จในต่างประเทศกลับมาทำตลาดในไทยมีกลยุทธ์การปรับตัวอย่างไรให้เข้ากับรสนิยมคนไทย",
+        "nextBestAction": "นัดหมายผู้บริหารเพื่อสอบถามถึงแผนการเปิดตัวแบรนด์ใหม่ในไทยและโอกาสในการร่วมมือ",
         "sourceBasis": "Public RSS headlines only",
         "interpretation": "AI analysis / sales hypothesis; verify against source"
       }
@@ -521,11 +473,11 @@
       "ai": {
         "status": "validated",
         "model": "gemini-3.1-flash-lite",
-        "confidence": 0.95,
-        "businessContext": "Meta One เปิดตัวบริการในไทยสำหรับ Facebook, Instagram และ WhatsApp โดยเน้นการอัปเกรดฟีเจอร์ AI",
-        "whyNow": "เป็นการขยายบริการแบบเสียค่าสมาชิกเข้าสู่ตลาดไทยเพื่อเพิ่มขีดความสามารถด้าน AI ให้ผู้ใช้งาน",
-        "salesAngle": "การปรับใช้ฟีเจอร์ AI ของ Meta One จะช่วยเพิ่มประสิทธิภาพในการทำธุรกิจบนแพลตฟอร์มได้อย่างไร",
-        "nextBestAction": "นัดหมายพูดคุยกับผู้ดูแลบัญชีธุรกิจเพื่อสอบถามถึงการใช้งานฟีเจอร์ AI ในเชิงพาณิชย์",
+        "confidence": 0.98,
+        "businessContext": "Meta เปิดตัวบริการ Meta One ในประเทศไทยอย่างเป็นทางการสำหรับผู้ใช้ Facebook, Instagram และ WhatsApp",
+        "whyNow": "เป็นการขยายบริการแบบสมัครสมาชิกเพื่อเพิ่มฟีเจอร์ AI ให้กับผู้ใช้งานในไทย",
+        "salesAngle": "การปรับเปลี่ยนรูปแบบการให้บริการแบบเสียค่าสมาชิกส่งผลต่อการเข้าถึงกลุ่มเป้าหมายอย่างไร",
+        "nextBestAction": "สอบถามข้อมูลเพิ่มเติมเกี่ยวกับแนวทางการสื่อสารกับผู้ใช้งานในรูปแบบสมาชิก",
         "sourceBasis": "Public RSS headlines only",
         "interpretation": "AI analysis / sales hypothesis; verify against source"
       }
@@ -567,17 +519,61 @@
         "model": "gemini-3.1-flash-lite",
         "confidence": 0.95,
         "businessContext": "TSUTAYA BOOKSTORE เตรียมเปิดสาขาแรกในประเทศไทย",
-        "whyNow": "เป็นการขยายธุรกิจร้านหนังสือและพื้นที่ไลฟ์สไตล์เข้ามาในตลาดไทยเป็นครั้งแรก",
-        "salesAngle": "กลยุทธ์การสร้างประสบการณ์ลูกค้าในพื้นที่ร้านหนังสือรูปแบบใหม่ของ TSUTAYA เป็นอย่างไร",
-        "nextBestAction": "ติดต่อทีมบริหารเพื่อสอบถามถึงแนวทางการสร้างความร่วมมือในพื้นที่สาขาใหม่",
+        "whyNow": "เป็นการขยายธุรกิจร้านหนังสือและไลฟ์สไตล์เข้ามาในตลาดไทย",
+        "salesAngle": "การสร้างประสบการณ์ลูกค้าในร้านหนังสือรูปแบบใหม่ในไทยมีกลยุทธ์อย่างไร",
+        "nextBestAction": "นัดพบผู้บริหารเพื่อทำความเข้าใจแนวคิดการสร้างพื้นที่ไลฟ์สไตล์",
         "sourceBasis": "Public RSS headlines only",
         "interpretation": "AI analysis / sales hypothesis; verify against source"
       }
     },
     {
-      "id": "99f819ac1f56",
-      "brandName": "Hyundai new STARIA Hybrid",
-      "companyName": "Hyundai new STARIA Hybrid",
+      "id": "106b2769c9a7",
+      "brandName": "ล่าเมียว",
+      "companyName": "ล่าเมียว",
+      "industry": "Food / QSR",
+      "brandType": "Established / Growing",
+      "thailandEvidence": "#ล่าเมียว ร้านจีนของคนไทย จ่อระดมทุนผ่าน #LiVEx เตรียมดึง ‘เจลาโต้จีน’ เปิดเพิ่ม เชื่อ ‘อาหารจีน’ เบียด ‘อาหารเกาหลี’ เร็วๆ นี้ . นี่คือยุคสมัยของอาหารจีน! คุยกับ “แอมป์-รัตตรุจน์” ผู้ก่อตั้ง “ล่าเมียว” ขยายจากร้านหมาล่าบาร์ สู่อาณาจักร “SpicyCat F&B Group” วางเป้าเบอร์หนึ่งอาหารจีนในไทย เตรียมระดมทุน 25 ล้านบาทผ่านตลาด “LiVEx” อีก 3 ปีขยับสู่ “MAI” แง้มปีหน้าดึงเจลาโต้-เบเกอรี่เบอร์ 1 จีนปักหมุดเพิ่ม . กระแสความนิยมอาหารจีนค่อยๆ ก่อตัว จนทำให้ “แอมป์-รัตตรุจน์ ทองประดิษฐ์” ตัดสินใจเปิดร้านอาหารจีนแบบ “หมาล่าทั่ง” ในวันที่ยังไม่มีใครนำตู้หมาล่าบาร์เข้ามาทำตลาดในไทยตั้งแต่ 8 ปีก่อนหน้า จนถึงวันนี้ธุรกิจอาหารจีนของ “แอมป์” ขยายขอบเขตจนกลายเป็นอาณาจักรร้านอาหารจีนภายใต้เครือ “SpicyCat F&B Group” พร้อมกับเป้าหมายพาธุรกิจเข้าตลาดหุ้น MAI ภายใน 3 ปีนับจากนี้ . “แอมป์” ระบุว่า ที่ผ่านมาเทรนด์อาหารต่างชาติในไทยมีอาหารญี่ปุ่นเป็นเบอร์หนึ่งมาโดยตลอด รองลงมาเป็นอาหารเกาหลี และอาหารจีนเป็นลำดับถัดมา แต่ปัจจุบันและอนาคตคาดว่า จะมีการเปลี่ยนแปลงที่ชัดเจนมากขึ้น “อาหารจีน” มีแนวโน้มแซง “อาหารเกาหลี”",
+      "buyingSignal": "Expansion / new branches",
+      "signalDate": "2026-11-03",
+      "whyNow": "#ล่าเมียว ร้านจีนของคนไทย จ่อระดมทุนผ่าน #LiVEx เตรียมดึง ‘เจลาโต้จีน’ เปิดเพิ่ม เชื่อ ‘อาหารจีน’ เบียด ‘อาหารเกาหลี’ เร็วๆ นี้ . นี่คือยุคสมัยของอาหารจีน! คุยกับ “แอมป์-รัตตรุจน์” ผู้ก่อตั้ง “ล่าเมียว” ขยายจากร้านหมาล่าบาร์ สู่อาณาจักร “SpicyCat F&B Group” วางเป้าเบอร์หนึ่งอาหารจีนในไทย เตรียมระดมทุน 25 ล้านบาทผ่านตลาด “LiVEx” อีก 3 ปีขยับสู่ “MAI” แง้มปีหน้าดึงเจลาโต้-เบเกอรี่เบอร์ 1 จีนปักหมุดเพิ่ม . กระแสความนิยมอาหารจีนค่อยๆ ก่อตัว จนทำให้ “แอมป์-รัตตรุจน์ ทองประดิษฐ์” ตัดสินใจเปิดร้านอาหารจีนแบบ “หมาล่าทั่ง” ในวันที่ยังไม่มีใครนำตู้หมาล่าบาร์เข้ามาทำตลาดในไทยตั้งแต่ 8 ปีก่อนหน้า จนถึงวันนี้ธุรกิจอาหารจีนของ “แอมป์” ขยายขอบเขตจนกลายเป็นอาณาจักรร้านอาหารจีนภายใต้เครือ “SpicyCat F&B Group” พร้อมกับเป้าหมายพาธุรกิจเข้าตลาดหุ้น MAI ภายใน 3 ปีนับจากนี้ . “แอมป์” ระบุว่า ที่ผ่านมาเทรนด์อาหารต่างชาติในไทยมีอาหารญี่ปุ่นเป็นเบอร์หนึ่งมาโดยตลอด รองลงมาเป็นอาหารเกาหลี และอาหารจีนเป็นลำดับถัดมา แต่ปัจจุบันและอนาคตคาดว่า จะมีการเปลี่ยนแปลงที่ชัดเจนมากขึ้น “อาหารจีน” มีแนวโน้มแซง “อาหารเกาหลี”",
+      "momentum": "Rising",
+      "revenueMinM": 3,
+      "revenueMaxM": 6,
+      "score": 75,
+      "scores": {
+        "thailand_relevance": 18,
+        "buying_signal_strength": 18,
+        "revenue_potential": 16,
+        "ooh_fit": 14,
+        "momentum": 6,
+        "timing": 10,
+        "evidence_quality": 3
+      },
+      "priority": "HIGH",
+      "isNew": false,
+      "isUpdated": false,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMisgdBVV95cUxQNW1uU2N5RXRXalJEMDZwTTU3QXo3NUh0cDhMOWlDQXhnUktRN19EN3luT2xScGtudGhHc0hoQmJzTXNMc1VjWDdlc2RFZ2lfYkVOSnJrSFF5U053MS13ZzZHQk5seE8wNll5MzZoRnJ2UkFxaHdpa3V5M0szTDNEdkswYXRNR2FLTEtqTklNOGU1cmxZZTQyV21hdGRVVjZzTTdndHF6bW9RR2RfNkRYMW1vRzFkZF8xMGZPSThJNURmaWY5RzJJeUhiT0RqaE9HSVZzeUhqYmtQQkd5M3gzNXlLQnJkcjhING54QWlFN0d3NjJZb1Y4d25nUkEyQVZFTUlPd0VOeVpaSnc3NnQ4d0lBeVFJelRSYUY4Wm5uWEF6N18zYm1MSjF2V1cwSEtsTTNVVUw2azdPUFNWWm9OU1BQR19uT08taDZMVmJ5Nkd5Sk5uM0hQSDVfZ0g1a1ljZ0tGSlUwelptTGRMNlQ1SVc1dFZWM3d3bW5HejE1R3dOZXJSYW5GY21ORkpaSDVkR196NWMwR1V2ZXZweWdsdUJGaU5RZWF0ekN5cG9ZV1FERVhaenlTRnN0U09rZTRHOVpEcjZsVkxtLWoybVdsUGJaWFpMNTk4NVFDYzNNaERmTkxFdGFpeGRQMFBlVXVyTXY2Z2d4dXA5WWx5azl1Zy1LSTlwaUstcEJTZWp1bXZqYjhWbXc2NXlCZUlBaC1zQ0E5WlIxc0ljMVJOd1BsenBIS3RTZndieUNlMnZETExzRlRhMUVNWkdLdHRzdTVURTlHcndSSU9JMDNzTDBCbGxVSzQtRzg1MzR6dk9wSndfeGFQRWstSDQxcXR0S2pHQl92TGlBTzMyellaUWpwTWNkME5PMGluUDEwNXppa3l3UENGdUNBblpQZmwwdHBscnYtaTRHaXdvUi1jME9kYmYzZHpqV3laSEZqNk56bjUxTU00M2FyRVFfOFlQR3RBa1lqOXBCRDNjWU1HYXFkV2hNTjJueURRQWx0bmMxT216ajdIUGlIbnAzV1hTcGFUT19WTVhBaEVVYkppMHNaVkI3OTEtU0xMbjVBTHg0WGc3T0JqNVI1QkpqUlNXZ3h0RHE0R0VYb1ZYbldTOThrbjh2SFRkc0RkT2VXc091TE5MT1VidjJLeEZXMDExYndmZVUxTGlKOTk4enliano4SFhaX1FlSkJWa1hTaW9zWC10bE5BVngwcGpfZHp1LXdReThWQkE0MjZwLU1PUW1nRGhR?oc=5",
+          "label": "Facebook"
+        }
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
+        "confidence": 0.9,
+        "businessContext": "SpicyCat F&B Group เจ้าของร้านล่าเมียว เตรียมระดมทุน 25 ล้านบาทผ่านตลาด LiVEx เพื่อขยายธุรกิจและเตรียมเข้าตลาด MAI ใน 3 ปี พร้อมแผนนำเข้าแบรนด์เจลาโต้และเบเกอรี่จากจีน",
+        "whyNow": "กระแสความนิยมอาหารจีนในไทยเติบโตสูงและบริษัทต้องการเร่งขยายอาณาจักรธุรกิจอาหารเพื่อก้าวสู่การเป็นเบอร์หนึ่ง",
+        "salesAngle": "การขยายพอร์ตโฟลิโอแบรนด์ใหม่จากจีนมีแผนการบริหารจัดการห่วงโซ่อุปทานและการตลาดอย่างไรให้สอดคล้องกับเป้าหมายการเข้าตลาดหลักทรัพย์",
+        "nextBestAction": "ติดต่อผู้บริหารเพื่อสอบถามถึงความต้องการพันธมิตรทางธุรกิจในการรองรับการขยายสาขาและแบรนด์ใหม่",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
+    },
+    {
+      "id": "15ee2ecffff5",
+      "brandName": "MPV",
+      "companyName": "MPV",
       "industry": "Entertainment",
       "brandType": "Established / Growing",
       "thailandEvidence": "ฮุนได เสริมแกร่งจุดแข็ง-เปิดเกมเขย่าตลาด MPV ด้วย Hybrid 11 ที่นั่ง ครั้งแรกในไทย เปิดตัว “Hyundai new STARIA Hybrid” คันเดียวครบ เพื่อครอบครัว-ธุรกิจ-เดินทางไกล ราคาเริ่มต้น 2.099 ล้านบาท",
@@ -609,11 +605,11 @@
       "ai": {
         "status": "validated",
         "model": "gemini-3.1-flash-lite",
-        "confidence": 0.95,
-        "businessContext": "ฮุนไดเปิดตัว Hyundai new STARIA Hybrid รถยนต์ MPV 11 ที่นั่งระบบไฮบริดครั้งแรกในไทย",
-        "whyNow": "เป็นการรุกตลาดรถยนต์ MPV ด้วยเทคโนโลยีไฮบริดเพื่อตอบโจทย์กลุ่มครอบครัวและธุรกิจ",
-        "salesAngle": "การนำรถยนต์ MPV ไฮบริดมาใช้ในองค์กรจะช่วยลดต้นทุนการดำเนินงานและภาพลักษณ์ความยั่งยืนได้อย่างไร",
-        "nextBestAction": "นัดหมายตัวแทนจำหน่ายเพื่อสอบถามข้อมูลเชิงลึกเกี่ยวกับโซลูชันสำหรับกลุ่มลูกค้าองค์กร",
+        "confidence": 0.85,
+        "businessContext": "ฮุนไดเปิดตัว Hyundai new STARIA Hybrid ในไทยเป็นครั้งแรก",
+        "whyNow": "เป็นการเสริมความแข็งแกร่งในตลาดรถยนต์ MPV ด้วยเทคโนโลยีไฮบริด",
+        "salesAngle": "การสื่อสารจุดเด่นของรถยนต์ไฮบริด 11 ที่นั่งเพื่อตอบโจทย์กลุ่มครอบครัวและธุรกิจเป็นอย่างไร",
+        "nextBestAction": "สอบถามทีมการตลาดเกี่ยวกับแผนการสื่อสารผลิตภัณฑ์ใหม่",
         "sourceBasis": "Public RSS headlines only",
         "interpretation": "AI analysis / sales hypothesis; verify against source"
       }
@@ -654,46 +650,13 @@
         "status": "validated",
         "model": "gemini-3.1-flash-lite",
         "confidence": 0.95,
-        "businessContext": "SHISEIDO เปิดตัวผลิตภัณฑ์ใหม่ NEW ULTIMUNE Power Infusing Serum ในตลาดไทย",
-        "whyNow": "เป็นการตอกย้ำความเป็นผู้นำในตลาด Prestige Skincare ด้วยการนำเสนอสูตรผลิตภัณฑ์ใหม่",
-        "salesAngle": "กลยุทธ์การสื่อสารเพื่อรักษาฐานลูกค้ากลุ่มพรีเมียมในตลาดสกินแคร์ไทยมีการปรับเปลี่ยนอย่างไร",
-        "nextBestAction": "นัดหมายทีมการตลาดเพื่อสอบถามถึงแนวทางการทำกิจกรรมส่งเสริมการขายสำหรับผลิตภัณฑ์ใหม่",
+        "businessContext": "SHISEIDO เปิดตัวผลิตภัณฑ์เซรั่มสูตรใหม่เพื่อตอกย้ำความเป็นผู้นำตลาดสกินแคร์ระดับพรีเมียมในไทย",
+        "whyNow": "เป็นการกระตุ้นยอดขายและรักษาฐานลูกค้าในกลุ่มผลิตภัณฑ์บำรุงผิว",
+        "salesAngle": "กลยุทธ์การสร้างความแตกต่างของผลิตภัณฑ์ใหม่ในตลาดสกินแคร์ที่มีการแข่งขันสูงคืออะไร",
+        "nextBestAction": "นัดหมายทีมแบรนด์เพื่อหารือเกี่ยวกับกิจกรรมส่งเสริมการขาย",
         "sourceBasis": "Public RSS headlines only",
         "interpretation": "AI analysis / sales hypothesis; verify against source"
       }
-    },
-    {
-      "id": "dfceb2d131fa",
-      "brandName": "เวที IMF-World Bank",
-      "companyName": "เวที IMF-World Bank",
-      "industry": "Banking / Finance",
-      "brandType": "Established / Growing",
-      "thailandEvidence": "เวที IMF-World Bank รีแบรนด์ประเทศไทย กลับมา ‘ยืนเด่น’ บนเวทีโลก . ดร.เอกนิติ นิติทัณฑ์ประภาศ รองนายกรัฐมนตรี และรัฐมนตรีว่าการกระทรวงการคลัง เผยถึงความสำเร็จในการเป็นเจ้าภาพจัดงานประชุมผู้ว่าการธนาคารโลกและกองทุนการเงินระหว่างประเทศ (IMF-World Bank) ว่าเป็นจุดเ",
-      "buyingSignal": "Rebrand",
-      "signalDate": "2026-10-17",
-      "whyNow": "เวที IMF-World Bank รีแบรนด์ประเทศไทย กลับมา ‘ยืนเด่น’ บนเวทีโลก . ดร.เอกนิติ นิติทัณฑ์ประภาศ รองนายกรัฐมนตรี และรัฐมนตรีว่าการกระทรวงการคลัง เผยถึงความสำเร็จในการเป็นเจ้าภาพจัดงานประชุมผู้ว่าการธนาคารโลกและกองทุนการเงินระหว่างประเทศ (IMF-World Bank) ว่าเป็นจุดเ",
-      "momentum": "Active",
-      "revenueMinM": 3,
-      "revenueMaxM": 6,
-      "score": 74,
-      "scores": {
-        "thailand_relevance": 14,
-        "buying_signal_strength": 15,
-        "revenue_potential": 16,
-        "ooh_fit": 14,
-        "momentum": 4,
-        "timing": 8,
-        "evidence_quality": 3
-      },
-      "priority": "HIGH",
-      "isNew": false,
-      "isUpdated": true,
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMi0gZBVV95cUxPOFowM2VuOV9OZGNJX2YxY2VxWnJSbTN5RG1MLUxoR2JJZ01rX2xDbHdyUXJXOExwNVlqa0U2b1RlVng0Tk95cDNiVzN3VVpfU2dyeDBlZngxZjd4c3FlOWJZc0M1QXhBbVliRTdMOUR1eFdsYmpTaUlmZ08ta0dXcEtsRlhZd2xoSHdCcWpFaTN1dTlsWXktejVsYjhrcEFjbXh6RUgtSVRSOFpsRF9BbndrTHpMSGNfcTlIeGxEN2pDV3V5VS0zVFhBRzdVMi10a0NFNHVhM0RTUDEtcXBiUFpzZW9rUkxKRWwzeHZobFVacVh2ZVI5aS0zMWR4ZGNfaktHaW1wQWVpM1VBdHYwYXVMWFBvWGxyQUUwaWZYUC1CLWhfdGIwa2hlYW1lY1pUNGhwS0h5LUUtMUFKNWd1ckFsTHdLdVFSVmVlV3pjQXk3RU9ydzNISnl4MWZRTERlTkhDaklscEFvZW5ZWVJsaW9hYklEdUhiSS13cHpVT01UTzY5WUFZSm16S2tSTmhfbFB5OExXLU9IeWVJejBVMTVod1BqTTZlMHFDdGlhT1BrMUw3eUtzZTRwRk9fR3ZlWHlHUzg1bFRBY0JVRFZTbURUVWJOUEZRa1VfR3RkVEdob2RfdVJMR2J1RjZFMF9kWTFvRXdHSExrLUFPcTRIZjFUa2h2d3UwTzdEWktaTGFXUVQzcGtoa28teThCSFQtZUpCNjVEZkYwQTZWaVRWRTI4QXBHNWlaZDRQVkhTWXpFQ00yeGoyM0V6a1BuY1NONnNGWkxPQnF2ai1fX0IyakZYeVNvTlUwUmVRbU9vdmRONU1IbDNMdTZzYW4ySWRybHVZeUJlNGF2S3RwX1dpOUlRMzVOa2pwSXF3WmwtWEZmX1dpYTRZQUxHbDQtcW02SGFOb0EzaExEUjJGZ2p0MkdkUExTaUl1bmktRTFuTHF3dDZOOHpJcXVBNS1jX21aT1YyQ21sb0dCby1vcW1pYmJKV1I4dkRYdkR4aUQ2YlBKU09mWjNvWmljWjFFRnFvZUVDUnNZZUo1R1V0akxsRmZoNDVRM0xpdEpha2pkUGNKcFdsZWVxYXFpU2RmdEpDcC1vbFVSX2E0RzZPNi0tcjJB?oc=5",
-          "label": "Facebook"
-        }
-      ]
     },
     {
       "id": "dc6cc87bc8ea",
@@ -740,31 +703,141 @@
         "model": "gemini-3.1-flash-lite",
         "confidence": 0.95,
         "businessContext": "YO-CHI แบรนด์โฟรเซนโยเกิร์ตจากออสเตรเลียเปิดสาขาแรกในไทยที่เซ็นทรัลเวิลด์",
-        "whyNow": "เป็นการขยายสาขาเข้ามาในไทยโดยชูคอนเซปต์ผับไร้แอลกอฮอล์เพื่อตอบโจทย์เทรนด์สุขภาพ",
-        "salesAngle": "การสร้างจุดขายที่แตกต่างในตลาดขนมหวานเพื่อดึงดูดกลุ่มคนรักสุขภาพในไทยมีแนวทางอย่างไร",
-        "nextBestAction": "ติดต่อผู้บริหารสาขาเพื่อสอบถามถึงแผนการขยายสาขาในอนาคต",
+        "whyNow": "เป็นการนำเสนอโมเดลธุรกิจใหม่ในรูปแบบผับไร้แอลกอฮอล์เพื่อตอบโจทย์เทรนด์สุขภาพ",
+        "salesAngle": "การสร้างกระแสในตลาดขนมหวานเพื่อสุขภาพในไทยมีแนวทางอย่างไร",
+        "nextBestAction": "ติดต่อผู้ดูแลแบรนด์เพื่อสอบถามถึงแผนการขยายสาขาในอนาคต",
         "sourceBasis": "Public RSS headlines only",
         "interpretation": "AI analysis / sales hypothesis; verify against source"
       }
     },
     {
-      "id": "fb7f4139170d",
-      "brandName": "กรุงศรีเร่งดันสินเชื่อความยั่งยืนแตะ 332",
-      "companyName": "กรุงศรีเร่งดันสินเชื่อความยั่งยืนแตะ 332",
-      "industry": "Banking / Finance",
+      "id": "aa349d47a6e5",
+      "brandName": "Acne Studios",
+      "companyName": "Acne Studios",
+      "industry": "Consumer / Other",
       "brandType": "Established / Growing",
-      "thailandEvidence": "กรุงศรีเร่งดันสินเชื่อความยั่งยืนแตะ 332,858 ล้านบาท พร้อมเปิด 3 กลยุทธ์ขยายธุรกิจไทยสู่ตลาดโลก",
-      "buyingSignal": "Expansion / new branches",
-      "signalDate": "2026-12-03",
-      "whyNow": "กรุงศรีเร่งดันสินเชื่อความยั่งยืนแตะ 332,858 ล้านบาท พร้อมเปิด 3 กลยุทธ์ขยายธุรกิจไทยสู่ตลาดโลก",
-      "momentum": "Rising",
-      "revenueMinM": 5,
-      "revenueMaxM": 10,
+      "thailandEvidence": "Acne Studios เปิดตัวแคมเปญใหม่พร้อมแคปซูลคอลเล็กชั่นพิเศษ ฉลองครบรอบ 30 ปี",
+      "buyingSignal": "Major product launch",
+      "signalDate": "2026-09-11",
+      "whyNow": "Acne Studios เปิดตัวแคมเปญใหม่พร้อมแคปซูลคอลเล็กชั่นพิเศษ ฉลองครบรอบ 30 ปี",
+      "momentum": "Active",
+      "revenueMinM": 1.5,
+      "revenueMaxM": 4,
       "score": 73,
       "scores": {
         "thailand_relevance": 14,
-        "buying_signal_strength": 18,
+        "buying_signal_strength": 19,
+        "revenue_potential": 13,
+        "ooh_fit": 10,
+        "momentum": 4,
+        "timing": 10,
+        "evidence_quality": 3
+      },
+      "priority": "HIGH",
+      "isNew": true,
+      "isUpdated": false,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1EdXZrZURyUmNPT040X1RjeDUzeFdLX0FlSTd5Z21pMHBuZ1ZEcVVBZjVfSTdKOHZtbjFJc1lkQnpwMnZfcHh0a3ZEOE1iYkdzSG56emFjejlrbzJ0SkF6aWtfcXpkaGVPRXRXd0d0N0hPdGRoMmpRSA?oc=5",
+          "label": "GQThailand"
+        }
+      ]
+    },
+    {
+      "id": "3393ef70f41d",
+      "brandName": "IHG",
+      "companyName": "IHG",
+      "industry": "Travel / Airline",
+      "brandType": "Established / Growing",
+      "thailandEvidence": "“ทำไมต้องกรุงเทพฯ? เบื้องหลัง IHG เลือกไทย เป็น Launchpad แบรนด์ระดับโลก เปิดโรงแรม Ruby สาทร",
+      "buyingSignal": "Major product launch",
+      "signalDate": "2026-10-29",
+      "whyNow": "“ทำไมต้องกรุงเทพฯ? เบื้องหลัง IHG เลือกไทย เป็น Launchpad แบรนด์ระดับโลก เปิดโรงแรม Ruby สาทร",
+      "momentum": "Active",
+      "revenueMinM": 5,
+      "revenueMaxM": 10,
+      "score": 72,
+      "scores": {
+        "thailand_relevance": 14,
+        "buying_signal_strength": 19,
         "revenue_potential": 18,
+        "ooh_fit": 14,
+        "momentum": 4,
+        "timing": 10,
+        "evidence_quality": 3
+      },
+      "priority": "HIGH",
+      "isNew": false,
+      "isUpdated": false,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdlpvSEZITV9oQkxyWW1ldTlWRS1TekpDNVpaZExWdTZfV2FZbkk1b3A3ZWJtdVpMd0VkZWxPck5tempheUk2bWx6QlphV0hpX0NNTk9TTWluTHJ4TzQwWlR0bGpZdUNjaXMwak1NcFJ5ejAyVUExRmczc3VydklVeEs0SQ?oc=5",
+          "label": "thairath.co.th"
+        }
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
+        "confidence": 0.95,
+        "businessContext": "IHG เลือกไทยเป็นฐานการเปิดตัวแบรนด์โรงแรม Ruby แห่งใหม่ที่สาทร",
+        "whyNow": "เป็นการขยายพอร์ตโฟลิโอโรงแรมระดับโลกเข้ามาในกรุงเทพฯ",
+        "salesAngle": "การวางตำแหน่งแบรนด์โรงแรมใหม่ในตลาดกรุงเทพฯ มีความท้าทายอย่างไร",
+        "nextBestAction": "นัดพบทีมบริหารแบรนด์เพื่อทำความเข้าใจกลุ่มเป้าหมายของโรงแรม",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
+    },
+    {
+      "id": "15e849b20ee1",
+      "brandName": "CBRE Thailand",
+      "companyName": "CBRE Thailand",
+      "industry": "Travel / Airline",
+      "brandType": "Established / Growing",
+      "thailandEvidence": "CBRE Thailand: Bangkok Hotels and Offices Gain Ground in Q3 2026 as Condominium Launches Stay Limited",
+      "buyingSignal": "Major product launch",
+      "signalDate": "2026-12-03",
+      "whyNow": "CBRE Thailand: Bangkok Hotels and Offices Gain Ground in Q3 2026 as Condominium Launches Stay Limited",
+      "momentum": "Active",
+      "revenueMinM": 5,
+      "revenueMaxM": 10,
+      "score": 72,
+      "scores": {
+        "thailand_relevance": 14,
+        "buying_signal_strength": 19,
+        "revenue_potential": 18,
+        "ooh_fit": 14,
+        "momentum": 4,
+        "timing": 10,
+        "evidence_quality": 3
+      },
+      "priority": "HIGH",
+      "isNew": false,
+      "isUpdated": false,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hYUZjdUctMzRxdEU1a2VJajJSaXl6RnhxR0ZOLXc2aXFiSVUyeEdOQ3JYZmExOEVBazJmaDdfOHg4TVpOSVFZakNvSnNMY2lqeUUwT1hJUnhaZEx0eWx0NkFFbWhhblNxQ2Jj?oc=5",
+          "label": "newswit"
+        }
+      ]
+    },
+    {
+      "id": "2a78cb8cd148",
+      "brandName": "แมคโดนัลด์ ประเทศไทย รุกหนักตอกย้ำผู้นำ QSR",
+      "companyName": "แมคโดนัลด์ ประเทศไทย รุกหนักตอกย้ำผู้นำ QSR",
+      "industry": "Food / QSR",
+      "brandType": "Established / Growing",
+      "thailandEvidence": "แมคโดนัลด์ ประเทศไทย รุกหนักตอกย้ำผู้นำ QSR ขยายสาขาอย่างต่อเนื่อง ปักหมุดสาขาใหม่ “ทองหล่อ” เจาะไลฟ์สไตล์คนเมือง",
+      "buyingSignal": "Expansion / new branches",
+      "signalDate": "2026-11-03",
+      "whyNow": "แมคโดนัลด์ ประเทศไทย รุกหนักตอกย้ำผู้นำ QSR ขยายสาขาอย่างต่อเนื่อง ปักหมุดสาขาใหม่ “ทองหล่อ” เจาะไลฟ์สไตล์คนเมือง",
+      "momentum": "Rising",
+      "revenueMinM": 3,
+      "revenueMaxM": 6,
+      "score": 71,
+      "scores": {
+        "thailand_relevance": 14,
+        "buying_signal_strength": 18,
+        "revenue_potential": 16,
         "ooh_fit": 14,
         "momentum": 6,
         "timing": 10,
@@ -775,95 +848,51 @@
       "isUpdated": false,
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXRElucXE3cVA3X0ozYTlZeWVrNU1TcWdwVm1jbEJVZTlfVXRYN25TVVFnclhXNG1DbjdTcFNqVG5HNlQ3aDdpeVctYnNGbkYtSFQxR3NYeGZBSHRCZjA0b1NWTmxwMm56OU1LdHhn?oc=5",
-          "label": "Head Topics"
-        }
-      ],
-      "ai": {
-        "status": "validated",
-        "model": "gemini-3.1-flash-lite",
-        "confidence": 0.85,
-        "businessContext": "กรุงศรีประกาศกลยุทธ์ขยายธุรกิจไทยสู่ตลาดโลกพร้อมดันสินเชื่อความยั่งยืน",
-        "whyNow": "เพื่อตอบรับเทรนด์การเงินยั่งยืนและขยายขีดความสามารถในการแข่งขันในระดับสากล",
-        "salesAngle": "กลยุทธ์การสนับสนุนสินเชื่อความยั่งยืนของธนาคารจะช่วยสนับสนุนธุรกิจของลูกค้าได้อย่างไร",
-        "nextBestAction": "นัดหมายเจ้าหน้าที่ฝ่ายสินเชื่อเพื่อสอบถามถึงเงื่อนไขและโอกาสสำหรับธุรกิจที่เน้นความยั่งยืน",
-        "sourceBasis": "Public RSS headlines only",
-        "interpretation": "AI analysis / sales hypothesis; verify against source"
-      }
-    },
-    {
-      "id": "c32f99a5e41e",
-      "brandName": "anitech",
-      "companyName": "anitech",
-      "industry": "Technology",
-      "brandType": "Established / Growing",
-      "thailandEvidence": "anitech เปิดตัวคอลเลกชันใหม่ ดึง Miffy และ Cat Company คาแรกเตอร์ไทยเอาใจคนรุ่นใหม่",
-      "buyingSignal": "Major product launch",
-      "signalDate": "2026-10-22",
-      "whyNow": "anitech เปิดตัวคอลเลกชันใหม่ ดึง Miffy และ Cat Company คาแรกเตอร์ไทยเอาใจคนรุ่นใหม่",
-      "momentum": "Active",
-      "revenueMinM": 1.5,
-      "revenueMaxM": 4,
-      "score": 73,
-      "scores": {
-        "thailand_relevance": 14,
-        "buying_signal_strength": 19,
-        "revenue_potential": 13,
-        "ooh_fit": 10,
-        "momentum": 4,
-        "timing": 10,
-        "evidence_quality": 3
-      },
-      "priority": "HIGH",
-      "isNew": false,
-      "isUpdated": true,
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4tSEMwcFlHLXlyaGtyQWphRlkyUk1IWEMwUmhqeWJYczZYVHpHVlV6aHYzazhHMFJmVVd2VjlydUkzRlhhSXV3dnBHRmtCdw?oc=5",
-          "label": "BT beartai"
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA3NFd5dC00N3pVOU45cjByWWxTQjZxQzM1dmp2R3phYllXYm9yWHo4S3daWlVqSk5rUFgtWGtWWFh4dDNmM0pSZHhNR1d2ZWVEcElWRA?oc=5",
+          "label": "Marketeer Online"
         }
       ],
       "ai": {
         "status": "validated",
         "model": "gemini-3.1-flash-lite",
         "confidence": 0.95,
-        "businessContext": "anitech เปิดตัวคอลเลกชันใหม่ร่วมกับ Miffy และ Cat Company",
-        "whyNow": "เป็นการใช้คาแรกเตอร์ยอดนิยมมาสร้างความน่าสนใจให้กับผลิตภัณฑ์เพื่อเจาะกลุ่มคนรุ่นใหม่",
-        "salesAngle": "การใช้กลยุทธ์ Character Marketing ช่วยเพิ่มยอดขายในกลุ่มสินค้าไลฟ์สไตล์ได้อย่างไร",
-        "nextBestAction": "นัดหมายทีมผลิตภัณฑ์เพื่อสอบถามถึงแผนการตลาดสำหรับคอลเลกชันใหม่",
+        "businessContext": "แมคโดนัลด์ ประเทศไทย ขยายสาขาใหม่ที่ทองหล่อเพื่อเจาะกลุ่มไลฟ์สไตล์คนเมือง",
+        "whyNow": "เพื่อตอกย้ำความเป็นผู้นำในตลาด QSR และเข้าถึงกลุ่มลูกค้าในทำเลศักยภาพ",
+        "salesAngle": "การขยายสาขาในทำเลทองหล่อมีกลยุทธ์การเข้าถึงกลุ่มลูกค้าคนเมืองที่แตกต่างจากสาขาอื่นอย่างไร",
+        "nextBestAction": "ติดต่อทีมการตลาดเพื่อสอบถามถึงแผนการขยายสาขาและกิจกรรมการตลาดในพื้นที่ใหม่",
         "sourceBasis": "Public RSS headlines only",
         "interpretation": "AI analysis / sales hypothesis; verify against source"
       }
     },
     {
-      "id": "c6944e4771ce",
-      "brandName": "Proraso",
-      "companyName": "Proraso",
-      "industry": "Consumer / Other",
+      "id": "e527e1239f3c",
+      "brandName": "แมคโดนัลด์ ประเทศไทย รุกหนัก QSR",
+      "companyName": "แมคโดนัลด์ ประเทศไทย รุกหนัก QSR",
+      "industry": "Food / QSR",
       "brandType": "Established / Growing",
-      "thailandEvidence": "Proraso เปิดตัวแคมเปญ \"The Gentlemen's Secret\" เผยเคล็ดลับการดูแลตัวเองของสุภาพบุรุษ 3 สไตล์ จากเส้นทางการแบรนด์ผลิตภัณฑ์โกนหนวดแบบฉบับอิตาเลี่ยนบาร์เบอร์ สู่ Grooming Ritual ในทุกวันของผู้ชายไทย [PR]",
-      "buyingSignal": "Major product launch",
-      "signalDate": "2026-11-03",
-      "whyNow": "Proraso เปิดตัวแคมเปญ \"The Gentlemen's Secret\" เผยเคล็ดลับการดูแลตัวเองของสุภาพบุรุษ 3 สไตล์ จากเส้นทางการแบรนด์ผลิตภัณฑ์โกนหนวดแบบฉบับอิตาเลี่ยนบาร์เบอร์ สู่ Grooming Ritual ในทุกวันของผู้ชายไทย [PR]",
-      "momentum": "Active",
-      "revenueMinM": 1.5,
-      "revenueMaxM": 4,
-      "score": 73,
+      "thailandEvidence": "แมคโดนัลด์ ประเทศไทย รุกหนัก QSR ขยายสาขาอย่างต่อเนื่อง ปักหมุดสาขาใหม่ “ทองหล่อ” เจาะไลฟ์สไตล์คนเมือง",
+      "buyingSignal": "Expansion / new branches",
+      "signalDate": "2026-10-21",
+      "whyNow": "แมคโดนัลด์ ประเทศไทย รุกหนัก QSR ขยายสาขาอย่างต่อเนื่อง ปักหมุดสาขาใหม่ “ทองหล่อ” เจาะไลฟ์สไตล์คนเมือง",
+      "momentum": "Rising",
+      "revenueMinM": 3,
+      "revenueMaxM": 6,
+      "score": 71,
       "scores": {
         "thailand_relevance": 14,
-        "buying_signal_strength": 19,
-        "revenue_potential": 13,
-        "ooh_fit": 10,
-        "momentum": 4,
+        "buying_signal_strength": 18,
+        "revenue_potential": 16,
+        "ooh_fit": 14,
+        "momentum": 6,
         "timing": 10,
         "evidence_quality": 3
       },
       "priority": "HIGH",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false,
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5fTEI2YVZIalR5YjJzTm1rT2ltRmlCWnJBbUlUb1E2S0FOU043WUMxRndKZDhYVWJzNTVleFdHTXFrd1o2SzdZMWtSaXF5d1o2QU1GcVVxWjZZc1JoU0FmLWRlc29GYzJmcllwaHBzWEJGNGpkUVRj?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0zYnppZU1FNXRCQlFmczJlSXJ2NzFWUWg5UlFVM3ZFUnJFd0wtb2NDN1A3OUdHaWJZRU00Z0F1Q2FBd1g0Vy1GeGxvcEV5WUV4VU9aZEttUWNpaThRcHI4bE1MX214TXJkc0FHRUhzbkZpU1pBR3dLT3FjMA?oc=5",
           "label": "Brand Buffet"
         }
       ],
@@ -871,54 +900,10 @@
         "status": "validated",
         "model": "gemini-3.1-flash-lite",
         "confidence": 0.95,
-        "businessContext": "Proraso เปิดตัวแคมเปญ The Gentlemen's Secret เพื่อโปรโมตผลิตภัณฑ์ดูแลหนวดเคราในไทย",
-        "whyNow": "เป็นการสร้างความตระหนักรู้ในแบรนด์ผ่านการนำเสนอ Grooming Ritual สำหรับผู้ชายไทย",
-        "salesAngle": "การสร้างพฤติกรรมการดูแลตัวเองในกลุ่มผู้ชายไทยผ่านแคมเปญแบรนด์มีผลตอบรับอย่างไร",
-        "nextBestAction": "นัดหมายทีมการตลาดเพื่อสอบถามถึงแผนการขยายฐานลูกค้ากลุ่มผู้ชาย",
-        "sourceBasis": "Public RSS headlines only",
-        "interpretation": "AI analysis / sales hypothesis; verify against source"
-      }
-    },
-    {
-      "id": "08757ad0593c",
-      "brandName": "One Bangkok Urban",
-      "companyName": "One Bangkok Urban",
-      "industry": "Consumer / Other",
-      "brandType": "Established / Growing",
-      "thailandEvidence": "เปิดตัว One Bangkok Urban Golf Club ฮับกอล์ฟไลฟ์สไตล์ รวมแบรนด์ดังใจกลางกรุง",
-      "buyingSignal": "Major product launch",
-      "signalDate": "2026-10-07",
-      "whyNow": "เปิดตัว One Bangkok Urban Golf Club ฮับกอล์ฟไลฟ์สไตล์ รวมแบรนด์ดังใจกลางกรุง",
-      "momentum": "Active",
-      "revenueMinM": 1.5,
-      "revenueMaxM": 4,
-      "score": 73,
-      "scores": {
-        "thailand_relevance": 14,
-        "buying_signal_strength": 19,
-        "revenue_potential": 13,
-        "ooh_fit": 10,
-        "momentum": 4,
-        "timing": 10,
-        "evidence_quality": 3
-      },
-      "priority": "HIGH",
-      "isNew": true,
-      "isUpdated": false,
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTE1RQ2k5TEE2UEFaMG9SSG1ndFJ5Y09xaWgxQTB4MFFudV9WMWNhUl9Sc3I2NE54QjZJX216M2J1Y1NxQ1h0QXNmWFdFYWg2Ykc5QUhCeHVlYkdSN2lvRk13VXIzUDZqUjlIYWFtcHBaTzBRWTNGck1EOVJNWG9sNFY1bzlxd2Nh?oc=5",
-          "label": "golfdiggTODAY"
-        }
-      ],
-      "ai": {
-        "status": "validated",
-        "model": "gemini-3.1-flash-lite",
-        "confidence": 0.95,
-        "businessContext": "เปิดตัว One Bangkok Urban Golf Club ศูนย์รวมไลฟ์สไตล์กอล์ฟใจกลางกรุงเทพฯ",
-        "whyNow": "เป็นการเปิดพื้นที่ใหม่เพื่อตอบโจทย์ไลฟ์สไตล์คนเมืองที่สนใจกีฬากอล์ฟ",
-        "salesAngle": "การสร้างคอมมูนิตี้สำหรับกีฬากอล์ฟในพื้นที่ใจกลางเมืองมีส่วนช่วยในการขยายฐานลูกค้าพรีเมียมอย่างไร",
-        "nextBestAction": "ติดต่อฝ่ายบริหารโครงการเพื่อสอบถามถึงโอกาสในการจัดกิจกรรมร่วมกัน",
+        "businessContext": "แมคโดนัลด์ ประเทศไทย ขยายสาขาใหม่ที่ทองหล่อเพื่อเจาะกลุ่มไลฟ์สไตล์คนเมือง",
+        "whyNow": "เพื่อตอกย้ำความเป็นผู้นำในตลาด QSR และเข้าถึงกลุ่มลูกค้าในทำเลศักยภาพ",
+        "salesAngle": "การขยายสาขาในทำเลทองหล่อมีกลยุทธ์การเข้าถึงกลุ่มลูกค้าคนเมืองที่แตกต่างจากสาขาอื่นอย่างไร",
+        "nextBestAction": "ติดต่อทีมการตลาดเพื่อสอบถามถึงแผนการขยายสาขาและกิจกรรมการตลาดในพื้นที่ใหม่",
         "sourceBasis": "Public RSS headlines only",
         "interpretation": "AI analysis / sales hypothesis; verify against source"
       }
