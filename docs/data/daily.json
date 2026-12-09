@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-08",
-  "generatedAt": "2026-12-08T11:53:20.197Z",
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T12:47:00.431Z",
   "engine": "HYBRID-RSS-GEMINI-1.0",
   "aiEnrichment": {
     "status": "partial_fallback",
@@ -11,23 +11,67 @@
   },
   "leads": [
     {
-      "id": "215a280d78f7",
-      "brandName": "Honda Avancier",
-      "companyName": "Honda Avancier",
-      "industry": "Automotive",
+      "id": "30c32d26cc96",
+      "brandName": "MCJ",
+      "companyName": "MCJ",
+      "industry": "Retail / Fashion",
       "brandType": "Established / Growing",
-      "thailandEvidence": "Honda Avancier เริ่มเดินสายการผลิตในไทยแล้ว ! Flagship SUV ขุมพลัง Hybrid เจเนอเรชันใหม่ เตรียมเปิดตัว 1 ธันวาคม นี้ - HeadLight Magazine -",
+      "thailandEvidence": "🔥MC ปั้นแบรนด์ใหม่ MCJ ดึง “มาร์ค ต้วน” แบรนด์แอมบาสเดอร์ เจาะ Gen Y-Z เดินเกมรุกตลาดแฟชั่น เปิดตัว MCJ แบรนด์ใหม่ ตั้งเป้ายอดขายปีแรก 500 ล้านบาท พร้อมดันฐานลูกค้ารุ่นใหม่แตะ 80% ภายใน 3 ปี เสริมแกร่งด้วย Celebrity Marketing และกลยุทธ์ออนไลน์ ทุ่มงบลงทุน-การตลาดกว่า 200 ล้านบาท ปูทางสู่ตลาดต่างประเทศ 🚀👖 #MC #MCGroup #MCJ #MarkTuan #มาร์คต้วน #Got7 #McJEANS #GenY #GenZ #ธุรกิจแฟชั่น #หุ้นMC #หุ้นไทย #ตลาดหุ้นไทย #มิติหุ้น",
       "buyingSignal": "Major product launch",
-      "signalDate": "2026-12-01",
-      "whyNow": "Honda Avancier เริ่มเดินสายการผลิตในไทยแล้ว ! Flagship SUV ขุมพลัง Hybrid เจเนอเรชันใหม่ เตรียมเปิดตัว 1 ธันวาคม นี้ - HeadLight Magazine -",
-      "momentum": "Active",
-      "revenueMinM": 5,
-      "revenueMaxM": 10,
+      "signalDate": "2026-11-16",
+      "whyNow": "🔥MC ปั้นแบรนด์ใหม่ MCJ ดึง “มาร์ค ต้วน” แบรนด์แอมบาสเดอร์ เจาะ Gen Y-Z เดินเกมรุกตลาดแฟชั่น เปิดตัว MCJ แบรนด์ใหม่ ตั้งเป้ายอดขายปีแรก 500 ล้านบาท พร้อมดันฐานลูกค้ารุ่นใหม่แตะ 80% ภายใน 3 ปี เสริมแกร่งด้วย Celebrity Marketing และกลยุทธ์ออนไลน์ ทุ่มงบลงทุน-การตลาดกว่า 200 ล้านบาท ปูทางสู่ตลาดต่างประเทศ 🚀👖 #MC #MCGroup #MCJ #MarkTuan #มาร์คต้วน #Got7 #McJEANS #GenY #GenZ #ธุรกิจแฟชั่น #หุ้นMC #หุ้นไทย #ตลาดหุ้นไทย #มิติหุ้น",
+      "momentum": "Exploding",
+      "revenueMinM": 3,
+      "revenueMaxM": 6,
       "score": 86,
       "scores": {
-        "thailand_relevance": 18,
+        "thailand_relevance": 14,
         "buying_signal_strength": 19,
-        "revenue_potential": 18,
+        "revenue_potential": 16,
+        "ooh_fit": 14,
+        "momentum": 10,
+        "timing": 10,
+        "evidence_quality": 3
+      },
+      "priority": "HOT",
+      "isNew": true,
+      "isUpdated": false,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiygZBVV95cUxPd2drVHNybkJzeXNURmNsSlpKV2VDT2gtS2VaaDVmbk5Xby1EOW5od19DSDBCeGFtenNicHhjN2tOcFdMbjBnSDV4a0s2VXpaazE5UmxSUFdKR3R6TVp6TFRSQ3F3ZXRBaUFjZFludnpmNi1QWFdHb2hOT2VtZnhmd2JqY0M4TThZeS1SVTRzWUVub1VjR0duSVBnMkUwcnFsZ3lMQ1NIOWUxWWw3Q2dDaFJ1cWlxMU41VndnQWtuZFBHR0ZXeWNYX09TMTFFczlPSEY1M2ZQRkJGbG1LZ0xoSzhtd193ZWVXcXM3em1EemcwZ0dqM01KSV9fU1VPMnl3am5kYmt6Znc3ZWwzRE1mYUxTZlQzLTFOV1hLWU8yZk5SLUJlV1JtTHNoTnV2NDBRMXkwN2k4bE9Mal82TTdfMkdPTnNFcmx3dVAtaWRvQllGU013ZTFXY19vNVdlRFdjYlpoNUZ1UWc1Tmtlc2p0eTA4VnpvV3JQa0RuNU03WXkzT2g5NW9jX080MzVVR18tZHNuRHR3SlotYVRIVTFDTWVKZjEtOUN3NmNUZkF4QjVVMmV5TFlRVjBQQlc5STF1U1BxVUxOdU1GTjZBb0NJZEo1NWM3NFdSWGZNaHhIem5DdXY1OVphMklTYldNWlpET2d4YzB5bC1sVmhRa3pnYnhNRUdtdTByc1pDNHNrNWY5M2dLWDl5V1BlZUMzbER1S3p2QzdMMGl5NWFrMXNIMEdrSXZGa2ZhTnZHMFRGWGZfVFUtX0pzYzRGWlNZaEVFVVllZTQ0TjRHQ3hkRkFmVWZtS0FMYWJ3OUhHUzdzOXNoYXJRUmdWZl80QzI2Y3ItZENOVVl5QXB2alNyZi1HSERMdjhjTnRFWTZua2ZkcTktbnkyWXlrajBYVUJRRlhBTWpWZ2ZFTEpyZlVJY3VqbEoxTHBfSHBraVBURTZGWDUwWkVWdlE3WUFoazhxeXk2UUlfVHZiMjgxTVk1dEFtTFhLdkpjZG1RTi1hNkQ5QlVoM2FZTEdCWU95dmFsSzZBakQ4WmRwX0lqaVhKbFZTaUl4TTVIV19zTjJGVGF5WGE5X0FEMnJSQXVSR2duYjMzSUoyMS1FV2I2dw?oc=5",
+          "label": "Facebook"
+        }
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
+        "confidence": 0.95,
+        "businessContext": "MC Group เปิดตัวแบรนด์แฟชั่นใหม่ MCJ เจาะกลุ่ม Gen Y-Z โดยใช้ Celebrity Marketing และตั้งเป้ายอดขาย 500 ล้านบาทในปีแรก",
+        "whyNow": "ต้องการสร้างการเติบโตและเข้าถึงฐานลูกค้าคนรุ่นใหม่ให้ได้ 80% ภายใน 3 ปี",
+        "salesAngle": "การใช้กลยุทธ์ Celebrity Marketing เพื่อสร้างยอดขายในกลุ่มคนรุ่นใหม่มีแผนการวัดผลอย่างไร",
+        "nextBestAction": "ติดต่อทีมการตลาดเพื่อสอบถามแนวทางการสร้างแบรนด์ใหม่ในตลาดแฟชั่น",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
+    },
+    {
+      "id": "492859f43b0c",
+      "brandName": "W.MANAGEMENT",
+      "companyName": "W.MANAGEMENT",
+      "industry": "Retail / Fashion",
+      "brandType": "Established / Growing",
+      "thailandEvidence": "W.MANAGEMENT แบรนด์แฟชั่นจากจีนบุกไทย ปักหมุด ‘สยามเซ็นเตอร์’ สาขาแรกใน SEA พร้อมเปิดตัว Miffy รุ่นพิเศษเฉพาะไทย",
+      "buyingSignal": "Thailand market entry",
+      "signalDate": "2026-12-09",
+      "whyNow": "W.MANAGEMENT แบรนด์แฟชั่นจากจีนบุกไทย ปักหมุด ‘สยามเซ็นเตอร์’ สาขาแรกใน SEA พร้อมเปิดตัว Miffy รุ่นพิเศษเฉพาะไทย",
+      "momentum": "Active",
+      "revenueMinM": 3,
+      "revenueMaxM": 6,
+      "score": 85,
+      "scores": {
+        "thailand_relevance": 18,
+        "buying_signal_strength": 20,
+        "revenue_potential": 16,
         "ooh_fit": 14,
         "momentum": 4,
         "timing": 10,
@@ -38,18 +82,18 @@
       "isUpdated": true,
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORFBmNVpzOWxXRXBJclNaRmc4REZXSWdBN2F1c2RBdV8xdkl4R3pMRGdmT2xpbGppU3EtNFhMNXpReUJRd2tZM05kMG9yQ0ZGUUo2alFRZ2ZhUzZiTFE1eWhhcFNsa19sOWIxY1NwblZ4VWNWNHRXTlZPZVcteTZtUU1ZRWtMM2k0Z01OU0JOMXNBYUhVeTVGbE4zUzdjU3k3OWV4Y1RJSQ?oc=5",
-          "label": "HeadLight Magazine -"
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pdE9DUnZudnpCSnQtaURBakR3QkpZUDlpOGRyWHBmSFVXdFYza3RFeVB2aHZaMEI4M3BIbzVJUHZGOFpBMkxPRk5ZZU5RVGNPN1J5VQ?oc=5",
+          "label": "Marketeer Online"
         }
       ],
       "ai": {
         "status": "validated",
         "model": "gemini-3.1-flash-lite",
-        "confidence": 0.98,
-        "businessContext": "Honda Avancier เริ่มกระบวนการผลิตในประเทศไทยและเตรียมเปิดตัวรถยนต์ Flagship SUV ขุมพลัง Hybrid เจเนอเรชันใหม่ในวันที่ 1 ธันวาคมนี้",
-        "whyNow": "เป็นการเปิดตัวผลิตภัณฑ์เรือธงรุ่นใหม่ที่ผลิตในประเทศเพื่อรองรับความต้องการรถยนต์ Hybrid",
-        "salesAngle": "แนวทางการสื่อสารการตลาดสำหรับรถยนต์ Flagship SUV รุ่นใหม่นี้เน้นไปที่กลุ่มลูกค้ากลุ่มใดเป็นหลัก",
-        "nextBestAction": "ติดต่อฝ่ายการตลาดของ Honda เพื่อสอบถามถึงกำหนดการเปิดตัวและกิจกรรมส่งเสริมการขาย",
+        "confidence": 0.95,
+        "businessContext": "แบรนด์แฟชั่นจากจีน W.MANAGEMENT เข้าสู่ตลาดไทยโดยเปิดสาขาแรกที่สยามเซ็นเตอร์",
+        "whyNow": "เป็นการขยายสาขาครั้งแรกในภูมิภาคเอเชียตะวันออกเฉียงใต้",
+        "salesAngle": "การปรับตัวของแบรนด์แฟชั่นต่างชาติเพื่อตอบโจทย์พฤติกรรมผู้บริโภคชาวไทยมีแนวทางอย่างไร",
+        "nextBestAction": "นัดหมายเพื่อทำความเข้าใจความต้องการของแบรนด์ในการทำตลาดช่วงเปิดตัว",
         "sourceBasis": "Public RSS headlines only",
         "interpretation": "AI analysis / sales hypothesis; verify against source"
       }
@@ -97,11 +141,265 @@
       "ai": {
         "status": "validated",
         "model": "gemini-3.1-flash-lite",
+        "confidence": 0.9,
+        "businessContext": "เซ็นทรัล รีเทล มีผลประกอบการเติบโตและมีแผนขยายสาขาในไทยและเวียดนามอย่างต่อเนื่อง",
+        "whyNow": "บริษัทต้องการรักษาความแข็งแกร่งของโมเดลธุรกิจท่ามกลางความท้าทายทางเศรษฐกิจ",
+        "salesAngle": "กลยุทธ์การขยายสาขาในสภาวะที่กำลังซื้อของผู้บริโภคมีความเปราะบางเป็นอย่างไร",
+        "nextBestAction": "ติดต่อทีมวางแผนกลยุทธ์เพื่อสอบถามทิศทางการขยายสาขา",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
+    },
+    {
+      "id": "5dd37ce3d7b1",
+      "brandName": "ไทยเบฟ",
+      "companyName": "ไทยเบฟ",
+      "industry": "Food / QSR",
+      "brandType": "Established / Growing",
+      "thailandEvidence": "\"ไทยเบฟ\" เดินหน้าขยายธุรกิจอาหาร ปี 2570 มีร้านรวม 900 สาขา มูลค่ากิจการ KFC 20,000 ล้าน มองโอกาส \"ขายธุรกิจ-ร่วมทุน\"",
+      "buyingSignal": "Expansion / new branches",
+      "signalDate": "2026-12-08",
+      "whyNow": "\"ไทยเบฟ\" เดินหน้าขยายธุรกิจอาหาร ปี 2570 มีร้านรวม 900 สาขา มูลค่ากิจการ KFC 20,000 ล้าน มองโอกาส \"ขายธุรกิจ-ร่วมทุน\"",
+      "momentum": "Rising",
+      "revenueMinM": 3,
+      "revenueMaxM": 6,
+      "score": 81,
+      "scores": {
+        "thailand_relevance": 14,
+        "buying_signal_strength": 18,
+        "revenue_potential": 16,
+        "ooh_fit": 14,
+        "momentum": 6,
+        "timing": 10,
+        "evidence_quality": 3
+      },
+      "priority": "HIGH",
+      "isNew": true,
+      "isUpdated": false,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNVhJVVdleHFPaE9SOWR0VE9uaXFzX0JwYzN1VUpzQXVNVFlCanhlcjdCaURidjU5WlBtQkpreU9ZZHlhUkhFSlZ1blVud09hc0I1ZWU5MUtxRHc3bzZFcVlfQTNCLVpIdmRQaFczRmJVb1hPamxuWFA3U2ZiZnFZcG9n?oc=5",
+          "label": "Brand Buffet"
+        }
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
+        "confidence": 0.9,
+        "businessContext": "ไทยเบฟตั้งเป้าขยายธุรกิจอาหารให้ครบ 900 สาขาภายในปี 2570",
+        "whyNow": "บริษัทกำลังมองหาโอกาสในการร่วมทุนหรือปรับโครงสร้างธุรกิจอาหาร",
+        "salesAngle": "ทิศทางการขยายธุรกิจอาหารของไทยเบฟมีผลต่อการปรับตัวของพันธมิตรอย่างไร",
+        "nextBestAction": "ติดต่อฝ่ายพัฒนาธุรกิจเพื่อสอบถามแผนการขยายสาขา",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
+    },
+    {
+      "id": "19ef9f1b23fe",
+      "brandName": "KANEKO HANNOSUKE",
+      "companyName": "KANEKO HANNOSUKE",
+      "industry": "Consumer / Other",
+      "brandType": "Established / Growing",
+      "thailandEvidence": "“KANEKO HANNOSUKE” ปักหมุดสาขาใหม่ “เซ็นทรัล นอร์ทวิลล์” เปิดสาขาที่ 4 ในไทย พร้อมปรับโฉมแบรนด์ใหม่ เพิ่มเมนูใหม่กว่า 10 รายการ [PR]",
+      "buyingSignal": "Major product launch",
+      "signalDate": "2026-09-15",
+      "whyNow": "“KANEKO HANNOSUKE” ปักหมุดสาขาใหม่ “เซ็นทรัล นอร์ทวิลล์” เปิดสาขาที่ 4 ในไทย พร้อมปรับโฉมแบรนด์ใหม่ เพิ่มเมนูใหม่กว่า 10 รายการ [PR]",
+      "momentum": "Rising",
+      "revenueMinM": 1.5,
+      "revenueMaxM": 4,
+      "score": 81,
+      "scores": {
+        "thailand_relevance": 18,
+        "buying_signal_strength": 19,
+        "revenue_potential": 13,
+        "ooh_fit": 10,
+        "momentum": 6,
+        "timing": 10,
+        "evidence_quality": 5
+      },
+      "priority": "HIGH",
+      "isNew": false,
+      "isUpdated": true,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORFc1NTRRTmVXTmVPak90RDNyQUQtZUJ1d2d3R2hfclFSV1NUX0pMaF8yZ0poNUlkb056c0pJdFNiN3lVMGFnaGh5ZWJQWkJ6Ukw4UXdvS2E1aFRPTEN0MXMyV3EzN1Y0OFFuYjJJN2xXV0w0SjJUSnBNblVQRF9kSXZWMA?oc=5",
+          "label": "Brand Buffet"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQOEo3U216Vmo5d3pGN0tFaURqZE5CTXhud2ZpdzUyMzF3OVB5WTBOOXFuMFExM3hvVFlWRFhwcGZnYm9KWFZ0TERtbTRORENJT09j?oc=5",
+          "label": "Positioningmag"
+        }
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
+        "confidence": 0.9,
+        "businessContext": "KANEKO HANNOSUKE เปิดสาขาใหม่ที่เซ็นทรัล นอร์ทวิลล์ พร้อมปรับโฉมแบรนด์และเพิ่มเมนูใหม่",
+        "whyNow": "เป็นการขยายสาขาที่ 4 ในไทยเพื่อรองรับฐานลูกค้าที่เพิ่มขึ้น",
+        "salesAngle": "การปรับโฉมแบรนด์และเพิ่มเมนูใหม่เพื่อสร้างประสบการณ์ใหม่ให้ลูกค้ามีแนวทางอย่างไร",
+        "nextBestAction": "นัดหมายเพื่อพูดคุยเกี่ยวกับกลยุทธ์การตลาดในการเปิดสาขาใหม่",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
+    },
+    {
+      "id": "5b0f15647a59",
+      "brandName": "Vivienne Westwood",
+      "companyName": "Vivienne Westwood",
+      "industry": "Retail / Fashion",
+      "brandType": "Established / Growing",
+      "thailandEvidence": "หลังผ่านการจัดแสดงที่ นิวซีแลนด์ เซี่ยงไฮ้ เฉิงตู และมาเก๊า นิทรรศการ 'Vivienne Westwood & Jewellery' เปิดตัวครั้งแรกในประเทศไทย ที่เซ็นทรัลชิดลม พร้อมรวบรวมผลงานกว่า 600 ชิ้นจากคลังสะสมของแบรนด์ตลอด 4 ทศวรรษ Vivienne Westwood เป็นชื่อที่คนในวงการแฟชั่นรู้จักกันดีในฐานะผู้บุกเบิกขบวนการพังก์ของอังกฤษในช่วงปลายทศวรรษ 1970 ก่อนจะกลายเป็นหนึ่งในดีไซเนอร์ที่ทรงอิทธิพลที่สุดของโลก ผลงานการออกแบบของเธอผสมผสานประวัติศาสตร์และงานคลาสสิกเข้ากับอนาคต พร้อมเป็นเครื่องมือในการตั้งคำถามต่อค่านิยมสังคม นิทรรศการครั้งนี้ ให้ความสำคัญกับผลงานการออกแบบเครื่องประดับโดยเฉพาะ Giuseppe Aragoni ประธานเจ้าหน้าที่ฝ่ายปฏิบัติการของ Vivienne Westwood เล่าถึงเหตุผลที่แบรนด์เลือกจัดนิทรรศการโดยให้ความสำคัญกับจิวเวลรี “จิวเวลรีเป็นส่วนสำคัญของตัวตนแบรนด์เรามาโดยตลอด Vivienne เริ่มออกแบบจิวเวลรีตั้งแต่ช่วงแรกเริ่ม และมีวิธีสร้างสรรค์โปรดักต์ไลน์นี้ที่แตกต่างออกไปจากไลน์อื่น จิวเวลรีของ Vivienne ไม่ได้เป็นแบบคลาสสิกเสมอไป แต่คือการหลอมรวมประสบการณ์อันหลากหลายจากต่างประเทศ ต่างสภาพแวดล้อมเข้าไว้ด้วยกัน” เขากล่าว “",
+      "buyingSignal": "Major product launch",
+      "signalDate": "2026-10-20",
+      "whyNow": "หลังผ่านการจัดแสดงที่ นิวซีแลนด์ เซี่ยงไฮ้ เฉิงตู และมาเก๊า นิทรรศการ 'Vivienne Westwood & Jewellery' เปิดตัวครั้งแรกในประเทศไทย ที่เซ็นทรัลชิดลม พร้อมรวบรวมผลงานกว่า 600 ชิ้นจากคลังสะสมของแบรนด์ตลอด 4 ทศวรรษ Vivienne Westwood เป็นชื่อที่คนในวงการแฟชั่นรู้จักกันดีในฐานะผู้บุกเบิกขบวนการพังก์ของอังกฤษในช่วงปลายทศวรรษ 1970 ก่อนจะกลายเป็นหนึ่งในดีไซเนอร์ที่ทรงอิทธิพลที่สุดของโลก ผลงานการออกแบบของเธอผสมผสานประวัติศาสตร์และงานคลาสสิกเข้ากับอนาคต พร้อมเป็นเครื่องมือในการตั้งคำถามต่อค่านิยมสังคม นิทรรศการครั้งนี้ ให้ความสำคัญกับผลงานการออกแบบเครื่องประดับโดยเฉพาะ Giuseppe Aragoni ประธานเจ้าหน้าที่ฝ่ายปฏิบัติการของ Vivienne Westwood เล่าถึงเหตุผลที่แบรนด์เลือกจัดนิทรรศการโดยให้ความสำคัญกับจิวเวลรี “จิวเวลรีเป็นส่วนสำคัญของตัวตนแบรนด์เรามาโดยตลอด Vivienne เริ่มออกแบบจิวเวลรีตั้งแต่ช่วงแรกเริ่ม และมีวิธีสร้างสรรค์โปรดักต์ไลน์นี้ที่แตกต่างออกไปจากไลน์อื่น จิวเวลรีของ Vivienne ไม่ได้เป็นแบบคลาสสิกเสมอไป แต่คือการหลอมรวมประสบการณ์อันหลากหลายจากต่างประเทศ ต่างสภาพแวดล้อมเข้าไว้ด้วยกัน” เขากล่าว “",
+      "momentum": "Active",
+      "revenueMinM": 3,
+      "revenueMaxM": 6,
+      "score": 80,
+      "scores": {
+        "thailand_relevance": 14,
+        "buying_signal_strength": 19,
+        "revenue_potential": 16,
+        "ooh_fit": 14,
+        "momentum": 4,
+        "timing": 10,
+        "evidence_quality": 3
+      },
+      "priority": "HIGH",
+      "isNew": false,
+      "isUpdated": true,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgdBVV95cUxPWVE0TThncDJueDNYelNDbEtDLTJwa2FlTHUwaENzTm42RGtiT3l2ZWw1ZjdnampmUmxuTEI2QWhqaTFiZ2dXV0tTQkZLNXhWVE1WYkdISTFaOXB0OXBEQTgzZ0l1RU8xdU1nM1NCZFR4c05nV3BwNXc0c2NhQnBKZzBsQ01LalVCdm1RTWRfa3JKVU9sZG9xMXlZR3hjVFdZNEtSc2tvQnI0aG9DcDhfV01aZWNJMWFGcjY0MUxfMlNlcFZTcHhRbnAwbDFzTlh0OHIzWGVoeWdUYTlkZXkzd3o3R05PSXZuYXM2NnlSWThNV0RwX2ZOelJ5bTJrdXdLVDF6NnpBSjVaQ2NUWGtfNkUwSEJfdEViUHk5SXhsZ0dURGVTYk8yNm90dlZ0MGJZNTFJSnpkTHhLRXFuYXlRZkRqb0JCRXRVS3BVbmREMk1ZbDMtUTE3NGZiaVA5b0ViS0xfQlZ4THVmMnhFQUtZNC03NG1FVEk1VzQ2Q21iWndMcjAtVE5yRnlkNUp2MXlOcmlQN1VWVzNhODM5UTJvVmlnS3lCaWx1MHBGc0phVkdQRjlrT2RQZzFYZnZwdnd0U3BxZENSN2RpV2paMmlqMUc0Tk5DR2syRDd1c1VYTkk0OGdURFczZkZmNTkyX3VjSU9JUkpSMXZRQjhBbGNCM2RiMWVTaGdxa25QbUNiTl9tX3ZBMVZoQjl2UUJBdldGSVBNb084UFkybUJfNVpqbDJ1bGl3Nm5Gd3NRSEt3NWxaYVloV1BLR2JBQjJjelI5cUc0OHN0Z1FMbi1LMGRnay1aQzZfdk84T2pwQW92TlJWQWNfN011M0V6b3prc3V6ZjVPTjRqTERDS1ZsT1BWaFlKaGV1SC04YVpCbUNtUUVrY1NJQTJuYi1vOWZhMHp3UC1GOWdkdFhJMEMycTM3WXpOX19sXzJTcFJ2dWktV042Sm56Z0pVTXJrQkdTOWNlTE9tdGJZbk45RFlyOWRVN1lpdFVBWl9Sb19WWU45RzlSdy1kSm5CRVNwSVQtMDFLMHJEY0xJMGo4Q1N2U1VXeVp0VTVUeVBGQ1FQemVEc3RwQzh3czBYSGdGMEJXNTFSR1IzeUMtMmpxcHZsSHRzSlZ4S0lrTndGUFdKajltSzl0ZFpIcnNMUkVmUzZxbWp0SHZiVHhaS01MeTI3LWNIblJPMWYxQQ?oc=5",
+          "label": "Facebook"
+        }
+      ]
+    },
+    {
+      "id": "dd9a4a5ca5bc",
+      "brandName": "คิง เพาเวอร์",
+      "companyName": "คิง เพาเวอร์",
+      "industry": "Beauty / Personal Care",
+      "brandType": "Established / Growing",
+      "thailandEvidence": "คิง เพาเวอร์ เปิดตัว ‘GATE TO GLOW’ รับเทรนด์ความงามเอเชีย",
+      "buyingSignal": "Major product launch",
+      "signalDate": "2026-12-09",
+      "whyNow": "คิง เพาเวอร์ เปิดตัว ‘GATE TO GLOW’ รับเทรนด์ความงามเอเชีย",
+      "momentum": "Active",
+      "revenueMinM": 3,
+      "revenueMaxM": 6,
+      "score": 80,
+      "scores": {
+        "thailand_relevance": 14,
+        "buying_signal_strength": 19,
+        "revenue_potential": 16,
+        "ooh_fit": 14,
+        "momentum": 4,
+        "timing": 10,
+        "evidence_quality": 3
+      },
+      "priority": "HIGH",
+      "isNew": true,
+      "isUpdated": false,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5faDhpdEhDTXBoU09tdVFHcWY1TUQxQTlyYXJqM0FHTkNJdkdHVndMZlh4bzBGZTctbHVGWFA2ZnI1Y21lanhiNXZWdlAwRDVEVUZRYTVtZVI5NzQ2YVFKX0VSSEp1dUE?oc=5",
+          "label": "The Bangkok Insight"
+        }
+      ]
+    },
+    {
+      "id": "aabc319a0bf8",
+      "brandName": "YONNY",
+      "companyName": "YONNY",
+      "industry": "Consumer / Other",
+      "brandType": "Established / Growing",
+      "thailandEvidence": "YONNY เผยกลยุทธ์ขยายธุรกิจสู่ตลาดโลก ฉลองความสำเร็จเปิดสาขาต่างประเทศครบ 100 แห่ง ณ จังหวัดระยอง ประเทศไทย",
+      "buyingSignal": "Expansion / new branches",
+      "signalDate": "2026-11-23",
+      "whyNow": "YONNY เผยกลยุทธ์ขยายธุรกิจสู่ตลาดโลก ฉลองความสำเร็จเปิดสาขาต่างประเทศครบ 100 แห่ง ณ จังหวัดระยอง ประเทศไทย",
+      "momentum": "Rising",
+      "revenueMinM": 1.5,
+      "revenueMaxM": 4,
+      "score": 80,
+      "scores": {
+        "thailand_relevance": 18,
+        "buying_signal_strength": 18,
+        "revenue_potential": 13,
+        "ooh_fit": 10,
+        "momentum": 6,
+        "timing": 10,
+        "evidence_quality": 5
+      },
+      "priority": "HIGH",
+      "isNew": false,
+      "isUpdated": true,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wQ0d6ajkzYWQzaFdwZW5zOFNZb1daeDFXZEJHdXZkYUkwNTVsVUI2dExHQlltaUJQcGJqRHdsTGdVTllEemN6Wm9tTmNody1tdzVNS1o2dFpzQjE3VVd4NW94a3RKUGlDVUMw?oc=5",
+          "label": "thepeople"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wLXR6SFF1MUctYlJleWNTY1FRUFh5azJnVjR4dGlGbkFpMFl3TFk0VElOc0dESTR2a3dTM3lWMDhPWG9fMVlYSHE1ZThxMllTcXZTY2x4VTRLU2FmUTlyQTVKNnA?oc=5",
+          "label": "Brand Inside"
+        }
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
+        "confidence": 0.85,
+        "businessContext": "YONNY ฉลองความสำเร็จการเปิดสาขาต่างประเทศครบ 100 แห่ง โดยมีสาขารวมทั่วโลกกว่า 2,700 แห่ง",
+        "whyNow": "แบรนด์ยังคงมองเห็นโอกาสในการเติบโตในตลาดไทย",
+        "salesAngle": "กลยุทธ์การขยายสาขาในระดับโลกที่นำมาปรับใช้ในไทยมีจุดเด่นอย่างไร",
+        "nextBestAction": "นัดหมายเพื่อพูดคุยเกี่ยวกับแผนการขยายสาขาในไทย",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
+    },
+    {
+      "id": "dc6cc87bc8ea",
+      "brandName": "YO-CHI",
+      "companyName": "YO-CHI",
+      "industry": "Consumer / Other",
+      "brandType": "Established / Growing",
+      "thailandEvidence": "YO-CHI โฟรเซ่นโยเกิร์ต สัญชาติออสเตรเลีย บุกเปิดสาขาแรกในไทยแล้ว",
+      "buyingSignal": "Expansion / new branches",
+      "signalDate": "2026-10-20",
+      "whyNow": "YO-CHI โฟรเซ่นโยเกิร์ต สัญชาติออสเตรเลีย บุกเปิดสาขาแรกในไทยแล้ว",
+      "momentum": "Rising",
+      "revenueMinM": 1.5,
+      "revenueMaxM": 4,
+      "score": 80,
+      "scores": {
+        "thailand_relevance": 18,
+        "buying_signal_strength": 18,
+        "revenue_potential": 13,
+        "ooh_fit": 10,
+        "momentum": 6,
+        "timing": 10,
+        "evidence_quality": 5
+      },
+      "priority": "HIGH",
+      "isNew": false,
+      "isUpdated": true,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PSTNqRUhSTENTV0RlbEQ4Z0w3V2F0cnUtS0dYeGdISVhnd1NGa3lSYUhia1JJZ2lFamdibWlVOG83cFBwSXhZLXRpVTlpYzRPQkxRMzhKWVpjVlh6cW52ZThtSmJQNGR1eTVmYjh3?oc=5",
+          "label": "Brand Inside"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zak9hT2RJS21lS3luUHYta196clNiYU9yQ0wtemcwQnR2NEZOd0xyWVhRUVZvZkl4VkRxQXhReHdqbVNRSTRfTkt5aThwc1ZGV3JORzY0SUsxUQ?oc=5",
+          "label": "workpointTODAY"
+        }
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
         "confidence": 0.95,
-        "businessContext": "เซ็นทรัล รีเทล คอร์ปอเรชั่น (CRC) รายงานผลประกอบการ 9 เดือนแรกเติบโตแข็งแกร่ง และมีแผนเดินหน้าขยายสาขาในไทยและเวียดนาม",
-        "whyNow": "บริษัทต้องการรักษาความแข็งแกร่งของโมเดลธุรกิจท่ามกลางกำลังซื้อที่เปราะบางด้วยการขยายเครือข่ายร้านค้า",
-        "salesAngle": "แผนการขยายสาขาในไทยของเซ็นทรัล รีเทล ในช่วงที่เหลือของปีและปีหน้าเน้นไปที่กลุ่มธุรกิจใดเป็นสำคัญ",
-        "nextBestAction": "ติดต่อฝ่ายสื่อสารองค์กรของ CRC เพื่อสอบถามถึงทิศทางการขยายสาขาและโอกาสในการร่วมมือทางธุรกิจ",
+        "businessContext": "YO-CHI แบรนด์โฟรเซ่นโยเกิร์ตจากออสเตรเลียเปิดสาขาแรกในไทยที่เซ็นทรัลเวิลด์",
+        "whyNow": "เป็นการขยายตลาดเข้ามาในประเทศไทยเพื่อตอบรับกระแสความนิยม",
+        "salesAngle": "การนำแบรนด์ไลฟ์สไตล์จากต่างประเทศเข้ามาทำตลาดในไทยมีปัจจัยความสำเร็จอย่างไร",
+        "nextBestAction": "ติดต่อทีมบริหารแบรนด์เพื่อสอบถามแผนการขยายสาขาในอนาคต",
         "sourceBasis": "Public RSS headlines only",
         "interpretation": "AI analysis / sales hypothesis; verify against source"
       }
@@ -141,18 +439,77 @@
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSDhWWmlHVVY5bm5HZkNZbExRRFNJYTdmVUtza1dDTnJHMEJXWTZVYTVFMlJQNFY2NmxKWDJ0cG5EQVFSMkx0RXJaaTlqOThyVGg1LTE3aGMyUmc2Ykw4OW02eWFqRHEtRjFWaGFSSS1wUWhuOUViQTB4N1FvenM1OUdZX29ITkQ5UW5tSmNHM05RS1U5SmkzY3dpNnk0dmF5UDNjcw?oc=5",
           "label": "Autolifethailand.tv"
         }
-      ],
-      "ai": {
-        "status": "validated",
-        "model": "gemini-3.1-flash-lite",
-        "confidence": 0.98,
-        "businessContext": "กลุ่มธนบุรีได้รับสิทธิ์เป็นผู้แทนจำหน่ายแบรนด์ smart อย่างเป็นทางการ และเตรียมเปิดตัวรถยนต์ไฟฟ้า 3 รุ่นในไทย",
-        "whyNow": "เป็นการรุกตลาดรถยนต์ไฟฟ้าพรีเมียมในไทยโดยอาศัยความร่วมมือระหว่าง Geely และ Mercedes-Benz",
-        "salesAngle": "แผนการเปิดตัวรถยนต์ไฟฟ้า 3 รุ่นของแบรนด์ smart ในไทยมีกลยุทธ์การเจาะตลาดอย่างไร",
-        "nextBestAction": "ติดต่อฝ่ายการตลาดของกลุ่มธนบุรีเพื่อสอบถามถึงกำหนดการเปิดตัวและกิจกรรมการตลาด",
-        "sourceBasis": "Public RSS headlines only",
-        "interpretation": "AI analysis / sales hypothesis; verify against source"
-      }
+      ]
+    },
+    {
+      "id": "b73b1a6e29f3",
+      "brandName": "TSUTAYA BOOKSTORE",
+      "companyName": "TSUTAYA BOOKSTORE",
+      "industry": "Entertainment",
+      "brandType": "Established / Growing",
+      "thailandEvidence": "‘TSUTAYA BOOKSTORE’ ไทยไซส์เล็กสุดในโลก แต่ยอดขายปัง เปิดเกือบเดือนยังโตเกินเป้า . 14 พฤศจิกายนที่ผ่านมา “ซึทาญ่า”(TSUTAYA) แบรนด์ร้านหนังสือชื่อดังจากญี่ปุ่นได้เปิดให้บริการ “TSUTAYA BOOKSTORE สาขาแรกในเมืองไทย” ที่วัน แบงค็อก ผ่านพันธมิตรสุดแกร่งภายใต้กลุ่มบีเจซี บิ๊กซี ผู้บริหารร้านหนังสือ “เอเชียบุ๊คส์”(Asia Books) . เกือบ 1 เดือน ที่กระแสของร้านยังได้รับความนิยมทั้งจากหนอนหนังสือ และผู้บริโภคทั่วไป ล่าสุด ฐาปณี เตชะเจริญวิกุล กรรมการรองผู้จัดการใหญ่อาวุโส กลุ่มบีเจซี บิ๊กซี ได้อัปเดทสถานการณ์ธุรกิจ รวมถึงฉายภาพเบื้องหลังของการเป็นพันธมิตรวงการค้าปลีกหนังสือ ที่ใช้เวลาเจรจานานถึง 5 ปี มีการปรับโมเดลให้มีความยืดหยุ่นสูงสุด เพื่อตอบโจทย์ธุรกิจ . เป็นที่ทราบกันดีว่า “ซึทาญ่า” เริ่มต้นธุรกิจจากร้านเช่าวิดีโอ และราว 10 ปีก่อน ได้มีการขยายกิจการอย่างร้านหนังสือสู่ต่างประเทศ มีการเปิดร้านราว 200 แห่ง รวมถึงการรุกตลาดอาเซียน ทั้งมาเลเซีย 2 สาขา และเมื่อ 1 ปีก่อนได้เปิดร้านที่กัมพูชา จากนั้นจึงเข้ามาทำตลาดในประเทศไทยเป็นครั้งแรก . ย้อนจุดเริ่มต้นของการเจรจาหรือดีลเป็นพันธมิตร เกิดจาก “ซึทาญ",
+      "buyingSignal": "Expansion / new branches",
+      "signalDate": "2026-12-06",
+      "whyNow": "‘TSUTAYA BOOKSTORE’ ไทยไซส์เล็กสุดในโลก แต่ยอดขายปัง เปิดเกือบเดือนยังโตเกินเป้า . 14 พฤศจิกายนที่ผ่านมา “ซึทาญ่า”(TSUTAYA) แบรนด์ร้านหนังสือชื่อดังจากญี่ปุ่นได้เปิดให้บริการ “TSUTAYA BOOKSTORE สาขาแรกในเมืองไทย” ที่วัน แบงค็อก ผ่านพันธมิตรสุดแกร่งภายใต้กลุ่มบีเจซี บิ๊กซี ผู้บริหารร้านหนังสือ “เอเชียบุ๊คส์”(Asia Books) . เกือบ 1 เดือน ที่กระแสของร้านยังได้รับความนิยมทั้งจากหนอนหนังสือ และผู้บริโภคทั่วไป ล่าสุด ฐาปณี เตชะเจริญวิกุล กรรมการรองผู้จัดการใหญ่อาวุโส กลุ่มบีเจซี บิ๊กซี ได้อัปเดทสถานการณ์ธุรกิจ รวมถึงฉายภาพเบื้องหลังของการเป็นพันธมิตรวงการค้าปลีกหนังสือ ที่ใช้เวลาเจรจานานถึง 5 ปี มีการปรับโมเดลให้มีความยืดหยุ่นสูงสุด เพื่อตอบโจทย์ธุรกิจ . เป็นที่ทราบกันดีว่า “ซึทาญ่า” เริ่มต้นธุรกิจจากร้านเช่าวิดีโอ และราว 10 ปีก่อน ได้มีการขยายกิจการอย่างร้านหนังสือสู่ต่างประเทศ มีการเปิดร้านราว 200 แห่ง รวมถึงการรุกตลาดอาเซียน ทั้งมาเลเซีย 2 สาขา และเมื่อ 1 ปีก่อนได้เปิดร้านที่กัมพูชา จากนั้นจึงเข้ามาทำตลาดในประเทศไทยเป็นครั้งแรก . ย้อนจุดเริ่มต้นของการเจรจาหรือดีลเป็นพันธมิตร เกิดจาก “ซึทาญ",
+      "momentum": "Exploding",
+      "revenueMinM": 3,
+      "revenueMaxM": 6,
+      "score": 79,
+      "scores": {
+        "thailand_relevance": 18,
+        "buying_signal_strength": 18,
+        "revenue_potential": 16,
+        "ooh_fit": 14,
+        "momentum": 10,
+        "timing": 10,
+        "evidence_quality": 3
+      },
+      "priority": "HIGH",
+      "isNew": false,
+      "isUpdated": false,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMixwZBVV95cUxOVFJVQzM2R3A3ak5uVk5JUWhfem1Kc1p5WlpqS3ZsMTA2UXNVZDZRWFY0RTFlTlpEOWp6V2xEQVpJRG9xdzFkWGdmS0RmRlFUaDVGR0lObDNERGw0clpjd0JpVlV6YUIxSzNrQkFha2F5UHVfTFFxc1NpSWNGR3ZfenJpcFQ3UzQ4YlM4d3docHQtMG9DNEx2UGh6aWtPR0VDOFkyVWNoT3NJaGVTTklzLUFFTHl2dUpPWkhCUlRkdE10bTFtdS0tWm5LVklmWlZiOFYxSXNJZ1BIVWZSbXFCTWJ2NGl5NXpsZzhKb3NCekxWXzdMRGZ5aVhveVhuRUxvZkJ1MjAzZnVSSkRIWms2VXJ2TDBUSjE5bXB2QXJHc1VLMG9BY19ZRmNDTHk4NHpYZkJCMnpTb3JtTnBRNmVzcHNBeEllVW55QUwzbS1KMW50SDA0TUN3UERqM0FwTVhYTlFDZmdDVXo1WnhmWTdfOHZIZHl5MnBRSkxPczg2THZVUFc4bWRjek1reVotMTBYRGxETHFkMGZrc0dCdXdqd2RaN2ZHaHlNS0JOZzhtTnVtcEJUdFg1clVEV0VxRW01T3QzUzJNZU05UWhpbk5CS2kxQWo0b09heUlyZzFaRjE0LUdxdFFlei1aUWVoU1hyTGpOWURXRGdVSTRtS2JpcEdxMG8wMmJEQ0xIU0gyRWNZdUI5VGpueGNNVGdjeWdfd2xrUXktZ2xHVE1hMGtvVUNPcGtITmtyS0N6OFNpazlJR0YzQWRTdTZtWmwwMnFtS19TNGs5MmVTeWVBeEJGOGpDWjlNNkk3anNVN090TDBJN29lQ2NaRUxiYXRhaWYtRmYyT0ozdFJMWUdmTEd4clNXZUhBZ21BQlI3ckgyRU9ZaGxNSHdUTDVLZlRrUkhtSmNXa09wQ1U2Sm11Y0VhYUpKN21KcEstdm1TY0hPcmJZMGZaczhXRGlzX2htVUUwZm0xVXZ6UkpLQWFtWDgxRmFoSHIxS0pnZVJQNTdFT2pkbnFHelhRN2NLQWp2U2lGRTE3MzdLX3diLVVwWnV1bmd6RWppbWJqNzNqcjZhM1FBV25jTnJ3VjdqSVVMcWZ5bnFMWG5HRQ?oc=5",
+          "label": "Facebook"
+        }
+      ]
+    },
+    {
+      "id": "24a1733ca8bb",
+      "brandName": "Direct",
+      "companyName": "Direct",
+      "industry": "Consumer / Other",
+      "brandType": "Emerging / Social-first",
+      "thailandEvidence": "Instagram เปิดตัว Direct แอปแชทแยกต่างหาก ทดสอบเฉพาะในไทย และตุรกีก่อน",
+      "buyingSignal": "Major product launch",
+      "signalDate": "2026-11-18",
+      "whyNow": "Instagram เปิดตัว Direct แอปแชทแยกต่างหาก ทดสอบเฉพาะในไทย และตุรกีก่อน",
+      "momentum": "Active",
+      "revenueMinM": 1.5,
+      "revenueMaxM": 4,
+      "score": 79,
+      "scores": {
+        "thailand_relevance": 18,
+        "buying_signal_strength": 19,
+        "revenue_potential": 13,
+        "ooh_fit": 10,
+        "momentum": 4,
+        "timing": 10,
+        "evidence_quality": 5
+      },
+      "priority": "HIGH",
+      "isNew": false,
+      "isUpdated": true,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRVV0Z29XbW1mdmItbEdxdVozVklQb1U0SXgwR2hkc042MUpFTlQ4LVFJU2xBR1pEeEJzNXdWRzhVUnpLREtmLUpyVGRaeGdQM0REenR0c2RoZzVmNERaanVKSWtHSTBBQTV4Y2ZYSjdfeHlIaU5FZDY2TWNuVEFKTmpBUQ?oc=5",
+          "label": "DroidSans"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9YbWFLRXhnaUc1WG00Z09aMGtmSGNnNHB0U0lSUlQ2OGJ4ci1SSDJjNGwxREE5cS15WGpDcGFiWHpVaUpLcFdzRm5SbXhUTGVEdlNqbndrUzF3NWtuNEZMdkNPT2ZVajdZelNv?oc=5",
+          "label": "springnews"
+        }
+      ]
     },
     {
       "id": "04635a9b6bad",
@@ -185,62 +542,73 @@
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPN2R1N1FxYnZYeS16OTFyRGowMXVKUU9CTXYxMXg0Y2NIc1M0NVlmSHZpMHFfY3I3RjdaYk9jamZXWVV4dlBSRGNkbHBaUFNyNF82aEdIbzNpVTNwUi1hVmI1cGh0dVBYS0d5OUdWRFRnMXpRYWxnQ29NaTBUeUFCQ3NjT19sQ3hTX3ptUGpaSFduOHNJeF84UmtwaG9WWmc?oc=5",
           "label": "BiztalkNEWS"
         }
-      ],
-      "ai": {
-        "status": "validated",
-        "model": "gemini-3.1-flash-lite",
-        "confidence": 0.95,
-        "businessContext": "LEAPMOTOR B03X เปิดตัวในไทยด้วยราคาพิเศษ 499,000 บาท พร้อมแผนการลงทุนในประเทศ",
-        "whyNow": "การเปิดตัวด้วยราคาที่เข้าถึงง่ายเป็นการรุกตลาดรถยนต์ไฟฟ้า B-SUV ในไทยอย่างจริงจัง",
-        "salesAngle": "กลยุทธ์การทำตลาดของ LEAPMOTOR B03X ในไทยเน้นการสร้างยอดขายผ่านช่องทางใดเป็นหลัก",
-        "nextBestAction": "สอบถามข้อมูลเพิ่มเติมเกี่ยวกับแผนการลงทุนและการขยายศูนย์บริการในไทย",
-        "sourceBasis": "Public RSS headlines only",
-        "interpretation": "AI analysis / sales hypothesis; verify against source"
-      }
+      ]
     },
     {
-      "id": "19ef9f1b23fe",
-      "brandName": "KANEKO HANNOSUKE",
-      "companyName": "KANEKO HANNOSUKE",
-      "industry": "Consumer / Other",
+      "id": "645522f0742e",
+      "brandName": "Li Auto VOYAH",
+      "companyName": "Li Auto VOYAH",
+      "industry": "Automotive",
       "brandType": "Established / Growing",
-      "thailandEvidence": "“KANEKO HANNOSUKE” ปักหมุดสาขาใหม่ “เซ็นทรัล นอร์ทวิลล์” เปิดสาขาที่ 4 ในไทย พร้อมปรับโฉมแบรนด์ใหม่ เพิ่มเมนูใหม่กว่า 10 รายการ",
-      "buyingSignal": "Expansion / new branches",
-      "signalDate": "2026-09-15",
-      "whyNow": "“KANEKO HANNOSUKE” ปักหมุดสาขาใหม่ “เซ็นทรัล นอร์ทวิลล์” เปิดสาขาที่ 4 ในไทย พร้อมปรับโฉมแบรนด์ใหม่ เพิ่มเมนูใหม่กว่า 10 รายการ",
-      "momentum": "Rising",
-      "revenueMinM": 1.5,
-      "revenueMaxM": 4,
-      "score": 78,
+      "thailandEvidence": "รถจีนไม่หวั่นขึ้นภาษี EV 3 แบรนด์ใหม่จ่อเข้าไทย Li Auto VOYAH LUXEED",
+      "buyingSignal": "Thailand market entry",
+      "signalDate": "2026-09-17",
+      "whyNow": "รถจีนไม่หวั่นขึ้นภาษี EV 3 แบรนด์ใหม่จ่อเข้าไทย Li Auto VOYAH LUXEED",
+      "momentum": "Active",
+      "revenueMinM": 5,
+      "revenueMaxM": 10,
+      "score": 77,
       "scores": {
         "thailand_relevance": 18,
-        "buying_signal_strength": 18,
-        "revenue_potential": 13,
-        "ooh_fit": 10,
+        "buying_signal_strength": 20,
+        "revenue_potential": 18,
+        "ooh_fit": 14,
+        "momentum": 4,
+        "timing": 10,
+        "evidence_quality": 3
+      },
+      "priority": "HIGH",
+      "isNew": false,
+      "isUpdated": false,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE92RHhDbGpUR2RiUDVPeEc1ZGN6bGV5Q3BZOGdCWFVoeFdVZFVtbmpDMVF1TEtteGRmc0FQeHNXcy1sQkRnMkVZT3FmdVJnejlhMVZ4VnAwQQ?oc=5",
+          "label": "Thansettakij"
+        }
+      ]
+    },
+    {
+      "id": "f4a3d4a200a1",
+      "brandName": "แฟชั่นเกาหลี MUSINSA STANDARD",
+      "companyName": "แฟชั่นเกาหลี MUSINSA STANDARD",
+      "industry": "Retail / Fashion",
+      "brandType": "Established / Growing",
+      "thailandEvidence": "แบรนด์แฟชั่นเกาหลี MUSINSA STANDARD บุกไทย เครือเซ็นทรัลคว้าสิทธิ์ตัวแทนจำหน่าย เตรียมเปิดสาขาแรกปี 2570",
+      "buyingSignal": "Thailand market entry",
+      "signalDate": "2026-11-18",
+      "whyNow": "แบรนด์แฟชั่นเกาหลี MUSINSA STANDARD บุกไทย เครือเซ็นทรัลคว้าสิทธิ์ตัวแทนจำหน่าย เตรียมเปิดสาขาแรกปี 2570",
+      "momentum": "Rising",
+      "revenueMinM": 3,
+      "revenueMaxM": 6,
+      "score": 77,
+      "scores": {
+        "thailand_relevance": 18,
+        "buying_signal_strength": 20,
+        "revenue_potential": 16,
+        "ooh_fit": 14,
         "momentum": 6,
         "timing": 10,
         "evidence_quality": 3
       },
       "priority": "HIGH",
       "isNew": false,
-      "isUpdated": true,
+      "isUpdated": false,
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQOEo3U216Vmo5d3pGN0tFaURqZE5CTXhud2ZpdzUyMzF3OVB5WTBOOXFuMFExM3hvVFlWRFhwcGZnYm9KWFZ0TERtbTRORENJT09j?oc=5",
-          "label": "Positioningmag"
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRjRyWVUtN0J1UkZ2d2JJOFUyWUJjUVRfdXRuVzM2U0FrakRNenhWQy1BOFlLTlJfcnZiOFU4dVJXMUYyV0dzc0VsNmJqSUcySWhhQkRvSUxQc0sxYTBzY0JCb1lpRGk5UWR2M3hkYUZPR3BuSEhnWkQ4MGI0ZmRVOWVQTFA?oc=5",
+          "label": "Forbes Thailand"
         }
-      ],
-      "ai": {
-        "status": "validated",
-        "model": "gemini-3.1-flash-lite",
-        "confidence": 0.95,
-        "businessContext": "KANEKO HANNOSUKE เปิดสาขาที่ 4 ที่เซ็นทรัล นอร์ทวิลล์ พร้อมปรับโฉมแบรนด์และเพิ่มเมนูใหม่กว่า 10 รายการ",
-        "whyNow": "การขยายสาขาและการปรับเมนูใหม่เป็นการตอบสนองต่อความต้องการของลูกค้าและสร้างความสดใหม่ให้กับแบรนด์",
-        "salesAngle": "กลยุทธ์การปรับโฉมแบรนด์และเมนูใหม่มีเป้าหมายเพื่อดึงดูดกลุ่มลูกค้าใหม่หรือรักษาฐานลูกค้าเดิมอย่างไร",
-        "nextBestAction": "นัดหมายผู้บริหารแบรนด์เพื่อสอบถามถึงแผนการขยายสาขาเพิ่มเติมในอนาคต",
-        "sourceBasis": "Public RSS headlines only",
-        "interpretation": "AI analysis / sales hypothesis; verify against source"
-      }
+      ]
     },
     {
       "id": "880e5be2a6af",
@@ -277,11 +645,11 @@
       "ai": {
         "status": "validated",
         "model": "gemini-3.1-flash-lite",
-        "confidence": 0.95,
-        "businessContext": "Nara Group ผู้ดำเนินธุรกิจร้านอาหารไทยที่มีสาขาในต่างประเทศ กำลังวางแผนขยายธุรกิจเข้าสู่ตลาดไทยด้วยกลยุทธ์การลงทุนในแบรนด์ระดับแมส",
-        "whyNow": "บริษัทต้องการใช้ความเชี่ยวชาญจากตลาดต่างประเทศมาสร้างการเติบโตในประเทศไทยผ่านพอร์ตโฟลิโอแบรนด์ที่มีอยู่ 14 แบรนด์",
-        "salesAngle": "กลยุทธ์การสร้างแบรนด์และการขยายสาขาในตลาดแมสของ Nara Group ในประเทศไทยมีแนวทางอย่างไร",
-        "nextBestAction": "นัดหมายพูดคุยกับผู้บริหารฝ่ายพัฒนาธุรกิจเพื่อสอบถามถึงแผนการขยายสาขาและกลุ่มเป้าหมายในไทย",
+        "confidence": 0.9,
+        "businessContext": "Nara Group มีแผนรุกตลาดไทยด้วยการลงทุนในแบรนด์ระดับแมสเพิ่มขึ้นจากเดิมที่มี 14 แบรนด์",
+        "whyNow": "บริษัทต้องการขยายฐานธุรกิจในไทยให้ครอบคลุมกลุ่มลูกค้าแมสมากขึ้น",
+        "salesAngle": "กลยุทธ์การบริหารจัดการพอร์ตโฟลิโอแบรนด์อาหารให้เข้าถึงผู้บริโภคในวงกว้างมีแนวทางอย่างไร",
+        "nextBestAction": "นัดหมายเพื่อพูดคุยเกี่ยวกับกลยุทธ์การขยายแบรนด์ในกลุ่มแมส",
         "sourceBasis": "Public RSS headlines only",
         "interpretation": "AI analysis / sales hypothesis; verify against source"
       }
@@ -320,6 +688,39 @@
         {
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5DQkx3SUJnMFEzZDR0RW1nRnEwUXlvYkktOU5IVHZTdWU2N1RxaUVCV1hUa1dWbGpGWTFwUE5GVEZMVFFBY3hlYWozX0Zadw?oc=5",
           "label": "BT beartai"
+        }
+      ]
+    },
+    {
+      "id": "1396cc40dc38",
+      "brandName": "ทำความรู้จัก TSUTAYA BOOKSTORE ก่อน",
+      "companyName": "ทำความรู้จัก TSUTAYA BOOKSTORE ก่อน",
+      "industry": "Entertainment",
+      "brandType": "Established / Growing",
+      "thailandEvidence": "ทำความรู้จัก TSUTAYA BOOKSTORE ก่อนเปิดสาขาแรกในไทย และคุณค่าของร้านหนังสือที่มีต่อคนและพื้นที่",
+      "buyingSignal": "Expansion / new branches",
+      "signalDate": "2026-09-16",
+      "whyNow": "ทำความรู้จัก TSUTAYA BOOKSTORE ก่อนเปิดสาขาแรกในไทย และคุณค่าของร้านหนังสือที่มีต่อคนและพื้นที่",
+      "momentum": "Rising",
+      "revenueMinM": 3,
+      "revenueMaxM": 6,
+      "score": 75,
+      "scores": {
+        "thailand_relevance": 18,
+        "buying_signal_strength": 18,
+        "revenue_potential": 16,
+        "ooh_fit": 14,
+        "momentum": 6,
+        "timing": 10,
+        "evidence_quality": 3
+      },
+      "priority": "HIGH",
+      "isNew": false,
+      "isUpdated": false,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tdUdEMWFyZTgzMGQ0cFh2S0t2VlhtNlhoaFZueE50SVNjQjBhUVJDeER5RzliYUhnMHZHMU0wWklIWFRLeEw1LXp1eWEyS25EYVk3VDVXd0FuM1p2ZHJn?oc=5",
+          "label": "The Momentum"
         }
       ]
     },
@@ -386,381 +787,6 @@
         {
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE82QjZMVm84WjNuRVNLODRNcjNUaHYxaTYwaG9WRUhPTHllUHRvR2dWU3RwaGE0Q3R0ZnNTMGhseTk2RVFBYjRoeWZLQlpBRzY4VkFkckxwaUkzazRp?oc=5",
           "label": "Positioningmag"
-        }
-      ]
-    },
-    {
-      "id": "15ee2ecffff5",
-      "brandName": "MPV",
-      "companyName": "MPV",
-      "industry": "Entertainment",
-      "brandType": "Established / Growing",
-      "thailandEvidence": "ฮุนได เสริมแกร่งจุดแข็ง-เปิดเกมเขย่าตลาด MPV ด้วย Hybrid 11 ที่นั่ง ครั้งแรกในไทย เปิดตัว “Hyundai new STARIA Hybrid” คันเดียวครบ เพื่อครอบครัว-ธุรกิจ-เดินทางไกล ราคาเริ่มต้น 2.099 ล้านบาท",
-      "buyingSignal": "Thailand market entry",
-      "signalDate": "2026-09-11",
-      "whyNow": "ฮุนได เสริมแกร่งจุดแข็ง-เปิดเกมเขย่าตลาด MPV ด้วย Hybrid 11 ที่นั่ง ครั้งแรกในไทย เปิดตัว “Hyundai new STARIA Hybrid” คันเดียวครบ เพื่อครอบครัว-ธุรกิจ-เดินทางไกล ราคาเริ่มต้น 2.099 ล้านบาท",
-      "momentum": "Active",
-      "revenueMinM": 3,
-      "revenueMaxM": 6,
-      "score": 75,
-      "scores": {
-        "thailand_relevance": 18,
-        "buying_signal_strength": 20,
-        "revenue_potential": 16,
-        "ooh_fit": 14,
-        "momentum": 4,
-        "timing": 10,
-        "evidence_quality": 3
-      },
-      "priority": "HIGH",
-      "isNew": false,
-      "isUpdated": false,
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9zc1ZCeE5TRnlCUFBNbUJOQVZ5aHJfaE9ZMzIteV9FemJ4NDNRYWhYQjFNNEc2WEFVemVVT0dyY1pvUmdRTXVlNG1OLUlrQTRPVWNGdEVhcUlfUHNralhtUVZVS0FSWEk2UHpHVjA4XzF4eU1BNFhmdWdB?oc=5",
-          "label": "iMoD"
-        }
-      ]
-    },
-    {
-      "id": "156aa5c51dc9",
-      "brandName": "SHISEIDO",
-      "companyName": "SHISEIDO",
-      "industry": "Beauty / Personal Care",
-      "brandType": "Established / Growing",
-      "thailandEvidence": "SHISEIDO ตอกย้ำความเป็นผู้นำตลาด Prestige Skincare อันดับหนึ่งในไทย เปิดตัว NEW ULTIMUNE Power Infusing Serum สูตรใหม่",
-      "buyingSignal": "Major product launch",
-      "signalDate": "2026-11-02",
-      "whyNow": "SHISEIDO ตอกย้ำความเป็นผู้นำตลาด Prestige Skincare อันดับหนึ่งในไทย เปิดตัว NEW ULTIMUNE Power Infusing Serum สูตรใหม่",
-      "momentum": "Active",
-      "revenueMinM": 3,
-      "revenueMaxM": 6,
-      "score": 74,
-      "scores": {
-        "thailand_relevance": 18,
-        "buying_signal_strength": 19,
-        "revenue_potential": 16,
-        "ooh_fit": 14,
-        "momentum": 4,
-        "timing": 10,
-        "evidence_quality": 3
-      },
-      "priority": "HIGH",
-      "isNew": false,
-      "isUpdated": false,
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBIa0NfS1I3R2lEMV9BRHVhOFRGN2syZUE0ZmJ6bG1aazdrU3JCMExBOUF3SEVZTEMxTGtucU13MDY3b1F4N0RHV2ZPTHJPdjRGNkZvQQ?oc=5",
-          "label": "Marketeer Online"
-        }
-      ]
-    },
-    {
-      "id": "dc6cc87bc8ea",
-      "brandName": "Yo-Chi",
-      "companyName": "Yo-Chi",
-      "industry": "Hospital / Healthcare",
-      "brandType": "Established / Growing",
-      "thailandEvidence": "‘Yo-Chi’ โฟรเซนโยเกิร์ตจากออสเตรเลีย ปักหมุด เซ็นทรัลเวิลด์ ชูโมเดล ‘ผับไร้แอลกอฮอล์’ เขย่าเทรนด์สุขภาพไทย",
-      "buyingSignal": "Expansion / new branches",
-      "signalDate": "2026-10-28",
-      "whyNow": "‘Yo-Chi’ โฟรเซนโยเกิร์ตจากออสเตรเลีย ปักหมุด เซ็นทรัลเวิลด์ ชูโมเดล ‘ผับไร้แอลกอฮอล์’ เขย่าเทรนด์สุขภาพไทย",
-      "momentum": "Rising",
-      "revenueMinM": 1.5,
-      "revenueMaxM": 4,
-      "score": 74,
-      "scores": {
-        "thailand_relevance": 18,
-        "buying_signal_strength": 18,
-        "revenue_potential": 13,
-        "ooh_fit": 14,
-        "momentum": 6,
-        "timing": 10,
-        "evidence_quality": 5
-      },
-      "priority": "HIGH",
-      "isNew": false,
-      "isUpdated": false,
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5zbXR4bVpFcXhWQ0tHWFhDbVpBUWliWWEyQU5uRlM3WUE0T2pVNFgzbDR5LUtQVE9tdmFDbEg5dWoxczhnYjdyLUx4Q2RYc2RvdWs2THpjejdraWVDX1pvUDRuY1ZEOGhyYkRxWk45VXRmeUhaR25fQmN6MmVKdw?oc=5",
-          "label": "Brand Buffet"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PSTNqRUhSTENTV0RlbEQ4Z0w3V2F0cnUtS0dYeGdISVhnd1NGa3lSYUhia1JJZ2lFamdibWlVOG83cFBwSXhZLXRpVTlpYzRPQkxRMzhKWVpjVlh6cW52ZThtSmJQNGR1eTVmYjh3?oc=5",
-          "label": "Brand Inside"
-        }
-      ]
-    },
-    {
-      "id": "79e9a00018bb",
-      "brandName": "ลาซาด้า",
-      "companyName": "ลาซาด้า",
-      "industry": "Consumer / Other",
-      "brandType": "Established / Growing",
-      "thailandEvidence": "ลาซาด้า ประกาศรองรับบัตรอเมริกัน เอ็กซ์เพรส ในประเทศไทย เปิดตัวช่องทางชำระเงินระดับพรีเมียม",
-      "buyingSignal": "Major product launch",
-      "signalDate": "2026-11-24",
-      "whyNow": "ลาซาด้า ประกาศรองรับบัตรอเมริกัน เอ็กซ์เพรส ในประเทศไทย เปิดตัวช่องทางชำระเงินระดับพรีเมียม",
-      "momentum": "Active",
-      "revenueMinM": 1.5,
-      "revenueMaxM": 4,
-      "score": 73,
-      "scores": {
-        "thailand_relevance": 14,
-        "buying_signal_strength": 19,
-        "revenue_potential": 13,
-        "ooh_fit": 10,
-        "momentum": 4,
-        "timing": 10,
-        "evidence_quality": 3
-      },
-      "priority": "HIGH",
-      "isNew": true,
-      "isUpdated": false,
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVUViSk1tOVlsY0FZeG9RZmNhY2VCaVJsSDc3bzNaTVdOLWZTTnJZYW4tMVhXeUJVVzMtN1RXZTNSdER4cXdjYWN6NGtDWnhCUGtMa012SHJrdmZPQ3czRzlZalYxNTFRT0JDWkE2Ynl5MGtEU2stR2Zlei1YdG43SmFTRHl3QQ?oc=5",
-          "label": "Brand Buffet"
-        }
-      ]
-    },
-    {
-      "id": "24a1733ca8bb",
-      "brandName": "Direct",
-      "companyName": "Direct",
-      "industry": "Consumer / Other",
-      "brandType": "Emerging / Social-first",
-      "thailandEvidence": "Instagram เปิดตัวแอป ‘Direct’ วาดภาพในแชท เพิ่มเอฟเฟกต์เสียง ทดลองไทย-ตุรกี",
-      "buyingSignal": "Major product launch",
-      "signalDate": "2026-11-17",
-      "whyNow": "Instagram เปิดตัวแอป ‘Direct’ วาดภาพในแชท เพิ่มเอฟเฟกต์เสียง ทดลองไทย-ตุรกี",
-      "momentum": "Active",
-      "revenueMinM": 1.5,
-      "revenueMaxM": 4,
-      "score": 73,
-      "scores": {
-        "thailand_relevance": 14,
-        "buying_signal_strength": 19,
-        "revenue_potential": 13,
-        "ooh_fit": 10,
-        "momentum": 4,
-        "timing": 10,
-        "evidence_quality": 3
-      },
-      "priority": "HIGH",
-      "isNew": false,
-      "isUpdated": true,
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9YbWFLRXhnaUc1WG00Z09aMGtmSGNnNHB0U0lSUlQ2OGJ4ci1SSDJjNGwxREE5cS15WGpDcGFiWHpVaUpLcFdzRm5SbXhUTGVEdlNqbndrUzF3NWtuNEZMdkNPT2ZVajdZelNv?oc=5",
-          "label": "springnews"
-        }
-      ]
-    },
-    {
-      "id": "15e849b20ee1",
-      "brandName": "CBRE Thailand",
-      "companyName": "CBRE Thailand",
-      "industry": "Travel / Airline",
-      "brandType": "Established / Growing",
-      "thailandEvidence": "CBRE Thailand: Bangkok Hotels and Offices Gain Ground in Q3 2026 as Condominium Launches Stay Limited",
-      "buyingSignal": "Major product launch",
-      "signalDate": "2026-12-03",
-      "whyNow": "CBRE Thailand: Bangkok Hotels and Offices Gain Ground in Q3 2026 as Condominium Launches Stay Limited",
-      "momentum": "Active",
-      "revenueMinM": 5,
-      "revenueMaxM": 10,
-      "score": 72,
-      "scores": {
-        "thailand_relevance": 14,
-        "buying_signal_strength": 19,
-        "revenue_potential": 18,
-        "ooh_fit": 14,
-        "momentum": 4,
-        "timing": 10,
-        "evidence_quality": 3
-      },
-      "priority": "HIGH",
-      "isNew": false,
-      "isUpdated": false,
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hYUZjdUctMzRxdEU1a2VJajJSaXl6RnhxR0ZOLXc2aXFiSVUyeEdOQ3JYZmExOEVBazJmaDdfOHg4TVpOSVFZakNvSnNMY2lqeUUwT1hJUnhaZEx0eWx0NkFFbWhhblNxQ2Jj?oc=5",
-          "label": "newswit"
-        }
-      ]
-    },
-    {
-      "id": "0b3768e5b4cd",
-      "brandName": "Thaimart",
-      "companyName": "Thaimart",
-      "industry": "E-Commerce / Platform",
-      "brandType": "Established / Growing",
-      "thailandEvidence": "Thaimart ฉลองครบ 120 วัน ประกาศเปิดตัว “โซล-โมเน่” เป็นพรีเซนเตอร์คู่แรก . Thaimart (ไทยมาร์ท) แพลตฟอร์มมาร์เก็ตเพลสแห่งใหม่ ประกาศความสำเร็จหลังเปิดตัวแคมเปญ “บ้านหลังแรกของคนไทย” ครบ 120 วัน เดินหน้าตอกย้ำจุดยืนแพลตฟอร์มของคนไทยเพื่อคนไทย เปิดตัวคู่แฝดพ่อค้าแม่ค้าร้อยล้าน “โซล-โมเน่” ในฐานะพรีเซนเตอร์คู่แรกของแบรนด์ และเปิดตัวมาสคอตประจำแพลตฟอร์ม “น้องโชคดี” เพื่อสะท้อนภาพลักษณ์ความสนิทสนมและเข้าใจผู้ประกอบการอย่างจริงใจ . ทั้งนี้ นอท พันธ์ธวัช นาควิสุทธิ์ CEO Thaimart ชวนให้ทุกคนรอติดตามชมโฆษณาชุดใหม่ของ Thaimart ที่จะปล่อยอย่างเป็นทางการในวันที่ 16 ธันวาคม 2569 นี้ . . อ่านต่อ https://www.bangkokbiznews.com/pr-news/news/prnews/1259909 . #Thaimart #โซล #โมเน่ #โซลโมเน่ #ไทยมาร์ท",
-      "buyingSignal": "Major product launch",
-      "signalDate": "2026-11-09",
-      "whyNow": "Thaimart ฉลองครบ 120 วัน ประกาศเปิดตัว “โซล-โมเน่” เป็นพรีเซนเตอร์คู่แรก . Thaimart (ไทยมาร์ท) แพลตฟอร์มมาร์เก็ตเพลสแห่งใหม่ ประกาศความสำเร็จหลังเปิดตัวแคมเปญ “บ้านหลังแรกของคนไทย” ครบ 120 วัน เดินหน้าตอกย้ำจุดยืนแพลตฟอร์มของคนไทยเพื่อคนไทย เปิดตัวคู่แฝดพ่อค้าแม่ค้าร้อยล้าน “โซล-โมเน่” ในฐานะพรีเซนเตอร์คู่แรกของแบรนด์ และเปิดตัวมาสคอตประจำแพลตฟอร์ม “น้องโชคดี” เพื่อสะท้อนภาพลักษณ์ความสนิทสนมและเข้าใจผู้ประกอบการอย่างจริงใจ . ทั้งนี้ นอท พันธ์ธวัช นาควิสุทธิ์ CEO Thaimart ชวนให้ทุกคนรอติดตามชมโฆษณาชุดใหม่ของ Thaimart ที่จะปล่อยอย่างเป็นทางการในวันที่ 16 ธันวาคม 2569 นี้ . . อ่านต่อ https://www.bangkokbiznews.com/pr-news/news/prnews/1259909 . #Thaimart #โซล #โมเน่ #โซลโมเน่ #ไทยมาร์ท",
-      "momentum": "Active",
-      "revenueMinM": 3,
-      "revenueMaxM": 6,
-      "score": 72,
-      "scores": {
-        "thailand_relevance": 14,
-        "buying_signal_strength": 19,
-        "revenue_potential": 16,
-        "ooh_fit": 14,
-        "momentum": 4,
-        "timing": 10,
-        "evidence_quality": 5
-      },
-      "priority": "HIGH",
-      "isNew": false,
-      "isUpdated": false,
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMihgZBVV95cUxPa1RoNHpZWmJoMjh0b2E1dFlnUkVEV2RRLXUzMjNVMWw4SU9wTnNET0x2WmVJVkZwRFA5eHAwRWxnUmVrUGxZOGlPenRvUE9MM3RlRU1HZWpvMmd1U19uTmFSOTA1dThFczdFbnFKcnJYVDVNdl9OZUp0dnVlUUg1ZjlodjBpeTBfNG9wdlhyNWNjWXljWEJMVTJQN3U4STZyZC1wN3dNRktlbUhTcWlnWmFFb09jNGhURlhhc0JfOG16WkktcEtoQjdneURsVnlNeXBSVU95Ym1VaVpIdkpSWnlUVHFQdEI4Ny1WZnVZbERJUExLbVRrVThRYmVNWUpkS2lsLWVvMjNSanJ1MzVBSDYzVnEyclExR0R4cjMzSkdRVmNkcHpSNk9PTXJzUWVlTUFYcEJMX3ZRcHVvR1dEMUUwczlnYzVfTlNiU1ZhTHpwaGdEN2RFSGdPMk5BQnJERjFDNVlPOXVNRF8yUnV2M1dveWE2YnJZbU16UW1CTVYzV2ZtRW9yN0F4dklWcGo1c2d5UE8wbkJMQ2hxY19sUFBlbHlBTDROUnR2aEtsbnBGMFFzTUNnWWxPaGdpUkd1N0FkS1FtcEd0VFF4dmw5R3ZMMXIwZm14Y25rNlVXd21QVkNmdHZuM2l2dXJSR051VFFieW5udjR5ekt6NVd3VWhodlN1MzJyUmtnMDZOMjltR2lxOUg0UGUxZmtpYTBfVnBuc0xVVk1qWGJzODBXR3ZPNkFWRlRiSmRFcFBpVUN0TEExYmgwVzItd3dTTmgtTFRmbmxzeC1fbmhISlUzQ2hydlZkcThNMEExRk44ZkdjcHN3cEcxblYyVURZbzRvdk9rY1B1U0NNNHpfSXpreGhWaTZaem1taldQWjFsck9VZ3VfVVFrOFRIQXhVUDM2US1YNzJyel9OWnp2d1hrMjl4WVprSzVxQ2E4ZVNMN0lDelphcEZIaWRiM2VyN3EwT2VWalF5SjdPNnc0MEo1ZGRSeVpTRGk0S0tlX1FtbHlTTmo4OWc?oc=5",
-          "label": "Facebook"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ydF9ZWUI5a3VQZE5tWWdkYTliNEdpYkxpT1QwZXpIaFpyR05fY3FXdjJ0QWJTVVFxSDJPbHgzVUplMjVpckV5RE5QZTNoc0F6RExIVzZRRThucjRaUlpCXzV0WWZuekE2Rm1YYg?oc=5",
-          "label": "workpointtoday.com"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QX1otT1RwczJtcFdYWHBuMG5tb3daY0JOWHQ5QkhiWVQ3bUF3ZDczckd1aDBlQkFPR0pSUm8yQ2hYZm8xS21jTFlTaHhnTkNkN0R6TXN5YlMtQ0xFRFZ4NnBVdW0wUlZJclE?oc=5",
-          "label": "bangkokbiznews"
-        }
-      ]
-    },
-    {
-      "id": "e527e1239f3c",
-      "brandName": "แมคโดนัลด์ ประเทศไทย รุกหนัก QSR",
-      "companyName": "แมคโดนัลด์ ประเทศไทย รุกหนัก QSR",
-      "industry": "Food / QSR",
-      "brandType": "Established / Growing",
-      "thailandEvidence": "แมคโดนัลด์ ประเทศไทย รุกหนัก QSR ขยายสาขาอย่างต่อเนื่อง ปักหมุดสาขาใหม่ “ทองหล่อ” เจาะไลฟ์สไตล์คนเมือง",
-      "buyingSignal": "Expansion / new branches",
-      "signalDate": "2026-10-21",
-      "whyNow": "แมคโดนัลด์ ประเทศไทย รุกหนัก QSR ขยายสาขาอย่างต่อเนื่อง ปักหมุดสาขาใหม่ “ทองหล่อ” เจาะไลฟ์สไตล์คนเมือง",
-      "momentum": "Rising",
-      "revenueMinM": 3,
-      "revenueMaxM": 6,
-      "score": 71,
-      "scores": {
-        "thailand_relevance": 14,
-        "buying_signal_strength": 18,
-        "revenue_potential": 16,
-        "ooh_fit": 14,
-        "momentum": 6,
-        "timing": 10,
-        "evidence_quality": 3
-      },
-      "priority": "HIGH",
-      "isNew": false,
-      "isUpdated": false,
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0zYnppZU1FNXRCQlFmczJlSXJ2NzFWUWg5UlFVM3ZFUnJFd0wtb2NDN1A3OUdHaWJZRU00Z0F1Q2FBd1g0Vy1GeGxvcEV5WUV4VU9aZEttUWNpaThRcHI4bE1MX214TXJkc0FHRUhzbkZpU1pBR3dLT3FjMA?oc=5",
-          "label": "Brand Buffet"
-        }
-      ]
-    },
-    {
-      "id": "2a78cb8cd148",
-      "brandName": "แมคโดนัลด์ ประเทศไทย รุกหนักตอกย้ำผู้นำ QSR",
-      "companyName": "แมคโดนัลด์ ประเทศไทย รุกหนักตอกย้ำผู้นำ QSR",
-      "industry": "Food / QSR",
-      "brandType": "Established / Growing",
-      "thailandEvidence": "แมคโดนัลด์ ประเทศไทย รุกหนักตอกย้ำผู้นำ QSR ขยายสาขาอย่างต่อเนื่อง ปักหมุดสาขาใหม่ “ทองหล่อ” เจาะไลฟ์สไตล์คนเมือง",
-      "buyingSignal": "Expansion / new branches",
-      "signalDate": "2026-11-03",
-      "whyNow": "แมคโดนัลด์ ประเทศไทย รุกหนักตอกย้ำผู้นำ QSR ขยายสาขาอย่างต่อเนื่อง ปักหมุดสาขาใหม่ “ทองหล่อ” เจาะไลฟ์สไตล์คนเมือง",
-      "momentum": "Rising",
-      "revenueMinM": 3,
-      "revenueMaxM": 6,
-      "score": 71,
-      "scores": {
-        "thailand_relevance": 14,
-        "buying_signal_strength": 18,
-        "revenue_potential": 16,
-        "ooh_fit": 14,
-        "momentum": 6,
-        "timing": 10,
-        "evidence_quality": 3
-      },
-      "priority": "HIGH",
-      "isNew": false,
-      "isUpdated": false,
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA3NFd5dC00N3pVOU45cjByWWxTQjZxQzM1dmp2R3phYllXYm9yWHo4S3daWlVqSk5rUFgtWGtWWFh4dDNmM0pSZHhNR1d2ZWVEcElWRA?oc=5",
-          "label": "Marketeer Online"
-        }
-      ]
-    },
-    {
-      "id": "43439e48ba31",
-      "brandName": "AKINS",
-      "companyName": "AKINS",
-      "industry": "Beauty / Personal Care",
-      "brandType": "Established / Growing",
-      "thailandEvidence": "AKINS เปิดตัว ‘ปอนด์ ณราวิชญ์’ นั่งแท่นพรีเซนเตอร์คนแรกอย่างเป็นทางการ สะท้อนความมุ่งมั่นยกระดับสกินแคร์ไทยสู่สากล",
-      "buyingSignal": "Major product launch",
-      "signalDate": "2026-11-13",
-      "whyNow": "AKINS เปิดตัว ‘ปอนด์ ณราวิชญ์’ นั่งแท่นพรีเซนเตอร์คนแรกอย่างเป็นทางการ สะท้อนความมุ่งมั่นยกระดับสกินแคร์ไทยสู่สากล",
-      "momentum": "Active",
-      "revenueMinM": 3,
-      "revenueMaxM": 6,
-      "score": 70,
-      "scores": {
-        "thailand_relevance": 14,
-        "buying_signal_strength": 19,
-        "revenue_potential": 16,
-        "ooh_fit": 14,
-        "momentum": 4,
-        "timing": 10,
-        "evidence_quality": 3
-      },
-      "priority": "HIGH",
-      "isNew": false,
-      "isUpdated": false,
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4zTlVaMTNuUzhwVVVTVnViNWgwcUdxNzk0ald3MF9CbkpGWTcwU2ZyYW1VTW83X1ViMU5xaWprSng1bUZzbWRhb25BUExGalE2T2Y0?oc=5",
-          "label": "Positioningmag"
-        }
-      ]
-    },
-    {
-      "id": "b35ac2812625",
-      "brandName": "ชาวเกาะเฟรช พลิกเกมแบรนด์ 50 ปี",
-      "companyName": "ชาวเกาะเฟรช พลิกเกมแบรนด์ 50 ปี",
-      "industry": "Entertainment",
-      "brandType": "Established / Growing",
-      "thailandEvidence": "ชาวเกาะเฟรช พลิกเกมแบรนด์ 50 ปี ดึง 'เอม สรรเพชญ์' เป็นพรีเซนเตอร์สื่อสารไลฟ์สไตล์คนรุ่นใหม่",
-      "buyingSignal": "Major product launch",
-      "signalDate": "2026-12-03",
-      "whyNow": "ชาวเกาะเฟรช พลิกเกมแบรนด์ 50 ปี ดึง 'เอม สรรเพชญ์' เป็นพรีเซนเตอร์สื่อสารไลฟ์สไตล์คนรุ่นใหม่",
-      "momentum": "Active",
-      "revenueMinM": 3,
-      "revenueMaxM": 6,
-      "score": 70,
-      "scores": {
-        "thailand_relevance": 14,
-        "buying_signal_strength": 19,
-        "revenue_potential": 16,
-        "ooh_fit": 14,
-        "momentum": 4,
-        "timing": 10,
-        "evidence_quality": 3
-      },
-      "priority": "HIGH",
-      "isNew": false,
-      "isUpdated": false,
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MUmZ1YjZoajRCYUJ0dHZsNmJzcXhWWER5OUhCNGFWWXotQzZhZ2dpeGpfV2wxckljUUNXS0g0MDBmbHN1VkVOdE5Da3VPMlhOcEN1emhPSm1wRGtjZFVYdk42bTA1Vm9Ebnc?oc=5",
-          "label": "bangkokbiznews"
         }
       ]
     }
