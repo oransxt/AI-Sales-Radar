@@ -611,9 +611,9 @@
     },
     "thaimart": {
       "firstSeen": "2026-08-15",
-      "lastSeen": "2026-12-11",
-      "timesDetected": 25,
-      "lastSignalHash": "336dcc2859",
+      "lastSeen": "2026-12-16",
+      "timesDetected": 26,
+      "lastSignalHash": "259f20a9fa",
       "lastSignal": "Major product launch"
     },
     "คนละครึ่ง พลัส": {
@@ -968,9 +968,9 @@
     },
     "tiktok shop": {
       "firstSeen": "2026-08-23",
-      "lastSeen": "2026-12-14",
-      "timesDetected": 15,
-      "lastSignalHash": "6b3eda279d",
+      "lastSeen": "2026-12-16",
+      "timesDetected": 16,
+      "lastSignalHash": "04cd28dbcc",
       "lastSignal": "Thailand market entry"
     },
     "มาด้วย": {
@@ -2697,8 +2697,8 @@
     },
     "mercedes-benz": {
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-12-13",
-      "timesDetected": 6,
+      "lastSeen": "2026-12-16",
+      "timesDetected": 7,
       "lastSignalHash": "c73d078f33",
       "lastSignal": "Major product launch"
     },
@@ -2746,9 +2746,9 @@
     },
     "เชอรี ประเทศไทย": {
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-30",
-      "timesDetected": 5,
-      "lastSignalHash": "5ba27f7dcf",
+      "lastSeen": "2026-12-16",
+      "timesDetected": 6,
+      "lastSignalHash": "58d0b1d4f5",
       "lastSignal": "Major product launch"
     },
     "omnichannel collaborative ads": {
@@ -3035,8 +3035,8 @@
       "firstSeen": "2026-11-23",
       "lastSeen": "2026-12-16",
       "timesDetected": 3,
-      "lastSignalHash": "d27e333897",
-      "lastSignal": "New presenter / ambassador"
+      "lastSignalHash": "7e4f4bdc44",
+      "lastSignal": "Major product launch"
     },
     "ขนมไข่สงขลาชื่อดัง": {
       "firstSeen": "2026-11-23",
@@ -3369,8 +3369,8 @@
     },
     "🔥mc ปั้นแบรนด์ใหม่ mcj": {
       "firstSeen": "2026-12-10",
-      "lastSeen": "2026-12-10",
-      "timesDetected": 1,
+      "lastSeen": "2026-12-16",
+      "timesDetected": 2,
       "lastSignalHash": "72664c0861",
       "lastSignal": "Major product launch"
     },
@@ -3397,15 +3397,15 @@
     },
     "marshall": {
       "firstSeen": "2026-12-12",
-      "lastSeen": "2026-12-12",
-      "timesDetected": 1,
+      "lastSeen": "2026-12-16",
+      "timesDetected": 2,
       "lastSignalHash": "658cc839c6",
-      "lastSignal": "New campaign"
+      "lastSignal": "Thailand market entry"
     },
     "gourmet market": {
       "firstSeen": "2026-12-13",
-      "lastSeen": "2026-12-13",
-      "timesDetected": 1,
+      "lastSeen": "2026-12-16",
+      "timesDetected": 2,
       "lastSignalHash": "3e72fafff8",
       "lastSignal": "Thailand market entry"
     },
@@ -3485,6 +3485,34 @@
       "timesDetected": 1,
       "lastSignalHash": "2da89feaeb",
       "lastSignal": "Thailand market entry"
+    },
+    "ลาซาด้ารุกตลาดนักช้อปพรีเมียม": {
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "timesDetected": 1,
+      "lastSignalHash": "426ace823d",
+      "lastSignal": "Thailand market entry"
+    },
+    "fuglen": {
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "timesDetected": 1,
+      "lastSignalHash": "e46936d4da",
+      "lastSignal": "Expansion / new branches"
+    },
+    "sheep": {
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "timesDetected": 1,
+      "lastSignalHash": "f10552812f",
+      "lastSignal": "Major product launch"
+    },
+    "gac": {
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "timesDetected": 1,
+      "lastSignalHash": "b5312a9b50",
+      "lastSignal": "Major product launch"
     }
   }
 }
