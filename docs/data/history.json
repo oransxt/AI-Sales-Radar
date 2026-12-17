@@ -968,8 +968,8 @@
     },
     "tiktok shop": {
       "firstSeen": "2026-08-23",
-      "lastSeen": "2026-12-16",
-      "timesDetected": 16,
+      "lastSeen": "2026-12-17",
+      "timesDetected": 17,
       "lastSignalHash": "04cd28dbcc",
       "lastSignal": "Thailand market entry"
     },
@@ -1696,8 +1696,8 @@
     },
     "กลุ่มธนบุรี": {
       "firstSeen": "2026-09-25",
-      "lastSeen": "2026-12-16",
-      "timesDetected": 53,
+      "lastSeen": "2026-12-17",
+      "timesDetected": 54,
       "lastSignalHash": "3693777278",
       "lastSignal": "Thailand market entry"
     },
@@ -1829,8 +1829,8 @@
     },
     "yonny": {
       "firstSeen": "2026-10-01",
-      "lastSeen": "2026-12-16",
-      "timesDetected": 31,
+      "lastSeen": "2026-12-17",
+      "timesDetected": 32,
       "lastSignalHash": "83062b1288",
       "lastSignal": "Expansion / new branches"
     },
@@ -2011,8 +2011,8 @@
     },
     "update": {
       "firstSeen": "2026-10-08",
-      "lastSeen": "2026-12-16",
-      "timesDetected": 24,
+      "lastSeen": "2026-12-17",
+      "timesDetected": 25,
       "lastSignalHash": "466a57acda",
       "lastSignal": "Expansion / new branches"
     },
@@ -2249,8 +2249,8 @@
     },
     "yo-chi": {
       "firstSeen": "2026-10-21",
-      "lastSeen": "2026-12-16",
-      "timesDetected": 22,
+      "lastSeen": "2026-12-17",
+      "timesDetected": 23,
       "lastSignalHash": "5b074e60e5",
       "lastSignal": "Expansion / new branches"
     },
@@ -2697,8 +2697,8 @@
     },
     "mercedes-benz": {
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-12-16",
-      "timesDetected": 7,
+      "lastSeen": "2026-12-17",
+      "timesDetected": 8,
       "lastSignalHash": "c73d078f33",
       "lastSignal": "Major product launch"
     },
@@ -2746,8 +2746,8 @@
     },
     "เชอรี ประเทศไทย": {
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-16",
-      "timesDetected": 6,
+      "lastSeen": "2026-12-17",
+      "timesDetected": 7,
       "lastSignalHash": "58d0b1d4f5",
       "lastSignal": "Major product launch"
     },
@@ -2907,8 +2907,8 @@
     },
     "กาแฟ beans บุกของหวาน": {
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-30",
-      "timesDetected": 2,
+      "lastSeen": "2026-12-17",
+      "timesDetected": 3,
       "lastSignalHash": "b11982ee7c",
       "lastSignal": "Thailand market entry"
     },
@@ -2942,8 +2942,8 @@
     },
     "nara group": {
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-12-16",
-      "timesDetected": 13,
+      "lastSeen": "2026-12-17",
+      "timesDetected": 14,
       "lastSignalHash": "44667c28dd",
       "lastSignal": "Thailand market entry"
     },
@@ -3012,8 +3012,8 @@
     },
     "honda avancier": {
       "firstSeen": "2026-11-22",
-      "lastSeen": "2026-12-16",
-      "timesDetected": 17,
+      "lastSeen": "2026-12-17",
+      "timesDetected": 18,
       "lastSignalHash": "85d65e35b2",
       "lastSignal": "Major product launch"
     },
@@ -3271,8 +3271,8 @@
     },
     "cbre thailand": {
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-16",
-      "timesDetected": 5,
+      "lastSeen": "2026-12-17",
+      "timesDetected": 6,
       "lastSignalHash": "571a68110e",
       "lastSignal": "Major product launch"
     },
@@ -3320,8 +3320,8 @@
     },
     "livex": {
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-16",
-      "timesDetected": 6,
+      "lastSeen": "2026-12-17",
+      "timesDetected": 7,
       "lastSignalHash": "f20254ea5b",
       "lastSignal": "Expansion / new branches"
     },
@@ -3397,15 +3397,15 @@
     },
     "marshall": {
       "firstSeen": "2026-12-12",
-      "lastSeen": "2026-12-16",
-      "timesDetected": 2,
+      "lastSeen": "2026-12-17",
+      "timesDetected": 3,
       "lastSignalHash": "658cc839c6",
       "lastSignal": "Thailand market entry"
     },
     "gourmet market": {
       "firstSeen": "2026-12-13",
-      "lastSeen": "2026-12-16",
-      "timesDetected": 2,
+      "lastSeen": "2026-12-17",
+      "timesDetected": 3,
       "lastSignalHash": "3e72fafff8",
       "lastSignal": "Thailand market entry"
     },
@@ -3460,9 +3460,9 @@
     },
     "jins": {
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-16",
-      "timesDetected": 2,
-      "lastSignalHash": "39f2e58a7a",
+      "lastSeen": "2026-12-17",
+      "timesDetected": 3,
+      "lastSignalHash": "e10d6728a7",
       "lastSignal": "Thailand market entry"
     },
     "pañpuri": {
@@ -3512,6 +3512,41 @@
       "lastSeen": "2026-12-16",
       "timesDetected": 1,
       "lastSignalHash": "b5312a9b50",
+      "lastSignal": "Major product launch"
+    },
+    "mc": {
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "timesDetected": 1,
+      "lastSignalHash": "72664c0861",
+      "lastSignal": "Major product launch"
+    },
+    "pa": {
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "timesDetected": 1,
+      "lastSignalHash": "987fe598f7",
+      "lastSignal": "Expansion / new branches"
+    },
+    "ส.อ.ท. ผนึก 8 พันธมิตรการเงิน": {
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "timesDetected": 1,
+      "lastSignalHash": "c5a2cca513",
+      "lastSignal": "Major product launch"
+    },
+    "สยามเซ็นเตอร์ ต้อนรับ w.management": {
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "timesDetected": 1,
+      "lastSignalHash": "2d7aecddc2",
+      "lastSignal": "Major product launch"
+    },
+    "new toyota hilux": {
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "timesDetected": 1,
+      "lastSignalHash": "0b09f8ee52",
       "lastSignal": "Major product launch"
     }
   }
