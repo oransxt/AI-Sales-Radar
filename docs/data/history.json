@@ -604,9 +604,9 @@
     },
     "แมคโดนัลด์ ประเทศไทย": {
       "firstSeen": "2026-08-15",
-      "lastSeen": "2026-11-26",
-      "timesDetected": 13,
-      "lastSignalHash": "b6ec4a7289",
+      "lastSeen": "2026-12-18",
+      "timesDetected": 14,
+      "lastSignalHash": "dab37c848f",
       "lastSignal": "Expansion / new branches"
     },
     "thaimart": {
@@ -968,8 +968,8 @@
     },
     "tiktok shop": {
       "firstSeen": "2026-08-23",
-      "lastSeen": "2026-12-17",
-      "timesDetected": 17,
+      "lastSeen": "2026-12-18",
+      "timesDetected": 18,
       "lastSignalHash": "04cd28dbcc",
       "lastSignal": "Thailand market entry"
     },
@@ -2011,8 +2011,8 @@
     },
     "update": {
       "firstSeen": "2026-10-08",
-      "lastSeen": "2026-12-17",
-      "timesDetected": 25,
+      "lastSeen": "2026-12-18",
+      "timesDetected": 26,
       "lastSignalHash": "466a57acda",
       "lastSignal": "Expansion / new branches"
     },
@@ -2074,10 +2074,10 @@
     },
     "antidotes": {
       "firstSeen": "2026-10-12",
-      "lastSeen": "2026-10-13",
-      "timesDetected": 2,
-      "lastSignalHash": "323e7e2484",
-      "lastSignal": "Social / commerce momentum"
+      "lastSeen": "2026-12-18",
+      "timesDetected": 3,
+      "lastSignalHash": "fe1519d93a",
+      "lastSignal": "Thailand market entry"
     },
     "media": {
       "firstSeen": "2026-10-12",
@@ -2249,8 +2249,8 @@
     },
     "yo-chi": {
       "firstSeen": "2026-10-21",
-      "lastSeen": "2026-12-17",
-      "timesDetected": 23,
+      "lastSeen": "2026-12-18",
+      "timesDetected": 24,
       "lastSignalHash": "5b074e60e5",
       "lastSignal": "Expansion / new branches"
     },
@@ -2501,10 +2501,10 @@
     },
     "nothing": {
       "firstSeen": "2026-10-31",
-      "lastSeen": "2026-11-03",
-      "timesDetected": 2,
-      "lastSignalHash": "397cb40f0f",
-      "lastSignal": "Major product launch"
+      "lastSeen": "2026-12-18",
+      "timesDetected": 3,
+      "lastSignalHash": "811ca6e73e",
+      "lastSignal": "Thailand market entry"
     },
     "pok": {
       "firstSeen": "2026-10-31",
@@ -2767,8 +2767,8 @@
     },
     "standard bread": {
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
-      "timesDetected": 2,
+      "lastSeen": "2026-12-18",
+      "timesDetected": 3,
       "lastSignalHash": "5555c48a97",
       "lastSignal": "Thailand market entry"
     },
@@ -2900,8 +2900,8 @@
     },
     "musinsa standard": {
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-14",
-      "timesDetected": 13,
+      "lastSeen": "2026-12-18",
+      "timesDetected": 14,
       "lastSignalHash": "de56cdedd1",
       "lastSignal": "Thailand market entry"
     },
@@ -2942,8 +2942,8 @@
     },
     "nara group": {
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-12-17",
-      "timesDetected": 14,
+      "lastSeen": "2026-12-18",
+      "timesDetected": 15,
       "lastSignalHash": "44667c28dd",
       "lastSignal": "Thailand market entry"
     },
@@ -3012,8 +3012,8 @@
     },
     "honda avancier": {
       "firstSeen": "2026-11-22",
-      "lastSeen": "2026-12-17",
-      "timesDetected": 18,
+      "lastSeen": "2026-12-18",
+      "timesDetected": 19,
       "lastSignalHash": "85d65e35b2",
       "lastSignal": "Major product launch"
     },
@@ -3348,8 +3348,8 @@
     },
     "mcj": {
       "firstSeen": "2026-12-09",
-      "lastSeen": "2026-12-16",
-      "timesDetected": 6,
+      "lastSeen": "2026-12-18",
+      "timesDetected": 7,
       "lastSignalHash": "72664c0861",
       "lastSignal": "Major product launch"
     },
@@ -3397,15 +3397,15 @@
     },
     "marshall": {
       "firstSeen": "2026-12-12",
-      "lastSeen": "2026-12-17",
-      "timesDetected": 3,
+      "lastSeen": "2026-12-18",
+      "timesDetected": 4,
       "lastSignalHash": "658cc839c6",
       "lastSignal": "Thailand market entry"
     },
     "gourmet market": {
       "firstSeen": "2026-12-13",
-      "lastSeen": "2026-12-17",
-      "timesDetected": 3,
+      "lastSeen": "2026-12-18",
+      "timesDetected": 4,
       "lastSignalHash": "3e72fafff8",
       "lastSignal": "Thailand market entry"
     },
@@ -3547,6 +3547,55 @@
       "lastSeen": "2026-12-17",
       "timesDetected": 1,
       "lastSignalHash": "0b09f8ee52",
+      "lastSignal": "Major product launch"
+    },
+    "gwm wey v9x": {
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "timesDetected": 1,
+      "lastSignalHash": "92281accec",
+      "lastSignal": "Thailand market entry"
+    },
+    "mil toast house": {
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "timesDetected": 1,
+      "lastSignalHash": "a98e9064e1",
+      "lastSignal": "Expansion / new branches"
+    },
+    "lepas thailand": {
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "timesDetected": 1,
+      "lastSignalHash": "c6e900c8a3",
+      "lastSignal": "Major product launch"
+    },
+    "ลีวณิชย์": {
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "timesDetected": 1,
+      "lastSignalHash": "a6ac76276e",
+      "lastSignal": "Major product launch"
+    },
+    "muginae": {
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "timesDetected": 1,
+      "lastSignalHash": "8d85bf9e2d",
+      "lastSignal": "Thailand market entry"
+    },
+    "มากุโระ กรุ๊ป": {
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "timesDetected": 1,
+      "lastSignalHash": "a77e485e46",
+      "lastSignal": "Expansion / new branches"
+    },
+    "จุฬาเฮิร์บ": {
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "timesDetected": 1,
+      "lastSignalHash": "7f7f4333d2",
       "lastSignal": "Major product launch"
     }
   }
