@@ -1,25 +1,25 @@
 {
-  "date": "2026-12-24",
-  "generatedAt": "2026-12-24T07:27:04.654Z",
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T07:40:34.807Z",
   "engine": "HYBRID-RSS-GEMINI-1.0",
   "aiEnrichment": {
     "status": "success",
     "model": "gemini-3.1-flash-lite",
     "attempted": 30,
-    "accepted": 28,
+    "accepted": 30,
     "batches": 3
   },
   "leads": [
     {
-      "id": "b73b1a6e29f3",
-      "brandName": "TSUTAYA BOOKSTORE",
-      "companyName": "TSUTAYA BOOKSTORE",
-      "industry": "Food / QSR",
+      "id": "471720cc72bd",
+      "brandName": "สยาม ทาคาชิมายะ",
+      "companyName": "สยาม ทาคาชิมายะ",
+      "industry": "Retail / Fashion",
       "brandType": "Established / Growing",
-      "thailandEvidence": "TSUTAYA BOOKSTORE บุกไทยแล้ว! เปิดสาขาแรกที่ One Bangkok ร้าน 2 ชั้น 1,000 ตร.ม. มีคาเฟ่ Cocoa Dutch X Wawee เตรียมขยายสาขาต่อ ปักหมุด “เชียงใหม่-ภูเก็ต”",
+      "thailandEvidence": "สยาม ทาคาชิมายะ ดึง MARKEY’S เข้าไทย ขยายพอร์ตแฟชั่นเด็ก",
       "buyingSignal": "Thailand market entry",
-      "signalDate": "2026-11-13",
-      "whyNow": "TSUTAYA BOOKSTORE บุกไทยแล้ว! เปิดสาขาแรกที่ One Bangkok ร้าน 2 ชั้น 1,000 ตร.ม. มีคาเฟ่ Cocoa Dutch X Wawee เตรียมขยายสาขาต่อ ปักหมุด “เชียงใหม่-ภูเก็ต”",
+      "signalDate": "2026-12-25",
+      "whyNow": "สยาม ทาคาชิมายะ ดึง MARKEY’S เข้าไทย ขยายพอร์ตแฟชั่นเด็ก",
       "momentum": "Rising",
       "revenueMinM": 3,
       "revenueMaxM": 6,
@@ -34,79 +34,46 @@
         "evidence_quality": 3
       },
       "priority": "HOT",
-      "isNew": false,
-      "isUpdated": true,
+      "isNew": true,
+      "isUpdated": false,
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeVFnSkhsV1FaWEJNRE10M2pvMnVTdHQxTWdnWFZ0TGxEbE5iVUZXWEtNaHRjYmVIWkJRSXRJbHZwMjJKaGFEY3pBOVg5SElZRUs4Z0NXYTBkeTRIbmVqdXBYbDBxSUNNVTBnR0FIZExwNjNDTGtLM0ZNdjJoeWVwUktZcVFNSm5GelFHUXpiQTI0QQ?oc=5",
-          "label": "Forbes Thailand"
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMVdRbXozQ3FRRFk3Mm96VHZrVjZIbTB5OFRTUEVPeDBaNkhoT05fZUZqVXplaHNCc3FKV3NLR3U3bU9fTTBzTld0c1hTdXdtYXFINlZuMUs4T1RMbUNPemRLLXJWcU9wY1lUanhobFVjUS1xdTlaMEJDTUMwYlBjdGFMZzBxQ01G?oc=5",
+          "label": "spacebar.th"
         }
       ],
       "ai": {
         "status": "validated",
         "model": "gemini-3.1-flash-lite",
-        "confidence": 1,
-        "businessContext": "TSUTAYA BOOKSTORE เปิดสาขาแรกในไทยที่ One Bangkok ขนาด 1,000 ตร.ม. พร้อมคาเฟ่ Cocoa Dutch X Wawee และมีแผนขยายสาขาไปยังเชียงใหม่และภูเก็ต",
-        "whyNow": "เป็นการเปิดตัวอย่างเป็นทางการในประเทศไทยเพื่อขยายฐานลูกค้าในกลุ่มไลฟ์สไตล์และร้านหนังสือ",
-        "salesAngle": "แบรนด์มีแผนขยายสาขาต่อเนื่องในหัวเมืองใหญ่ มีโอกาสในการนำเสนอโซลูชันเพื่อสนับสนุนการดำเนินงานในสาขาใหม่ๆ หรือไม่",
-        "nextBestAction": "นัดหมายพูดคุยกับผู้บริหารฝ่ายพัฒนาธุรกิจเพื่อทำความเข้าใจแผนการขยายสาขาในระยะยาว",
+        "confidence": 0.95,
+        "businessContext": "สยาม ทาคาชิมายะ นำเข้าแบรนด์แฟชั่นเด็ก MARKEY’S จากญี่ปุ่นเพื่อขยายพอร์ตโฟลิโอสินค้าในไทย",
+        "whyNow": "เป็นการขยายไลน์สินค้าเพื่อตอบโจทย์กลุ่มลูกค้าครอบครัวในห้างสรรพสินค้า",
+        "salesAngle": "แบรนด์มีแผนการสื่อสารการตลาดอย่างไรเพื่อสร้างการรับรู้ให้กับแบรนด์แฟชั่นเด็กใหม่ในกลุ่มลูกค้าเป้าหมาย",
+        "nextBestAction": "นัดหมายพูดคุยกับฝ่ายการตลาดเพื่อสอบถามถึงกลยุทธ์การเปิดตัวสินค้าใหม่",
         "sourceBasis": "Public RSS headlines only",
         "interpretation": "AI analysis / sales hypothesis; verify against source"
       }
     },
     {
-      "id": "379fc0d5299a",
-      "brandName": "PA",
-      "companyName": "PA",
-      "industry": "Beauty / Personal Care",
+      "id": "a78d2013a456",
+      "brandName": "North Miznon",
+      "companyName": "North Miznon",
+      "industry": "Food / QSR",
       "brandType": "Established / Growing",
-      "thailandEvidence": "เมื่อตลาดไทยเริ่มชนเพดาน ดูวิธี PAÑPURI ปั้นพอร์ตน้ำหอมโต 70% บุกญี่ปุ่น-จีน ดันรายได้ทะลุ 1.4 พันล้าน",
+      "thailandEvidence": "North Miznon บุกไทย! เปิดสาขาแรกสุขุมวิท ปักหมุดฮับร้านอาหารเมดิเตอร์เรเนียน ดันตลาด Dining Experience รับกำลังซื้อสายไลฟ์สไตล์",
       "buyingSignal": "Thailand market entry",
-      "signalDate": "2026-12-21",
-      "whyNow": "เมื่อตลาดไทยเริ่มชนเพดาน ดูวิธี PAÑPURI ปั้นพอร์ตน้ำหอมโต 70% บุกญี่ปุ่น-จีน ดันรายได้ทะลุ 1.4 พันล้าน",
-      "momentum": "Active",
+      "signalDate": "2026-12-24",
+      "whyNow": "North Miznon บุกไทย! เปิดสาขาแรกสุขุมวิท ปักหมุดฮับร้านอาหารเมดิเตอร์เรเนียน ดันตลาด Dining Experience รับกำลังซื้อสายไลฟ์สไตล์",
+      "momentum": "Rising",
       "revenueMinM": 3,
       "revenueMaxM": 6,
-      "score": 85,
+      "score": 87,
       "scores": {
         "thailand_relevance": 18,
         "buying_signal_strength": 20,
         "revenue_potential": 16,
         "ooh_fit": 14,
-        "momentum": 4,
-        "timing": 10,
-        "evidence_quality": 3
-      },
-      "priority": "HOT",
-      "isNew": false,
-      "isUpdated": true,
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9YbG5xZHlnLXhOV0lMZU1EcVhRR1ZrU3loa1B5QWhNZlpUeTlmZlBjMUN6ZG8zN1ByZFFPRDQ1RXkwNG9ScDBuam5POHRlWmtvYk04eQ?oc=5",
-          "label": "Marketeer Online"
-        }
-      ]
-    },
-    {
-      "id": "3269b1f48616",
-      "brandName": "Honda Stylo",
-      "companyName": "Honda Stylo",
-      "industry": "Retail / Fashion",
-      "brandType": "Established / Growing",
-      "thailandEvidence": "Honda Stylo 160 มีลุ้นเข้าไทยปลายปี? สกู๊ตเตอร์แฟชั่นตัวแรง ที่มาเติมช่องว่างสำคัญ",
-      "buyingSignal": "Thailand market entry",
-      "signalDate": "2026-10-10",
-      "whyNow": "Honda Stylo 160 มีลุ้นเข้าไทยปลายปี? สกู๊ตเตอร์แฟชั่นตัวแรง ที่มาเติมช่องว่างสำคัญ",
-      "momentum": "Active",
-      "revenueMinM": 3,
-      "revenueMaxM": 6,
-      "score": 85,
-      "scores": {
-        "thailand_relevance": 18,
-        "buying_signal_strength": 20,
-        "revenue_potential": 16,
-        "ooh_fit": 14,
-        "momentum": 4,
+        "momentum": 6,
         "timing": 10,
         "evidence_quality": 3
       },
@@ -115,10 +82,21 @@
       "isUpdated": false,
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB6Sl8wbm04OGNZV0x3VEtSM21Rc0VWbW12eEE1S0dQTkEza0JjdXRYSmVyZjRpRmtGNlJNZF94S0FIUGpZMjN4dERTVlhaQUs0N2MzRVhlcDJfSWVoZ2R5NnJQUkx4T240WlJMd3REZ21jdFRxQW1scWloYw?oc=5",
-          "label": "GreatBiker"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VYjFfSWUwNWUwTlpSRW83NjJ5bXN3WHZsclN6TVFkaGM4eVhMcHh6VDgzYlNUa0VsZXRBMGFZWFdRTy1NUjB2WmNxNFczbDBJX0NpclRDUGpUUQ?oc=5",
+          "label": "thaipost.net"
         }
-      ]
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
+        "confidence": 0.95,
+        "businessContext": "North Miznon เปิดสาขาแรกในสุขุมวิทเพื่อรุกตลาดร้านอาหารเมดิเตอร์เรเนียนในไทย",
+        "whyNow": "เพื่อรองรับกำลังซื้อของกลุ่มลูกค้าไลฟ์สไตล์ที่มองหาประสบการณ์การรับประทานอาหารรูปแบบใหม่",
+        "salesAngle": "ทางร้านมีแผนการสร้างฐานลูกค้าใหม่ในพื้นที่สุขุมวิทอย่างไรในช่วงเปิดตัว",
+        "nextBestAction": "ติดต่อผู้จัดการร้านเพื่อสอบถามถึงแผนการสร้างการรับรู้ในพื้นที่",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
     },
     {
       "id": "0a25ba599131",
@@ -164,10 +142,10 @@
         "status": "validated",
         "model": "gemini-3.1-flash-lite",
         "confidence": 0.95,
-        "businessContext": "เซ็นทรัล รีเทล (CRC) มีผลประกอบการเติบโตและมีแผนขยายสาขาอย่างต่อเนื่องทั้งในไทยและเวียดนาม",
-        "whyNow": "บริษัทมีความแข็งแกร่งทางการเงินและมุ่งเน้นการขยายเครือข่ายร้านค้าเพื่อเข้าถึงลูกค้าในวงกว้าง",
-        "salesAngle": "ด้วยการขยายสาขาที่ครอบคลุมหลายจังหวัด มีความต้องการโซลูชันด้านการบริหารจัดการประสบการณ์ลูกค้าแบบไร้รอยต่อหรือไม่",
-        "nextBestAction": "ติดต่อฝ่ายพัฒนาธุรกิจของเซ็นทรัล รีเทล เพื่อสอบถามถึงทิศทางการขยายสาขาในปีหน้า",
+        "businessContext": "เซ็นทรัล รีเทล รายงานกำไรไตรมาส 3 โต 72% และเดินหน้าขยายสาขาในไทยและเวียดนาม",
+        "whyNow": "เพื่อรักษาความแข็งแกร่งของโมเดลธุรกิจท่ามกลางกำลังซื้อที่เปราะบาง",
+        "salesAngle": "บริษัทมีแผนการปรับปรุงประสบการณ์ลูกค้าในสาขาใหม่ๆ อย่างไรให้สอดคล้องกับพฤติกรรมที่เปลี่ยนไป",
+        "nextBestAction": "นัดหมายพูดคุยกับฝ่ายพัฒนาธุรกิจเพื่อสอบถามถึงแผนการขยายสาขา",
         "sourceBasis": "Public RSS headlines only",
         "interpretation": "AI analysis / sales hypothesis; verify against source"
       }
@@ -215,11 +193,11 @@
       "ai": {
         "status": "validated",
         "model": "gemini-3.1-flash-lite",
-        "confidence": 0.9,
-        "businessContext": "TikTok Shop ดำเนินธุรกิจในไทยครบ 3 ปี และมีการเติบโตอย่างรวดเร็ว โดยร่วมมือกับภาครัฐผลักดันสินค้า OTOP",
-        "whyNow": "แบรนด์กำลังเร่งสร้างความร่วมมือกับผู้ประกอบการท้องถิ่นเพื่อขยายฐานผู้ใช้งานและยอดขาย",
-        "salesAngle": "ในฐานะแพลตฟอร์มที่เน้น Discovery Commerce มีแนวทางในการสนับสนุนผู้ค้าให้เติบโตอย่างยั่งยืนอย่างไร",
-        "nextBestAction": "นัดหมายพูดคุยกับทีมงานฝ่ายพันธมิตรธุรกิจเพื่อสอบถามถึงโอกาสในการร่วมมือกับผู้ประกอบการรายใหญ่",
+        "confidence": 0.85,
+        "businessContext": "TikTok Shop ดำเนินธุรกิจในไทยครบ 3 ปี และมุ่งเน้นการสนับสนุนสินค้า OTOP",
+        "whyNow": "เพื่อสร้างการเติบโตต่อเนื่องในตลาด Discovery Commerce และขยายฐานผู้ค้าในไทย",
+        "salesAngle": "TikTok Shop มีแนวทางในการสนับสนุนผู้ค้าให้เติบโตในแพลตฟอร์มอย่างไรในปีถัดไป",
+        "nextBestAction": "ติดต่อทีมงานเพื่อสอบถามถึงโอกาสในการร่วมมือด้านการตลาดสำหรับผู้ค้า",
         "sourceBasis": "Public RSS headlines only",
         "interpretation": "AI analysis / sales hypothesis; verify against source"
       }
@@ -256,66 +234,114 @@
           "label": "thepeople"
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSlREcWZieURBb1J3RzBBUUxpM3EyalF0Q2tLOWszdU1lcVU2SWhIZU13NXVaTXJ0VmlIY3U4SGdmWU1ycEVWeDlkUDQ0SE5TeGtzU1BXbE0waklBbDVXRXdlN3czMnNOSkhCVC1WRUxmeHBXTjc2ZWhlNWt4TDJPVWZROVpCUlRQT0dWUXRJV0lKSXlOZzlfQUY5VDVFNHFoUk53ajduMkZjblRHQjlnVlFzNEdyajJRTDM1MHVBN2JoWHJjelAxVW53bGRMeGpReE1J?oc=5",
-          "label": "Forbes Thailand"
-        },
-        {
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wLXR6SFF1MUctYlJleWNTY1FRUFh5azJnVjR4dGlGbkFpMFl3TFk0VElOc0dESTR2a3dTM3lWMDhPWG9fMVlYSHE1ZThxMllTcXZTY2x4VTRLU2FmUTlyQTVKNnA?oc=5",
           "label": "Brand Inside"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BY2VEOTl5aS1FNm9pdlR5OFZUeV9FbS16MGE5NlhWcm96bXBETWNkdzZnNlVvaUV4WkR1QzNWdWlpQlZpeVdkVC16UjF4VkFZN2k2cg?oc=5",
+          "label": "Marketeer Online"
         }
       ],
       "ai": {
         "status": "validated",
         "model": "gemini-3.1-flash-lite",
-        "confidence": 0.95,
-        "businessContext": "YONNY รุกตลาดร้านอาหารจีนในไทยอย่างหนัก โดยเปิดสาขาเพิ่มรวมเป็น 23 แห่ง และร่วมมือกับห้างสรรพสินค้าชั้นนำ",
-        "whyNow": "แบรนด์กำลังเร่งขยายสาขาเพื่อชิงส่วนแบ่งการตลาดร้านอาหารจีนในประเทศไทย",
-        "salesAngle": "การขยายสาขาอย่างรวดเร็วมีความท้าทายด้านการรักษามาตรฐานการบริการอย่างไร",
-        "nextBestAction": "นัดหมายพูดคุยกับผู้บริหารของ YONNY ในไทยเพื่อสอบถามถึงแผนการขยายสาขาในอนาคต",
+        "confidence": 0.9,
+        "businessContext": "YONNY ขยายสาขาในไทยเพิ่ม 6 แห่ง รวมเป็น 23 สาขา และเปิดโอกาสด้านแฟรนไชส์",
+        "whyNow": "เพื่อรองรับเทรนด์อาหารจีนที่กำลังได้รับความนิยมในไทย",
+        "salesAngle": "แบรนด์มีกลยุทธ์ในการขยายสาขาและหาพันธมิตรแฟรนไชส์อย่างไรในตลาดไทย",
+        "nextBestAction": "ติดต่อฝ่ายพัฒนาธุรกิจเพื่อสอบถามถึงแผนการขยายสาขาและแฟรนไชส์",
         "sourceBasis": "Public RSS headlines only",
         "interpretation": "AI analysis / sales hypothesis; verify against source"
       }
     },
     {
-      "id": "ee477751f52b",
-      "brandName": "Voyah",
-      "companyName": "Voyah",
+      "id": "e5992a284ff9",
+      "brandName": "ZEEKR",
+      "companyName": "ZEEKR",
       "industry": "Consumer / Other",
       "brandType": "Established / Growing",
-      "thailandEvidence": "Voyah อนาคต ต้อง CKD พร้อมเปิดตัว Dream ประเดิมตลาดไทย",
-      "buyingSignal": "Thailand market entry",
-      "signalDate": "2026-10-29",
-      "whyNow": "Voyah อนาคต ต้อง CKD พร้อมเปิดตัว Dream ประเดิมตลาดไทย",
+      "thailandEvidence": "ZEEKR เปิดตัว ZEEKR 7X Black Edition จำนวนจำกัด 30 คันในประเทศไทย",
+      "buyingSignal": "Major product launch",
+      "signalDate": "2026-11-03",
+      "whyNow": "ZEEKR เปิดตัว ZEEKR 7X Black Edition จำนวนจำกัด 30 คันในประเทศไทย",
       "momentum": "Active",
       "revenueMinM": 1.5,
       "revenueMaxM": 4,
-      "score": 78,
+      "score": 79,
       "scores": {
         "thailand_relevance": 18,
-        "buying_signal_strength": 20,
+        "buying_signal_strength": 19,
         "revenue_potential": 13,
         "ooh_fit": 10,
         "momentum": 4,
         "timing": 10,
-        "evidence_quality": 3
+        "evidence_quality": 5
       },
       "priority": "HIGH",
       "isNew": false,
       "isUpdated": true,
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PNVgwUTVFeGgyZGp5ZjdONFZSb3oyZlZoRWFkNTRDa0U4YW40R3hPV20xajRqQzBMMHpjMFJQbVJVUG53MEVmVFYtWHotblZUS2xwbDJ3?oc=5",
-          "label": "bangkokbiznews"
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSHFQejUzZkhwMThTRTAxYmxSNVVHSkVsalpvRHg3UXBTUlBGTVlkeUVWNGhoMWkxWnBRMUc2YkxyZTRQbUJoLWlZUDZYdjZzSV9OcTNDUERoMTNaZmFtcXNsLWJVVUZ2Y1Bjcm9wLVJnM3MwdjA1UTFCaTRydUcxa3l3?oc=5",
+          "label": "GQThailand"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Ec0l0X3B3M2JXaU1ybUI0UlFBSE14S2k5XzJ4REE1RGI1XzV0X0d3dldfTHpxWUdYQ19wWDN3M0x0VXJ6Q3g5cWJwaHJWS1R1c2p3TDcyY0ktVU9WMjhKeUhKX21UR0JvaUQwWVdvSXM3QQ?oc=5",
+          "label": "iMoD"
         }
       ],
       "ai": {
         "status": "validated",
         "model": "gemini-3.1-flash-lite",
-        "confidence": 0.8,
-        "businessContext": "Voyah เตรียมเปิดตัวรถรุ่น Dream ในตลาดไทย โดยมีแผนการผลิตแบบ CKD ในอนาคต",
-        "whyNow": "เป็นก้าวสำคัญในการเข้าสู่ตลาดรถยนต์ไฟฟ้าในประเทศไทย",
-        "salesAngle": "การเข้ามาทำตลาดรถยนต์ไฟฟ้าในไทย มีกลยุทธ์ในการสร้างความเชื่อมั่นให้กับผู้บริโภคอย่างไร",
-        "nextBestAction": "ติดตามความคืบหน้าการเปิดตัวรถรุ่น Dream ในประเทศไทย",
+        "confidence": 0.95,
+        "businessContext": "ZEEKR เปิดตัวรุ่นพิเศษ ZEEKR 7X Black Edition จำนวนจำกัด 30 คันในไทย",
+        "whyNow": "เพื่อฉลองยอดส่งมอบครบหมื่นคันและสร้างความตื่นเต้นในตลาดรถยนต์ไฟฟ้า",
+        "salesAngle": "แบรนด์มีกลยุทธ์ในการสร้างความพิเศษให้กับรุ่น Limited Edition อย่างไรเพื่อดึงดูดลูกค้า",
+        "nextBestAction": "ติดต่อฝ่ายการตลาดเพื่อสอบถามถึงกิจกรรมส่งเสริมการขายสำหรับรุ่นพิเศษ",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
+    },
+    {
+      "id": "5dcba3df55fe",
+      "brandName": "GWM WEY V9X",
+      "companyName": "GWM WEY V9X",
+      "industry": "Automotive",
+      "brandType": "Established / Growing",
+      "thailandEvidence": "เตรียมเปิดตัวในไทย ไตรมาส 1/2027 GWM WEY V9X Flagship SUV ปลั๊กอินไฮบริด | ระยะทางวิ่งน้ำมัน+ไฟฟ้า รวม 1,400 km.",
+      "buyingSignal": "Thailand market entry",
+      "signalDate": "2026-12-17",
+      "whyNow": "เตรียมเปิดตัวในไทย ไตรมาส 1/2027 GWM WEY V9X Flagship SUV ปลั๊กอินไฮบริด | ระยะทางวิ่งน้ำมัน+ไฟฟ้า รวม 1,400 km.",
+      "momentum": "Active",
+      "revenueMinM": 5,
+      "revenueMaxM": 10,
+      "score": 77,
+      "scores": {
+        "thailand_relevance": 18,
+        "buying_signal_strength": 20,
+        "revenue_potential": 18,
+        "ooh_fit": 14,
+        "momentum": 4,
+        "timing": 10,
+        "evidence_quality": 3
+      },
+      "priority": "HIGH",
+      "isNew": false,
+      "isUpdated": false,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZXhFcEU5T2FxYVR6aTBYeC1tRGZ3dW9UeVdiTnBmSXpiakFjZmVoS2pDNEZtUkJpa0pPSlhFUTR5SHl6UFZwNEZZYzg2Mk9CMnYwa2RJUU8zc3VHLWF4TFlCV3VWWWlzenl2elYwRGNkVlZyaGd6RUs5OVd0UGF5RnN5cFhPMVJQdXZpTXhyLXRndDhIX1ZJeHg1bVR1V2x6X3l1QzdiUQ?oc=5",
+          "label": "Autolifethailand.tv"
+        }
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
+        "confidence": 0.95,
+        "businessContext": "GWM เตรียมเปิดตัวรถยนต์ Flagship SUV รุ่น WEY V9X ในไทยช่วงไตรมาส 1 ปี 2027",
+        "whyNow": "เป็นการขยายไลน์อัพผลิตภัณฑ์รถยนต์ไฟฟ้าและไฮบริดเพื่อตอบโจทย์ตลาดพรีเมียมในไทย",
+        "salesAngle": "การเปิดตัวรถยนต์รุ่นใหม่นี้มีเป้าหมายเพื่อเจาะกลุ่มลูกค้าพรีเมียมอย่างไร",
+        "nextBestAction": "นัดหมายพูดคุยกับฝ่ายการตลาดผลิตภัณฑ์เพื่อสอบถามแผนการเปิดตัวรถยนต์รุ่นใหม่",
         "sourceBasis": "Public RSS headlines only",
         "interpretation": "AI analysis / sales hypothesis; verify against source"
       }
@@ -355,11 +381,11 @@
       "ai": {
         "status": "validated",
         "model": "gemini-3.1-flash-lite",
-        "confidence": 1,
-        "businessContext": "เครือเซ็นทรัลคว้าสิทธิ์ตัวแทนจำหน่ายแบรนด์แฟชั่นเกาหลี MUSINSA STANDARD และเตรียมเปิดสาขาแรกในปี 2570",
-        "whyNow": "เป็นการเตรียมความพร้อมสำหรับการนำแบรนด์แฟชั่นระดับโลกเข้ามาทำตลาดในไทย",
-        "salesAngle": "การนำแบรนด์แฟชั่นเกาหลีเข้ามา มีแผนการสร้างการรับรู้ในกลุ่มลูกค้าแฟชั่นไทยอย่างไร",
-        "nextBestAction": "ติดต่อฝ่ายบริหารแบรนด์ของเครือเซ็นทรัลเพื่อสอบถามถึงแผนการเปิดตัว",
+        "confidence": 0.95,
+        "businessContext": "เครือเซ็นทรัลคว้าสิทธิ์ตัวแทนจำหน่ายแบรนด์แฟชั่นเกาหลี MUSINSA STANDARD เตรียมเปิดสาขาแรกปี 2570",
+        "whyNow": "เพื่อนำเข้าแบรนด์แฟชั่นต่างประเทศมาเสริมทัพในเครือเซ็นทรัล",
+        "salesAngle": "บริษัทมีแผนการเตรียมความพร้อมในการเปิดตัวแบรนด์แฟชั่นใหม่ในไทยอย่างไร",
+        "nextBestAction": "นัดหมายพูดคุยกับฝ่ายพัฒนาธุรกิจเพื่อสอบถามถึงแผนการเปิดตัวแบรนด์",
         "sourceBasis": "Public RSS headlines only",
         "interpretation": "AI analysis / sales hypothesis; verify against source"
       }
@@ -399,11 +425,55 @@
       "ai": {
         "status": "validated",
         "model": "gemini-3.1-flash-lite",
+        "confidence": 0.85,
+        "businessContext": "Nara Group เจ้าของแบรนด์ร้านอาหาร 14 แบรนด์ เตรียมแผนลุยตลาดไทยด้วยแบรนด์แมส",
+        "whyNow": "เพื่อขยายฐานธุรกิจในไทยหลังจากประสบความสำเร็จในตลาดต่างประเทศ",
+        "salesAngle": "บริษัทมีกลยุทธ์ในการนำแบรนด์อาหารที่เน้นตลาดแมสเข้ามาทำตลาดในไทยอย่างไร",
+        "nextBestAction": "นัดหมายพูดคุยกับผู้บริหารเพื่อสอบถามถึงแผนการขยายธุรกิจในไทย",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
+    },
+    {
+      "id": "b73b1a6e29f3",
+      "brandName": "TSUTAYA BOOKSTORE",
+      "companyName": "TSUTAYA BOOKSTORE",
+      "industry": "Food / QSR",
+      "brandType": "Established / Growing",
+      "thailandEvidence": "TSUTAYA BOOKSTORE บุกไทยแล้ว! เปิดสาขาแรกที่ One Bangkok ร้าน 2 ชั้น 1,000 ตร.ม. มีคาเฟ่ Cocoa Dutch X Wawee เตรียมขยายสาขาต่อ ปักหมุด “เชียงใหม่-ภูเก็ต”",
+      "buyingSignal": "Thailand market entry",
+      "signalDate": "2026-11-13",
+      "whyNow": "TSUTAYA BOOKSTORE บุกไทยแล้ว! เปิดสาขาแรกที่ One Bangkok ร้าน 2 ชั้น 1,000 ตร.ม. มีคาเฟ่ Cocoa Dutch X Wawee เตรียมขยายสาขาต่อ ปักหมุด “เชียงใหม่-ภูเก็ต”",
+      "momentum": "Rising",
+      "revenueMinM": 3,
+      "revenueMaxM": 6,
+      "score": 77,
+      "scores": {
+        "thailand_relevance": 18,
+        "buying_signal_strength": 20,
+        "revenue_potential": 16,
+        "ooh_fit": 14,
+        "momentum": 6,
+        "timing": 10,
+        "evidence_quality": 3
+      },
+      "priority": "HIGH",
+      "isNew": false,
+      "isUpdated": false,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeVFnSkhsV1FaWEJNRE10M2pvMnVTdHQxTWdnWFZ0TGxEbE5iVUZXWEtNaHRjYmVIWkJRSXRJbHZwMjJKaGFEY3pBOVg5SElZRUs4Z0NXYTBkeTRIbmVqdXBYbDBxSUNNVTBnR0FIZExwNjNDTGtLM0ZNdjJoeWVwUktZcVFNSm5GelFHUXpiQTI0QQ?oc=5",
+          "label": "Forbes Thailand"
+        }
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
         "confidence": 0.95,
-        "businessContext": "Nara Group เจ้าของแบรนด์ร้านอาหารไทย 14 แบรนด์ กำลังวางแผนขยายธุรกิจเข้าสู่ตลาดไทยอย่างจริงจังด้วยโมเดลแบรนด์แมส",
-        "whyNow": "บริษัทต้องการขยายฐานธุรกิจในประเทศหลังจากประสบความสำเร็จในระดับสากล",
-        "salesAngle": "กลยุทธ์การสร้างแบรนด์และการทำตลาดสำหรับกลุ่มร้านอาหารแมสในไทยมีทิศทางอย่างไร",
-        "nextBestAction": "นัดหมายเพื่อสอบถามถึงแผนการขยายสาขาและกลยุทธ์การสื่อสารแบรนด์ในไทย",
+        "businessContext": "TSUTAYA BOOKSTORE เปิดสาขาแรกในไทยที่ One Bangkok ขนาด 1,000 ตร.ม. พร้อมแผนขยายสาขาไปยังเชียงใหม่และภูเก็ต",
+        "whyNow": "เป็นการเริ่มต้นขยายธุรกิจค้าปลีกไลฟ์สไตล์ในไทยอย่างเป็นทางการผ่านทำเลศักยภาพสูง",
+        "salesAngle": "แบรนด์มีแผนการขยายสาขาในหัวเมืองใหญ่ คุณมีกลยุทธ์ในการสร้างประสบการณ์ลูกค้าในพื้นที่ใหม่ๆ อย่างไรบ้าง",
+        "nextBestAction": "นัดหมายพูดคุยกับผู้บริหารฝ่ายพัฒนาธุรกิจเพื่อทำความเข้าใจเป้าหมายการขยายสาขาในต่างจังหวัด",
         "sourceBasis": "Public RSS headlines only",
         "interpretation": "AI analysis / sales hypothesis; verify against source"
       }
@@ -447,11 +517,11 @@
       "ai": {
         "status": "validated",
         "model": "gemini-3.1-flash-lite",
-        "confidence": 0.95,
-        "businessContext": "Taobao เร่งเครื่องทำตลาดในไทยผ่านการปรับปรุงบริการ เช่น รองรับ PromptPay, การจัดการภาษีนำเข้า และบริการขนส่งสินค้าชิ้นใหญ่",
-        "whyNow": "ต้องการเพิ่มขีดความสามารถในการแข่งขันและดึงดูดผู้บริโภคไทยให้ใช้งานแพลตฟอร์มมากขึ้น",
-        "salesAngle": "แนวทางการปรับปรุงประสบการณ์ผู้ใช้งานและกลยุทธ์การตลาดเพื่อสร้างความเชื่อมั่นในไทยเป็นอย่างไร",
-        "nextBestAction": "ติดต่อทีมงานเพื่อทำความเข้าใจทิศทางการขยายบริการและกลุ่มเป้าหมายหลักในไทย",
+        "confidence": 0.9,
+        "businessContext": "Taobao เร่งกลยุทธ์เจาะตลาดไทยด้วยการเพิ่มช่องทางชำระเงิน PromptPay และบริการขนส่งสินค้าชิ้นใหญ่",
+        "whyNow": "ต้องการเพิ่มส่วนแบ่งการตลาดและแก้ปัญหาอุปสรรคในการซื้อสินค้าจากจีนสำหรับผู้บริโภคไทย",
+        "salesAngle": "การปรับปรุงระบบโลจิสติกส์และช่องทางชำระเงินส่งผลต่อการเติบโตของยอดขายในไทยอย่างไร",
+        "nextBestAction": "ติดต่อทีมงานฝ่ายการตลาดเพื่อสอบถามถึงแนวทางการสร้างความเชื่อมั่นในแบรนด์สำหรับผู้บริโภคไทย",
         "sourceBasis": "Public RSS headlines only",
         "interpretation": "AI analysis / sales hypothesis; verify against source"
       }
@@ -491,55 +561,11 @@
       "ai": {
         "status": "validated",
         "model": "gemini-3.1-flash-lite",
-        "confidence": 0.95,
-        "businessContext": "กลุ่มธนบุรีได้รับสิทธิ์เป็นผู้แทนจำหน่ายรถยนต์ smart และเตรียมเปิดตัวรถยนต์ไฟฟ้าพรีเมียม 3 รุ่นในไทย",
-        "whyNow": "เป็นการขยายพอร์ตโฟลิโอเข้าสู่ตลาดรถยนต์ไฟฟ้าพรีเมียมอย่างเป็นทางการ",
-        "salesAngle": "แผนการเปิดตัวและกลยุทธ์การสร้างแบรนด์สำหรับรถยนต์ไฟฟ้าพรีเมียมในไทยเป็นอย่างไร",
-        "nextBestAction": "ติดต่อเพื่อสอบถามถึงกำหนดการเปิดตัวและแนวทางการทำตลาด",
-        "sourceBasis": "Public RSS headlines only",
-        "interpretation": "AI analysis / sales hypothesis; verify against source"
-      }
-    },
-    {
-      "id": "5ca90c2dd6ea",
-      "brandName": "🔥MC ปั้นแบรนด์ใหม่ MCJ",
-      "companyName": "🔥MC ปั้นแบรนด์ใหม่ MCJ",
-      "industry": "Retail / Fashion",
-      "brandType": "Established / Growing",
-      "thailandEvidence": "🔥MC ปั้นแบรนด์ใหม่ MCJ ดึง “มาร์ค ต้วน” แบรนด์แอมบาสเดอร์ เจาะ Gen Y-Z เดินเกมรุกตลาดแฟชั่น เปิดตัว MCJ แบรนด์ใหม่ ตั้งเป้ายอดขายปีแรก 500 ล้านบาท พร้อมดันฐานลูกค้ารุ่นใหม่แตะ 80% ภายใน 3 ปี เสริมแกร่งด้วย Celebrity Marketing และกลยุทธ์ออนไลน์ ทุ่มงบลงทุน-การตลาดกว่า 200 ล้านบาท ปูทางสู่ตลาดต่างประเทศ 🚀👖 #MC #MCGroup #MCJ #MarkTuan #มาร์คต้วน #Got7 #McJEANS #GenY #GenZ #ธุรกิจแฟชั่น #หุ้นMC #หุ้นไทย #ตลาดหุ้นไทย #มิติหุ้น",
-      "buyingSignal": "Major product launch",
-      "signalDate": "2026-11-16",
-      "whyNow": "🔥MC ปั้นแบรนด์ใหม่ MCJ ดึง “มาร์ค ต้วน” แบรนด์แอมบาสเดอร์ เจาะ Gen Y-Z เดินเกมรุกตลาดแฟชั่น เปิดตัว MCJ แบรนด์ใหม่ ตั้งเป้ายอดขายปีแรก 500 ล้านบาท พร้อมดันฐานลูกค้ารุ่นใหม่แตะ 80% ภายใน 3 ปี เสริมแกร่งด้วย Celebrity Marketing และกลยุทธ์ออนไลน์ ทุ่มงบลงทุน-การตลาดกว่า 200 ล้านบาท ปูทางสู่ตลาดต่างประเทศ 🚀👖 #MC #MCGroup #MCJ #MarkTuan #มาร์คต้วน #Got7 #McJEANS #GenY #GenZ #ธุรกิจแฟชั่น #หุ้นMC #หุ้นไทย #ตลาดหุ้นไทย #มิติหุ้น",
-      "momentum": "Exploding",
-      "revenueMinM": 3,
-      "revenueMaxM": 6,
-      "score": 76,
-      "scores": {
-        "thailand_relevance": 14,
-        "buying_signal_strength": 19,
-        "revenue_potential": 16,
-        "ooh_fit": 14,
-        "momentum": 10,
-        "timing": 10,
-        "evidence_quality": 3
-      },
-      "priority": "HIGH",
-      "isNew": false,
-      "isUpdated": false,
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiygZBVV95cUxPd2drVHNybkJzeXNURmNsSlpKV2VDT2gtS2VaaDVmbk5Xby1EOW5od19DSDBCeGFtenNicHhjN2tOcFdMbjBnSDV4a0s2VXpaazE5UmxSUFdKR3R6TVp6TFRSQ3F3ZXRBaUFjZFludnpmNi1QWFdHb2hOT2VtZnhmd2JqY0M4TThZeS1SVTRzWUVub1VjR0duSVBnMkUwcnFsZ3lMQ1NIOWUxWWw3Q2dDaFJ1cWlxMU41VndnQWtuZFBHR0ZXeWNYX09TMTFFczlPSEY1M2ZQRkJGbG1LZ0xoSzhtd193ZWVXcXM3em1EemcwZ0dqM01KSV9fU1VPMnl3am5kYmt6Znc3ZWwzRE1mYUxTZlQzLTFOV1hLWU8yZk5SLUJlV1JtTHNoTnV2NDBRMXkwN2k4bE9Mal82TTdfMkdPTnNFcmx3dVAtaWRvQllGU013ZTFXY19vNVdlRFdjYlpoNUZ1UWc1Tmtlc2p0eTA4VnpvV3JQa0RuNU03WXkzT2g5NW9jX080MzVVR18tZHNuRHR3SlotYVRIVTFDTWVKZjEtOUN3NmNUZkF4QjVVMmV5TFlRVjBQQlc5STF1U1BxVUxOdU1GTjZBb0NJZEo1NWM3NFdSWGZNaHhIem5DdXY1OVphMklTYldNWlpET2d4YzB5bC1sVmhRa3pnYnhNRUdtdTByc1pDNHNrNWY5M2dLWDl5V1BlZUMzbER1S3p2QzdMMGl5NWFrMXNIMEdrSXZGa2ZhTnZHMFRGWGZfVFUtX0pzYzRGWlNZaEVFVVllZTQ0TjRHQ3hkRkFmVWZtS0FMYWJ3OUhHUzdzOXNoYXJRUmdWZl80QzI2Y3ItZENOVVl5QXB2alNyZi1HSERMdjhjTnRFWTZua2ZkcTktbnkyWXlrajBYVUJRRlhBTWpWZ2ZFTEpyZlVJY3VqbEoxTHBfSHBraVBURTZGWDUwWkVWdlE3WUFoazhxeXk2UUlfVHZiMjgxTVk1dEFtTFhLdkpjZG1RTi1hNkQ5QlVoM2FZTEdCWU95dmFsSzZBakQ4WmRwX0lqaVhKbFZTaUl4TTVIV19zTjJGVGF5WGE5X0FEMnJSQXVSR2duYjMzSUoyMS1FV2I2dw?oc=5",
-          "label": "Facebook"
-        }
-      ],
-      "ai": {
-        "status": "validated",
-        "model": "gemini-3.1-flash-lite",
-        "confidence": 0.95,
-        "businessContext": "MC Group เปิดตัวแบรนด์ใหม่ MCJ เจาะกลุ่ม Gen Y-Z โดยใช้มาร์ค ต้วน เป็นแอมบาสเดอร์ พร้อมทุ่มงบการตลาด 200 ล้านบาท",
-        "whyNow": "ต้องการขยายฐานลูกค้าคนรุ่นใหม่ให้ถึง 80% ภายใน 3 ปี",
-        "salesAngle": "กลยุทธ์การใช้ Celebrity Marketing เพื่อสร้างการรับรู้ในกลุ่มคนรุ่นใหม่มีแผนอย่างไร",
-        "nextBestAction": "นัดหมายเพื่อหารือเกี่ยวกับแผนการสื่อสารการตลาดสำหรับแบรนด์ใหม่",
+        "confidence": 0.9,
+        "businessContext": "กลุ่มธนบุรีได้รับสิทธิ์เป็นผู้แทนจำหน่ายรถยนต์ smart อย่างเป็นทางการและเตรียมเปิดตัวรถ EV 3 รุ่นในไทย",
+        "whyNow": "เป็นการรุกตลาดรถยนต์ไฟฟ้าพรีเมียมเพื่อตอบรับความต้องการที่เพิ่มขึ้นในประเทศไทย",
+        "salesAngle": "กลยุทธ์การวางตำแหน่งแบรนด์รถยนต์ไฟฟ้าใหม่ในตลาดไทยเป็นอย่างไร",
+        "nextBestAction": "ติดต่อผู้บริหารฝ่ายขายเพื่อสอบถามแผนการทำตลาดรถยนต์ไฟฟ้าแบรนด์ใหม่",
         "sourceBasis": "Public RSS headlines only",
         "interpretation": "AI analysis / sales hypothesis; verify against source"
       }
@@ -579,143 +605,55 @@
       "ai": {
         "status": "validated",
         "model": "gemini-3.1-flash-lite",
-        "confidence": 0.95,
-        "businessContext": "แบรนด์แฟชั่นจากจีน W.MANAGEMENT เปิดสาขาแรกในเอเชียตะวันออกเฉียงใต้ที่สยามเซ็นเตอร์",
-        "whyNow": "เป็นการขยายตลาดสู่ภูมิภาคโดยเลือกไทยเป็นจุดยุทธศาสตร์แรก",
-        "salesAngle": "กลยุทธ์การสร้างแบรนด์แฟชั่นในไทยให้เป็นที่ยอมรับในกลุ่มลูกค้าพรีเมียมเป็นอย่างไร",
-        "nextBestAction": "นัดหมายเพื่อพูดคุยเกี่ยวกับแผนการขยายสาขาและกิจกรรมส่งเสริมการขาย",
+        "confidence": 0.9,
+        "businessContext": "แบรนด์แฟชั่น W.MANAGEMENT จากจีนเปิดสาขาแรกในเอเชียตะวันออกเฉียงใต้ที่สยามเซ็นเตอร์",
+        "whyNow": "เป็นการขยายฐานลูกค้าในภูมิภาคโดยเลือกไทยเป็นจุดยุทธศาสตร์สำคัญ",
+        "salesAngle": "การสร้างการรับรู้แบรนด์ในกลุ่มลูกค้าแฟชั่นไทยมีแนวทางอย่างไร",
+        "nextBestAction": "นัดหมายพูดคุยกับผู้จัดการแบรนด์เพื่อสอบถามแผนการสร้างฐานลูกค้าในไทย",
         "sourceBasis": "Public RSS headlines only",
         "interpretation": "AI analysis / sales hypothesis; verify against source"
       }
     },
     {
-      "id": "8602817d947a",
-      "brandName": "Mil Toast House",
-      "companyName": "Mil Toast House",
-      "industry": "Food / QSR",
+      "id": "5c30ec1782ea",
+      "brandName": "ลีวณิชย์’ ลั่นกลองรบ",
+      "companyName": "ลีวณิชย์’ ลั่นกลองรบ",
+      "industry": "Automotive",
       "brandType": "Established / Growing",
-      "thailandEvidence": "‘Mil Toast House’ ที่ไทย ร้านที่ ‘คนอาหรับ’ ต้องมากิน จ่ายฉ่ำ-ยอดต่อบิลไม่ต่ำกว่า 1,000 บาท ส่วนใหญ่กินหวานมาก เพิ่ม ‘Extra Syrup’ ทุกโต๊ะ . คนอาหรับรักของหวานที่ “Mil Toast House” หนักมาก! คุยกับ “เกศ-ชุติมา เปรื่องเมธางกูร” เจ้าของอาณาจักรเครือรวยไม่หยุดกรุ๊ป หลังร้านขนมหวานเป็นจุดหมายปลายทางของชาวตะวันออกกลาง ระบุ กระแสเกิดเพราะเจ้าหญิงจากอาหรับทำรีวิว สัดส่วนลูกค้าต่างชาติสูงเกือบ 80% ต่อยอดความสำเร็จทำโปรดักต์หิ้วกลับบ้าน-แตกไลน์แบรนด์ลูกปีหน้า . อาณาจักร “รวยไม่หยุด กรุ๊ป” ที่มีร้านปิ้งย่างเกาหลี “nice two Meat u” (ไนซ์ ทู มีต ยู) เป็นหัวเรือใหญ่แตกกิ่งก้านออกไปทั้งอาหารไทย ชานม น้ำผลไม้ ก๋วยเตี๋ยว ฯลฯ นับจนถึงตอนนี้มีแบรนด์ในพอร์ตโฟลิโอมากถึง 15 แบรนด์ ยังไม่รวมกับแบรนด์ใหม่ที่กำลังจะเกิดขึ้นในปีหน้าอีก 6 แบรนด์ ที่ผ่านมา “เกศ-ชุติมา เปรื่องเมธางกูร” ผู้บริหารและหนึ่งในผู้ก่อตั้ง “รวยไม่หยุด กรุ๊ป” ปรับแผนปิดสาขาเดิม-เปิดสาขาใหม่หลากหลายโลเคชัน ซึ่งก็รวมไปถึง “Mil Toast House” (มิล โทสต์ เฮ้าส์) ร้านขนมปังนุ่มฟูชื่อดังจากเกาหลีนำเข้ามาปักหลักในไทยได้ราว 4-5 ปีก่อนหน้า โดยเลือก",
-      "buyingSignal": "Expansion / new branches",
-      "signalDate": "2026-12-09",
-      "whyNow": "‘Mil Toast House’ ที่ไทย ร้านที่ ‘คนอาหรับ’ ต้องมากิน จ่ายฉ่ำ-ยอดต่อบิลไม่ต่ำกว่า 1,000 บาท ส่วนใหญ่กินหวานมาก เพิ่ม ‘Extra Syrup’ ทุกโต๊ะ . คนอาหรับรักของหวานที่ “Mil Toast House” หนักมาก! คุยกับ “เกศ-ชุติมา เปรื่องเมธางกูร” เจ้าของอาณาจักรเครือรวยไม่หยุดกรุ๊ป หลังร้านขนมหวานเป็นจุดหมายปลายทางของชาวตะวันออกกลาง ระบุ กระแสเกิดเพราะเจ้าหญิงจากอาหรับทำรีวิว สัดส่วนลูกค้าต่างชาติสูงเกือบ 80% ต่อยอดความสำเร็จทำโปรดักต์หิ้วกลับบ้าน-แตกไลน์แบรนด์ลูกปีหน้า . อาณาจักร “รวยไม่หยุด กรุ๊ป” ที่มีร้านปิ้งย่างเกาหลี “nice two Meat u” (ไนซ์ ทู มีต ยู) เป็นหัวเรือใหญ่แตกกิ่งก้านออกไปทั้งอาหารไทย ชานม น้ำผลไม้ ก๋วยเตี๋ยว ฯลฯ นับจนถึงตอนนี้มีแบรนด์ในพอร์ตโฟลิโอมากถึง 15 แบรนด์ ยังไม่รวมกับแบรนด์ใหม่ที่กำลังจะเกิดขึ้นในปีหน้าอีก 6 แบรนด์ ที่ผ่านมา “เกศ-ชุติมา เปรื่องเมธางกูร” ผู้บริหารและหนึ่งในผู้ก่อตั้ง “รวยไม่หยุด กรุ๊ป” ปรับแผนปิดสาขาเดิม-เปิดสาขาใหม่หลากหลายโลเคชัน ซึ่งก็รวมไปถึง “Mil Toast House” (มิล โทสต์ เฮ้าส์) ร้านขนมปังนุ่มฟูชื่อดังจากเกาหลีนำเข้ามาปักหลักในไทยได้ราว 4-5 ปีก่อนหน้า โดยเลือก",
-      "momentum": "Rising",
-      "revenueMinM": 3,
-      "revenueMaxM": 6,
-      "score": 75,
-      "scores": {
-        "thailand_relevance": 18,
-        "buying_signal_strength": 18,
-        "revenue_potential": 16,
-        "ooh_fit": 14,
-        "momentum": 6,
-        "timing": 10,
-        "evidence_quality": 3
-      },
-      "priority": "HIGH",
-      "isNew": false,
-      "isUpdated": false,
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMixgZBVV95cUxNaWc2ZFlaRU9Wa2pLUGhSTUFEQU9nQVhDVXVLcW9LRFFhNmtnRFRDcnUzdEFJS19vY1pXWF8zUjd0TjRyakxTaTJORHp6SFBFeWkzeUNuOHctOTRZOHNUTndMZjVEU3JYb1VjNXBTaktrVlR2QTZoT05jUnBRVG9xakZ5S25WN2NPaHdqbTZpeURtYThYTjQtZWU5NFZoYjhKa0RKUEZkOXVLbHRlVEJGUEoxWnpsSFQzTEJUT3g2SjB4X2tBNzdmaTVuTE5uN0pnOC12WjhlWEFqYnpQbmgtTldoN2ZkeGZfYWh4ZXNndnlYemhDMlFFWVVfR2JYc0xRUTlHR0thMUZJZHR3R1dJc3JRdzVpcjhHS1BmNkVaalV6MENDcTZCQ2VGOEJlVm5SeGdqZUpSQTl2U2IyS3BmWDFUOFpfUHBUanBSN083VTBISlNteWl2MzRhNmF6eUIxTldPdXU2U3ZuUkh2aFpMc1JHUDJ5X19XcndSclZjRjJUWmRlZDBZbHRrVVkxOG1zRmMybTdaalZ4QVdSaG5yZWdhQy05SlUzeDRWZ2VJSm5XNDUtaHhwQWszbDZVQlZvU2lRSXhpRUZwUE5qRllpZzBJUW81VHliYk9UY1N1dW9Cb19FYzluSVFiZXdzbm5yQ2tIY3MxUTNCOG1GNThXSG1jb1pXc1cwdVYzVThpV0R2ZEYtdDRDQXR4c21kcUt3RWE2aWhKWnRlX2V3WkxTTGZpa1liLU9PeHZwakZTbVR2UFl5YU8xUHpPUF85aFg1bnZVd1d0T1EyTmpfUm9laUZycFpQb3BkRzFlbG1sNWxVRTF1ZktWZjRHRmY2c3huU2lsRF9jXzFtQlhpbVo4NTN5cTV3MUFZc09mZm5FV0RpcnFCOEVRSnYwQ01odC1fblMzaExrbjhxZ0F2NW5ZOXJvTTFlWXRqbkVHT2lzQV9sWVFfbWJKZ2pxOWZ3dnAwUm81c0p3b25fWU12NS1JUE5EcU03UWRfUVNsVjY0MGV1TmFUbGx6QzlWOEVsUzdrakJXUVllZmJwSWVQMGN5aGxiSHJzay1tWWdISHZ4NUJFUVBILTEwcDA2cmVvS2RKejNXUFFn?oc=5",
-          "label": "Facebook"
-        }
-      ],
-      "ai": {
-        "status": "validated",
-        "model": "gemini-3.1-flash-lite",
-        "confidence": 0.95,
-        "businessContext": "Mil Toast House ภายใต้เครือรวยไม่หยุดกรุ๊ป ประสบความสำเร็จสูงจากกลุ่มลูกค้าต่างชาติและกำลังวางแผนแตกไลน์แบรนด์ลูกใหม่ 6 แบรนด์ในปีหน้า",
-        "whyNow": "ธุรกิจกำลังอยู่ในช่วงขยายตัวและปรับแผนโลเคชันร้านเพื่อรองรับความต้องการของลูกค้าที่เพิ่มขึ้น",
-        "salesAngle": "ด้วยการที่มีแบรนด์ในพอร์ตโฟลิโอจำนวนมาก มีความสนใจในการใช้เครื่องมือบริหารจัดการข้อมูลลูกค้าหรือการตลาดแบบรวมศูนย์หรือไม่",
-        "nextBestAction": "ติดต่อฝ่ายการตลาดของเครือรวยไม่หยุดกรุ๊ปเพื่อสอบถามถึงความท้าทายในการบริหารจัดการแบรนด์จำนวนมาก",
-        "sourceBasis": "Public RSS headlines only",
-        "interpretation": "AI analysis / sales hypothesis; verify against source"
-      }
-    },
-    {
-      "id": "9fb2486d87b3",
-      "brandName": "Antidotes",
-      "companyName": "Antidotes",
-      "industry": "Beauty / Personal Care",
-      "brandType": "Established / Growing",
-      "thailandEvidence": "Antidotes ตั้งเป้า 200 ล้านบาท แต่งตั้ง “บิวกิ้น” แบรนด์แอมบาสเดอร์ผลิตภัณฑ์กลุ่มน้ำหอม รุกตลาดไทยและนักท่องเที่ยว",
-      "buyingSignal": "Thailand market entry",
-      "signalDate": "2026-12-18",
-      "whyNow": "Antidotes ตั้งเป้า 200 ล้านบาท แต่งตั้ง “บิวกิ้น” แบรนด์แอมบาสเดอร์ผลิตภัณฑ์กลุ่มน้ำหอม รุกตลาดไทยและนักท่องเที่ยว",
+      "thailandEvidence": "‘ลีวณิชย์’ ลั่นกลองรบ! เปิดตัว Super Hi-Kool First Class รุกตลาดฟิล์มกรองแสงรถยนต์พรีเมี่ยม",
+      "buyingSignal": "Major product launch",
+      "signalDate": "2026-11-25",
+      "whyNow": "‘ลีวณิชย์’ ลั่นกลองรบ! เปิดตัว Super Hi-Kool First Class รุกตลาดฟิล์มกรองแสงรถยนต์พรีเมี่ยม",
       "momentum": "Active",
-      "revenueMinM": 3,
-      "revenueMaxM": 6,
-      "score": 75,
-      "scores": {
-        "thailand_relevance": 18,
-        "buying_signal_strength": 20,
-        "revenue_potential": 16,
-        "ooh_fit": 14,
-        "momentum": 4,
-        "timing": 10,
-        "evidence_quality": 3
-      },
-      "priority": "HIGH",
-      "isNew": false,
-      "isUpdated": false,
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85OERsbzlQaXl1QldwdnBVa2Vza0w5MnRjbzNPUl83ZzVlZ3REc3hEQmlraTlPY0ZaelJjTHZtZnZxUjczRXRtSHg1WXRyX19uVDNGTzNTUFFfWUw3dnc?oc=5",
-          "label": "workpointtoday.com"
-        }
-      ],
-      "ai": {
-        "status": "validated",
-        "model": "gemini-3.1-flash-lite",
-        "confidence": 0.95,
-        "businessContext": "Antidotes แบรนด์น้ำหอมรุกตลาดไทยตั้งเป้ายอดขาย 200 ล้านบาท พร้อมดึง บิวกิ้น เป็นแอมบาสเดอร์",
-        "whyNow": "ต้องการสร้างการรับรู้และยอดขายในกลุ่มลูกค้าไทยและนักท่องเที่ยว",
-        "salesAngle": "กลยุทธ์การใช้ Influencer เพื่อสร้างยอดขายในกลุ่มสินค้าไลฟ์สไตล์มีแผนอย่างไร",
-        "nextBestAction": "นัดหมายเพื่อหารือเกี่ยวกับแผนการทำตลาดและกิจกรรมส่งเสริมการขาย",
-        "sourceBasis": "Public RSS headlines only",
-        "interpretation": "AI analysis / sales hypothesis; verify against source"
-      }
-    },
-    {
-      "id": "45b7596b84d2",
-      "brandName": "Amaze Super App",
-      "companyName": "Amaze Super App",
-      "industry": "E-Commerce / Platform",
-      "brandType": "Established / Growing",
-      "thailandEvidence": "Amaze Super App จัดแคมเปญแจกกินฟรี ผนึก 30 แบรนด์ดัง ครอบคลุม 1,500 สาขาทั่วไทย",
-      "buyingSignal": "New campaign",
-      "signalDate": "2026-11-14",
-      "whyNow": "Amaze Super App จัดแคมเปญแจกกินฟรี ผนึก 30 แบรนด์ดัง ครอบคลุม 1,500 สาขาทั่วไทย",
-      "momentum": "Active",
-      "revenueMinM": 1.5,
-      "revenueMaxM": 4,
-      "score": 73,
+      "revenueMinM": 5,
+      "revenueMaxM": 10,
+      "score": 72,
       "scores": {
         "thailand_relevance": 14,
-        "buying_signal_strength": 16,
-        "revenue_potential": 14,
+        "buying_signal_strength": 19,
+        "revenue_potential": 18,
         "ooh_fit": 14,
         "momentum": 4,
-        "timing": 8,
+        "timing": 10,
         "evidence_quality": 3
       },
       "priority": "HIGH",
       "isNew": false,
-      "isUpdated": true,
+      "isUpdated": false,
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLSC1IYjVmT3h1QWVMSHNIRjZLNjk4STZnb2RidjhpMjZ0TjgtOUNIVkVHLUpRd1QzSE9Sd1JlVkpnRk80ZDRaLWNNUWd6alRXR1VFRG5xakRXQQ?oc=5",
-          "label": "thaipost.net"
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZFZLT2M3QjdYVjY4aFEtNUdCbHZ3bFpqdVBNTV9qT3V0MmJsY05IU0M0WTExd3BJWVhTYjV6aEh6eWttSnlSeEJtRVkzNjRkQ2FCWTdNSG9tbkl0NmJCUTB1bkJ4ZG1VbWtDTklJZFNSMFdKREJWZm8ySVJSby1WNVFwSG5KVGhrbkZr?oc=5",
+          "label": "Autolifethailand.tv"
         }
       ],
       "ai": {
         "status": "validated",
         "model": "gemini-3.1-flash-lite",
-        "confidence": 0.95,
-        "businessContext": "Amaze Super App จัดแคมเปญแจกกินฟรีร่วมกับ 30 แบรนด์ดัง ครอบคลุม 1,500 สาขา",
-        "whyNow": "ต้องการกระตุ้นการใช้งานแอปพลิเคชันผ่านกิจกรรมส่งเสริมการขายขนาดใหญ่",
-        "salesAngle": "แนวทางการวัดผลความสำเร็จของแคมเปญและการรักษาฐานผู้ใช้งานหลังจบแคมเปญเป็นอย่างไร",
-        "nextBestAction": "นัดหมายเพื่อพูดคุยเกี่ยวกับกลยุทธ์การตลาดดิจิทัลและแผนการขยายฐานผู้ใช้",
+        "confidence": 0.85,
+        "businessContext": "ลีวณิชย์เปิดตัวฟิล์มกรองแสงรถยนต์พรีเมียมรุ่น Super Hi-Kool First Class",
+        "whyNow": "เพื่อตอบสนองความต้องการในตลาดฟิล์มกรองแสงระดับพรีเมียมที่เติบโตขึ้น",
+        "salesAngle": "การวางตำแหน่งผลิตภัณฑ์ใหม่ในตลาดพรีเมียมมีกลยุทธ์อย่างไร",
+        "nextBestAction": "นัดหมายพูดคุยกับฝ่ายผลิตภัณฑ์เพื่อสอบถามจุดเด่นของสินค้าใหม่",
         "sourceBasis": "Public RSS headlines only",
         "interpretation": "AI analysis / sales hypothesis; verify against source"
       }
@@ -756,98 +694,10 @@
         "status": "validated",
         "model": "gemini-3.1-flash-lite",
         "confidence": 0.95,
-        "businessContext": "เมอร์เซเดส-เบนซ์ประกาศแผนเปิดตัวรถยนต์รุ่นใหม่ 40 โมเดลในช่วงปี 2570-2571 โดยมุ่งเน้นการใช้ประเทศไทยเป็นฐานการผลิตยานยนต์ไฟฟ้าหลัก",
-        "whyNow": "เพื่อรองรับการเปลี่ยนผ่านสู่ยานยนต์ไฟฟ้าและสร้างความได้เปรียบในการแข่งขันในตลาดไทยระยะยาว",
-        "salesAngle": "กลยุทธ์การสื่อสารแบรนด์เพื่อรองรับการเปิดตัวรถยนต์รุ่นใหม่จำนวนมากในไทยมีแนวทางอย่างไร",
-        "nextBestAction": "นัดหมายพูดคุยกับผู้บริหารฝ่ายการตลาดเพื่อสอบถามถึงทิศทางการสร้างแบรนด์ในช่วงเปลี่ยนผ่านสู่ EV",
-        "sourceBasis": "Public RSS headlines only",
-        "interpretation": "AI analysis / sales hypothesis; verify against source"
-      }
-    },
-    {
-      "id": "4079807c177b",
-      "brandName": "All NEW Honda",
-      "companyName": "All NEW Honda",
-      "industry": "Automotive",
-      "brandType": "Established / Growing",
-      "thailandEvidence": "All NEW Honda AVANCIER เปิดตัวครั้งแรกในโลก ! SUV 3 แถว ขุมพลังใหม่ DualPower eAWD เปิดราคาไทย 1 ธันวาคม นี้ - HeadLight Magazine -",
-      "buyingSignal": "Major product launch",
-      "signalDate": "2026-11-20",
-      "whyNow": "All NEW Honda AVANCIER เปิดตัวครั้งแรกในโลก ! SUV 3 แถว ขุมพลังใหม่ DualPower eAWD เปิดราคาไทย 1 ธันวาคม นี้ - HeadLight Magazine -",
-      "momentum": "Active",
-      "revenueMinM": 5,
-      "revenueMaxM": 10,
-      "score": 72,
-      "scores": {
-        "thailand_relevance": 14,
-        "buying_signal_strength": 19,
-        "revenue_potential": 18,
-        "ooh_fit": 14,
-        "momentum": 4,
-        "timing": 10,
-        "evidence_quality": 3
-      },
-      "priority": "HIGH",
-      "isNew": false,
-      "isUpdated": false,
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YdGdhOUhfdmUwQ1dHcjg2cnBNR2ZRMVptVmVyRmpoUHVNREtYRWRISU9abjFFOG9xVDFpeHY4TGZiWEFVSjAwdlRoZkZXdXllNi1kV1Nab2NRX1BncEJrY09PTDRKR1p6YVZEdUtveFpDbjQyak81Tm1mcXk3OUk?oc=5",
-          "label": "HeadLight Magazine -"
-        }
-      ],
-      "ai": {
-        "status": "validated",
-        "model": "gemini-3.1-flash-lite",
-        "confidence": 0.95,
-        "businessContext": "ฮอนด้าเปิดตัวรถยนต์ SUV 3 แถวรุ่นใหม่ All NEW Honda AVANCIER ครั้งแรกในโลกที่ประเทศไทย พร้อมขุมพลัง DualPower eAWD",
-        "whyNow": "เป็นการเปิดตัวผลิตภัณฑ์ใหม่เพื่อกระตุ้นยอดขายในช่วงปลายปีและตอบโจทย์ตลาด SUV ที่กำลังเติบโต",
-        "salesAngle": "การวางแผนสื่อสารเพื่อสร้างการรับรู้และยอดจองสำหรับรถยนต์รุ่นใหม่ที่เปิดตัวครั้งแรกในโลกที่ไทย",
-        "nextBestAction": "ติดต่อทีมการตลาดของฮอนด้าเพื่อทำความเข้าใจเป้าหมายการสื่อสารสำหรับผลิตภัณฑ์ใหม่นี้",
-        "sourceBasis": "Public RSS headlines only",
-        "interpretation": "AI analysis / sales hypothesis; verify against source"
-      }
-    },
-    {
-      "id": "a9af3ccc97d2",
-      "brandName": "GAC Thailand",
-      "companyName": "GAC Thailand",
-      "industry": "Automotive",
-      "brandType": "Established / Growing",
-      "thailandEvidence": "GAC Thailand เปิดตัว GAC AION i60 ราคาเริ่มต้น 929,900 บาท พร้อมกลยุทธ์ Thailand Action 2.0 ในงาน Motor Expo 2026",
-      "buyingSignal": "Major product launch",
-      "signalDate": "2026-12-01",
-      "whyNow": "GAC Thailand เปิดตัว GAC AION i60 ราคาเริ่มต้น 929,900 บาท พร้อมกลยุทธ์ Thailand Action 2.0 ในงาน Motor Expo 2026",
-      "momentum": "Active",
-      "revenueMinM": 5,
-      "revenueMaxM": 10,
-      "score": 72,
-      "scores": {
-        "thailand_relevance": 14,
-        "buying_signal_strength": 19,
-        "revenue_potential": 18,
-        "ooh_fit": 14,
-        "momentum": 4,
-        "timing": 10,
-        "evidence_quality": 3
-      },
-      "priority": "HIGH",
-      "isNew": false,
-      "isUpdated": false,
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSUFlRzFCNlFqckl3dEYyMEtCSFBnbEdGdFdtSVUyNVlad1JPVnZXVXp1VDdwTEZ5UTBVUkhHVWMybjN5Y0EtcGlVekNLWG9LMnBsMGd1Ukt2MHN1YkxKVEF4WWdNSnVkanNzWmFlTEJGOTJWR2JLMG9ZWUVpMHFQSTIzeG9pMVI2QlZveS1VN1RoT3lfNGF4Um1wWlprRTZRRHc?oc=5",
-          "label": "Autostation.com"
-        }
-      ],
-      "ai": {
-        "status": "validated",
-        "model": "gemini-3.1-flash-lite",
-        "confidence": 0.95,
-        "businessContext": "GAC Thailand เปิดตัวรถยนต์รุ่น GAC AION i60 ในงาน Motor Expo 2026 พร้อมประกาศกลยุทธ์ Thailand Action 2.0",
-        "whyNow": "เพื่อขยายส่วนแบ่งการตลาดในกลุ่มรถยนต์ไฟฟ้าและสร้างความเชื่อมั่นผ่านกลยุทธ์ใหม่ในงานแสดงรถยนต์ระดับประเทศ",
-        "salesAngle": "กลยุทธ์การสร้างความแตกต่างในตลาดรถยนต์ไฟฟ้าภายใต้แผน Thailand Action 2.0 คืออะไร",
-        "nextBestAction": "นัดพบทีมบริหารของ GAC Thailand เพื่อสอบถามถึงความต้องการในการสนับสนุนกลยุทธ์การตลาดใหม่",
+        "businessContext": "MERCEDES-BENZ วางแผนเปิดตัวรถยนต์ใหม่ 40 รุ่นในช่วงปี 2027-2028 โดยเน้นไทยเป็นฐานการผลิต EV",
+        "whyNow": "เพื่อรักษาความเป็นผู้นำในตลาดรถยนต์ไฟฟ้าและใช้ไทยเป็นฐานการผลิตหลัก",
+        "salesAngle": "การเตรียมความพร้อมสำหรับการเปิดตัวรถยนต์จำนวนมากในอนาคตมีแผนอย่างไร",
+        "nextBestAction": "นัดหมายพูดคุยกับผู้บริหารฝ่ายกลยุทธ์เพื่อสอบถามทิศทางการตลาดรถยนต์ไฟฟ้า",
         "sourceBasis": "Public RSS headlines only",
         "interpretation": "AI analysis / sales hypothesis; verify against source"
       }
@@ -888,10 +738,210 @@
         "status": "validated",
         "model": "gemini-3.1-flash-lite",
         "confidence": 0.85,
-        "businessContext": "CBRE รายงานสถานการณ์อสังหาริมทรัพย์ในกรุงเทพฯ ไตรมาส 3 ปี 2569 พบว่าตลาดโรงแรมและสำนักงานเติบโต แต่การเปิดตัวคอนโดมิเนียมยังคงจำกัด",
-        "whyNow": "เพื่อนำเสนอข้อมูลเชิงลึกด้านอสังหาริมทรัพย์ให้แก่ผู้ลงทุนและผู้ประกอบการในตลาด",
-        "salesAngle": "ข้อมูลเชิงลึกด้านอสังหาริมทรัพย์นี้สามารถนำไปปรับใช้ในการวางแผนการตลาดสำหรับกลุ่มอสังหาฯ ได้อย่างไร",
-        "nextBestAction": "ติดต่อทีมวิจัยของ CBRE เพื่อขอข้อมูลเพิ่มเติมเกี่ยวกับแนวโน้มตลาดอสังหาริมทรัพย์",
+        "businessContext": "CBRE รายงานสถานการณ์ตลาดอสังหาริมทรัพย์ในกรุงเทพฯ ไตรมาส 3 ปี 2026 โดยพบการเติบโตในกลุ่มโรงแรมและสำนักงาน",
+        "whyNow": "เป็นข้อมูลสรุปสถานการณ์ตลาดล่าสุดที่สะท้อนโอกาสทางธุรกิจในภาคบริการและออฟฟิศ",
+        "salesAngle": "แนวโน้มการเติบโตของกลุ่มโรงแรมและสำนักงานจะส่งผลต่อความต้องการบริการด้านการตลาดอย่างไร",
+        "nextBestAction": "นัดหมายผู้เชี่ยวชาญด้านอสังหาริมทรัพย์ของบริษัทเพื่อวิเคราะห์โอกาสร่วมกัน",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
+    },
+    {
+      "id": "0b3768e5b4cd",
+      "brandName": "Thaimart",
+      "companyName": "Thaimart",
+      "industry": "E-Commerce / Platform",
+      "brandType": "Established / Growing",
+      "thailandEvidence": "Thaimart ฉลองครบ 120 วัน ประกาศเปิดตัว “โซล-โมเน่” เป็นพรีเซนเตอร์คู่แรก . Thaimart (ไทยมาร์ท) แพลตฟอร์มมาร์เก็ตเพลสแห่งใหม่ ประกาศความสำเร็จหลังเปิดตัวแคมเปญ “บ้านหลังแรกของคนไทย” ครบ 120 วัน เดินหน้าตอกย้ำจุดยืนแพลตฟอร์มของคนไทยเพื่อคนไทย เปิดตัวคู่แฝดพ่อค้าแม่ค้าร้อยล้าน “โซล-โมเน่” ในฐานะพรีเซนเตอร์คู่แรกของแบรนด์ และเปิดตัวมาสคอตประจำแพลตฟอร์ม “น้องโชคดี” เพื่อสะท้อนภาพลักษณ์ความสนิทสนมและเข้าใจผู้ประกอบการอย่างจริงใจ . ทั้งนี้ นอท พันธ์ธวัช นาควิสุทธิ์ CEO Thaimart ชวนให้ทุกคนรอติดตามชมโฆษณาชุดใหม่ของ Thaimart ที่จะปล่อยอย่างเป็นทางการในวันที่ 16 ธันวาคม 2569 นี้ . . อ่านต่อ https://www.bangkokbiznews.com/pr-news/news/prnews/1259909 . #Thaimart #โซล #โมเน่ #โซลโมเน่ #ไทยมาร์ท",
+      "buyingSignal": "Major product launch",
+      "signalDate": "2026-11-09",
+      "whyNow": "Thaimart ฉลองครบ 120 วัน ประกาศเปิดตัว “โซล-โมเน่” เป็นพรีเซนเตอร์คู่แรก . Thaimart (ไทยมาร์ท) แพลตฟอร์มมาร์เก็ตเพลสแห่งใหม่ ประกาศความสำเร็จหลังเปิดตัวแคมเปญ “บ้านหลังแรกของคนไทย” ครบ 120 วัน เดินหน้าตอกย้ำจุดยืนแพลตฟอร์มของคนไทยเพื่อคนไทย เปิดตัวคู่แฝดพ่อค้าแม่ค้าร้อยล้าน “โซล-โมเน่” ในฐานะพรีเซนเตอร์คู่แรกของแบรนด์ และเปิดตัวมาสคอตประจำแพลตฟอร์ม “น้องโชคดี” เพื่อสะท้อนภาพลักษณ์ความสนิทสนมและเข้าใจผู้ประกอบการอย่างจริงใจ . ทั้งนี้ นอท พันธ์ธวัช นาควิสุทธิ์ CEO Thaimart ชวนให้ทุกคนรอติดตามชมโฆษณาชุดใหม่ของ Thaimart ที่จะปล่อยอย่างเป็นทางการในวันที่ 16 ธันวาคม 2569 นี้ . . อ่านต่อ https://www.bangkokbiznews.com/pr-news/news/prnews/1259909 . #Thaimart #โซล #โมเน่ #โซลโมเน่ #ไทยมาร์ท",
+      "momentum": "Active",
+      "revenueMinM": 3,
+      "revenueMaxM": 6,
+      "score": 72,
+      "scores": {
+        "thailand_relevance": 14,
+        "buying_signal_strength": 19,
+        "revenue_potential": 16,
+        "ooh_fit": 14,
+        "momentum": 4,
+        "timing": 10,
+        "evidence_quality": 5
+      },
+      "priority": "HIGH",
+      "isNew": false,
+      "isUpdated": false,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgZBVV95cUxPa1RoNHpZWmJoMjh0b2E1dFlnUkVEV2RRLXUzMjNVMWw4SU9wTnNET0x2WmVJVkZwRFA5eHAwRWxnUmVrUGxZOGlPenRvUE9MM3RlRU1HZWpvMmd1U19uTmFSOTA1dThFczdFbnFKcnJYVDVNdl9OZUp0dnVlUUg1ZjlodjBpeTBfNG9wdlhyNWNjWXljWEJMVTJQN3U4STZyZC1wN3dNRktlbUhTcWlnWmFFb09jNGhURlhhc0JfOG16WkktcEtoQjdneURsVnlNeXBSVU95Ym1VaVpIdkpSWnlUVHFQdEI4Ny1WZnVZbERJUExLbVRrVThRYmVNWUpkS2lsLWVvMjNSanJ1MzVBSDYzVnEyclExR0R4cjMzSkdRVmNkcHpSNk9PTXJzUWVlTUFYcEJMX3ZRcHVvR1dEMUUwczlnYzVfTlNiU1ZhTHpwaGdEN2RFSGdPMk5BQnJERjFDNVlPOXVNRF8yUnV2M1dveWE2YnJZbU16UW1CTVYzV2ZtRW9yN0F4dklWcGo1c2d5UE8wbkJMQ2hxY19sUFBlbHlBTDROUnR2aEtsbnBGMFFzTUNnWWxPaGdpUkd1N0FkS1FtcEd0VFF4dmw5R3ZMMXIwZm14Y25rNlVXd21QVkNmdHZuM2l2dXJSR051VFFieW5udjR5ekt6NVd3VWhodlN1MzJyUmtnMDZOMjltR2lxOUg0UGUxZmtpYTBfVnBuc0xVVk1qWGJzODBXR3ZPNkFWRlRiSmRFcFBpVUN0TEExYmgwVzItd3dTTmgtTFRmbmxzeC1fbmhISlUzQ2hydlZkcThNMEExRk44ZkdjcHN3cEcxblYyVURZbzRvdk9rY1B1U0NNNHpfSXpreGhWaTZaem1taldQWjFsck9VZ3VfVVFrOFRIQXhVUDM2US1YNzJyel9OWnp2d1hrMjl4WVprSzVxQ2E4ZVNMN0lDelphcEZIaWRiM2VyN3EwT2VWalF5SjdPNnc0MEo1ZGRSeVpTRGk0S0tlX1FtbHlTTmo4OWc?oc=5",
+          "label": "Facebook"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ydF9ZWUI5a3VQZE5tWWdkYTliNEdpYkxpT1QwZXpIaFpyR05fY3FXdjJ0QWJTVVFxSDJPbHgzVUplMjVpckV5RE5QZTNoc0F6RExIVzZRRThucjRaUlpCXzV0WWZuekE2Rm1YYg?oc=5",
+          "label": "workpointtoday.com"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QX1otT1RwczJtcFdYWHBuMG5tb3daY0JOWHQ5QkhiWVQ3bUF3ZDczckd1aDBlQkFPR0pSUm8yQ2hYZm8xS21jTFlTaHhnTkNkN0R6TXN5YlMtQ0xFRFZ4NnBVdW0wUlZJclE?oc=5",
+          "label": "bangkokbiznews"
+        }
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
+        "confidence": 0.9,
+        "businessContext": "Thaimart เปิดตัวพรีเซนเตอร์คู่แรกและมาสคอตใหม่ พร้อมเตรียมปล่อยโฆษณาชุดใหม่",
+        "whyNow": "เพื่อตอกย้ำจุดยืนแพลตฟอร์มของคนไทยและสร้างความใกล้ชิดกับผู้ประกอบการ",
+        "salesAngle": "การใช้พรีเซนเตอร์และมาสคอตมีผลต่อการสร้างความเชื่อมั่นในแพลตฟอร์มอย่างไร",
+        "nextBestAction": "นัดหมายพูดคุยกับทีมการตลาดเพื่อสอบถามทิศทางการสื่อสารแบรนด์",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
+    },
+    {
+      "id": "4954ccf587d7",
+      "brandName": "JOURNAL",
+      "companyName": "JOURNAL",
+      "industry": "Beauty / Personal Care",
+      "brandType": "Established / Growing",
+      "thailandEvidence": "JOURNAL กางแผนรุกตลาดน้ำหอมไทย ดัน Body Mist เจาะกลุ่ม Gen Z",
+      "buyingSignal": "Major product launch",
+      "signalDate": "2026-11-17",
+      "whyNow": "JOURNAL กางแผนรุกตลาดน้ำหอมไทย ดัน Body Mist เจาะกลุ่ม Gen Z",
+      "momentum": "Active",
+      "revenueMinM": 3,
+      "revenueMaxM": 6,
+      "score": 72,
+      "scores": {
+        "thailand_relevance": 14,
+        "buying_signal_strength": 19,
+        "revenue_potential": 16,
+        "ooh_fit": 14,
+        "momentum": 4,
+        "timing": 10,
+        "evidence_quality": 5
+      },
+      "priority": "HIGH",
+      "isNew": false,
+      "isUpdated": false,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8ybTlIZTNNTnBXaGl5cEdmbFFzQlQzbFpmWWtlVHFUdElZUVFTQms3ZHNFX2wwM3E2cXhJZHBGVF85OFp2ZGh2WXh2TVBsdkMwODdlZnlzSXV4ZmFGSk1LTS1tb3A?oc=5",
+          "label": "thansettakij"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MTURTeEVEOG1EQTN3OXlyWHFqSFdza043dUpBeFYzTkk4SzdvcVpTVkJyOEJ0RGs5bFRBRDVwaklWTV9EaHI1WkRXMHVoZllaV0NSeEtyemNYUQ?oc=5",
+          "label": "thaipost.net"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03S1VxdHpuOG9hOHFOWksxRjJlRkpnM1dnSXlZVWU3dUhaVWM2eXNWQlc0dkM5cGRuRXQzcGNYY2JJUlcyQUJWZEMwQkloemlxX1gteQ?oc=5",
+          "label": "Marketeer Online"
+        }
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
+        "confidence": 0.9,
+        "businessContext": "JOURNAL รุกตลาดน้ำหอมไทยด้วยการเปิดตัว Body Mist เจาะกลุ่ม Gen Z และดึงพรีเซนเตอร์ชื่อดัง",
+        "whyNow": "ต้องการขยายฐานลูกค้าไปยังกลุ่มคนรุ่นใหม่และเพิ่มส่วนแบ่งการตลาดในกลุ่มน้ำหอมพรีเมียม",
+        "salesAngle": "การปรับกลยุทธ์ผลิตภัณฑ์เพื่อเจาะกลุ่ม Gen Z มีความท้าทายอย่างไร",
+        "nextBestAction": "ติดต่อฝ่ายการตลาดเพื่อสอบถามแผนการสร้างแบรนด์ในกลุ่มคนรุ่นใหม่",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
+    },
+    {
+      "id": "2a2e21d43435",
+      "brandName": "KFC",
+      "companyName": "KFC",
+      "industry": "Consumer / Other",
+      "brandType": "Established / Growing",
+      "thailandEvidence": "KFC “New Era” ยกระดับประสบการณ์แบรนด์ พลิกโฉมทุกมิติ เปิดตัวสาขาแรกในไทย @SiamCenter",
+      "buyingSignal": "Major product launch",
+      "signalDate": "2026-10-07",
+      "whyNow": "KFC “New Era” ยกระดับประสบการณ์แบรนด์ พลิกโฉมทุกมิติ เปิดตัวสาขาแรกในไทย @SiamCenter",
+      "momentum": "Rising",
+      "revenueMinM": 1.5,
+      "revenueMaxM": 4,
+      "score": 71,
+      "scores": {
+        "thailand_relevance": 18,
+        "buying_signal_strength": 19,
+        "revenue_potential": 13,
+        "ooh_fit": 10,
+        "momentum": 6,
+        "timing": 10,
+        "evidence_quality": 5
+      },
+      "priority": "HIGH",
+      "isNew": false,
+      "isUpdated": false,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE51Z3hON3lpNWdUX2NkV04zVFVZbWg3bmNabzZ2dFhYZTNHN2lCeDFpNFJ2Zlhla3V1MW82VUptRE5pVGNHQXFJY0NsZm91Ym9TWEMxMQ?oc=5",
+          "label": "Marketeer Online"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX1RwVUJSeWZfbHltNEF3V285WnVYOTRnZG1ielJmRTRINmxBQkxXYno2a3JMa0R2U004UU1ESGFfc24tZm5Hbkxwb2FJcHJUUjdmakMwQjd3ZnJPYjFLNF8xT05fOWZfNXJvTGF5eDhXOG85aGxYSkVBT0thOVVPWVZGODJ0WWRNMzNPcktjdl9WSThMS0VmR0RlRFB0QUxoc3BxZmg4RTVieWJZRHc?oc=5",
+          "label": "Forbes Thailand"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5c1FqaTcwSkNUTFBUNTE3OHVELTJIX3lVVWlzdkJBWmdmYTlOZWRsSjlCV0ZkZW1BMzhrd201SFd4ckRCb1ptZm9UWlloOUFNVG5NTFpobFhVV1ZSZ3RfRQ?oc=5",
+          "label": "ผู้จัดการออนไลน์"
+        }
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
+        "confidence": 0.9,
+        "businessContext": "KFC เปิดตัวสาขาแรกในไทยภายใต้คอนเซปต์ New Era ที่สยามเซ็นเตอร์ เพื่อยกระดับประสบการณ์แบรนด์",
+        "whyNow": "เป็นการปรับภาพลักษณ์แบรนด์ครั้งใหญ่และเปิดตัวสาขาต้นแบบ",
+        "salesAngle": "การปรับโฉมแบรนด์สู่ยุคใหม่มีเป้าหมายในการสร้างประสบการณ์ลูกค้าอย่างไร",
+        "nextBestAction": "นัดหมายทีมการตลาดเพื่อสอบถามถึงแนวทางการสื่อสารแบรนด์ในยุคใหม่",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
+    },
+    {
+      "id": "5df60aa8c655",
+      "brandName": "สธ.",
+      "companyName": "สธ.",
+      "industry": "Hospital / Healthcare",
+      "brandType": "Established / Growing",
+      "thailandEvidence": "สธ. เดินหน้าปลุกกระแสลดหวาน! S&P ขานรับ“หวานปกติ = หวาน 50%\"แบรนด์ที่ 15 เปิดตัวถึง 11 เมนูเครื่องดื่มลดหวาน พร้อมส่งต่อสุขภาพดีผ่านร้านสาขาทั่วประเทศ",
+      "buyingSignal": "Major product launch",
+      "signalDate": "2026-12-11",
+      "whyNow": "สธ. เดินหน้าปลุกกระแสลดหวาน! S&P ขานรับ“หวานปกติ = หวาน 50%\"แบรนด์ที่ 15 เปิดตัวถึง 11 เมนูเครื่องดื่มลดหวาน พร้อมส่งต่อสุขภาพดีผ่านร้านสาขาทั่วประเทศ",
+      "momentum": "Active",
+      "revenueMinM": 1.5,
+      "revenueMaxM": 4,
+      "score": 71,
+      "scores": {
+        "thailand_relevance": 8,
+        "buying_signal_strength": 19,
+        "revenue_potential": 13,
+        "ooh_fit": 14,
+        "momentum": 4,
+        "timing": 10,
+        "evidence_quality": 3
+      },
+      "priority": "HIGH",
+      "isNew": true,
+      "isUpdated": false,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xREw2cDhGR2RpME84Y19jWVI2YkkxeVRCYWg3S1FuQUhWSG5UN3dPVXR6b0dkRE1xemJmbUJ4bWZhUE5BdVNQSGZVU3UyNTg2djZYdzR6elFiREVPT3Bn?oc=5",
+          "label": "อนามัยมีเดีย"
+        }
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
+        "confidence": 0.8,
+        "businessContext": "S&P เข้าร่วมโครงการลดหวานของกระทรวงสาธารณสุข โดยเปิดตัว 11 เมนูเครื่องดื่มสูตรลดหวาน",
+        "whyNow": "เป็นการตอบรับนโยบายสุขภาพและเปิดตัวผลิตภัณฑ์ใหม่เพื่อตอบโจทย์ผู้บริโภค",
+        "salesAngle": "การปรับสูตรเครื่องดื่มเพื่อสุขภาพมีผลต่อการสื่อสารแบรนด์อย่างไร",
+        "nextBestAction": "นัดหมายฝ่ายการตลาดของ S&P เพื่อสอบถามถึงแคมเปญส่งเสริมการขายเมนูใหม่",
         "sourceBasis": "Public RSS headlines only",
         "interpretation": "AI analysis / sales hypothesis; verify against source"
       }
