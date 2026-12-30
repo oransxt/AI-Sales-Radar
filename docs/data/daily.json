@@ -1,241 +1,123 @@
 {
-  "date": "2026-12-29",
-  "generatedAt": "2026-12-29T08:21:10.115Z",
-  "engine": "FREE-RSS-RULES-1.9.3.2",
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T07:55:08.451Z",
+  "engine": "HYBRID-RSS-GEMINI-1.0",
   "aiEnrichment": {
-    "status": "fallback",
+    "status": "success",
     "model": "gemini-3.1-flash-lite",
-    "attempted": 10,
-    "accepted": 0,
-    "batches": 1
+    "attempted": 30,
+    "accepted": 28,
+    "batches": 3
   },
   "leads": [
-    {
-      "id": "2a2e21d43435",
-      "brandName": "KFC",
-      "companyName": "KFC",
-      "industry": "Food / QSR",
-      "brandType": "Established / Growing",
-      "thailandEvidence": "KFC ไทยเปิด New Era พลิกโฉมร้านต้นแบบที่สยามเซ็นเตอร์ ชูเมนูปรับรสชาติได้ เจาะผู้บริโภครุ่นใหม่",
-      "buyingSignal": "Major product launch",
-      "signalDate": "2026-10-27",
-      "whyNow": "KFC ไทยเปิด New Era พลิกโฉมร้านต้นแบบที่สยามเซ็นเตอร์ ชูเมนูปรับรสชาติได้ เจาะผู้บริโภครุ่นใหม่",
-      "momentum": "Rising",
-      "revenueMinM": 3,
-      "revenueMaxM": 6,
-      "score": 88,
-      "scores": {
-        "thailand_relevance": 18,
-        "buying_signal_strength": 19,
-        "revenue_potential": 16,
-        "ooh_fit": 14,
-        "momentum": 6,
-        "timing": 10,
-        "evidence_quality": 5
-      },
-      "priority": "HOT",
-      "isNew": false,
-      "isUpdated": true,
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOZ3lzV2Vpa2hRX2lKS0xJUjg1cWhnWUlDbDlDenJyRzJyS0txWUo3NHpJTVR4X2NwdWVfVS01enVUdG9IMzFCVDhvcWpYQmIwTGRwUF9HWDd2Q3djal9oMG1ZakJVUVl6eENIeHhxLXgtYXhxVENfaEJyZnVrSmhDQ19nV25EMVNVRlBoOU1QUlF5cmliU0xYWmdFYzVKVkE3SEViNEFvSWk2TzZMQWhlUmlNR0pRSV9CdFNUWWlYclU0WW9RUzJiQjQwZEdqQzlXd3NhRUEtajBDQ3FiRHA1NVhENFJzN3lSNFEyNjhpZHRfQ0NuR0dSUXpfZF9KcDFldC1kSkpMaDN4b1o3dlBicFV2X05xbjFxVmpvcWo1YkM4WDRZQVZJazRwWFlEbGgycmE5X1U0Umo0dHRrTnc?oc=5",
-          "label": "aviNews"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQOVFSYVBwUlBfRHg0YmVIcURydnp2NHRKM0RfUkN2NFFIdUpOeGo0ZnFaWm82STFSWTNXallwS2lMOEdKOHhxemRlTkdhazVUbjVxZW10dkd4dzBsYUU0TUwydHVDOU13OEhGaUhVX2NReUp5a2s4aWZHdXRUOTFmdjdyTFRGTWU5bHBjbmVMZFFnTmo0dEI0dXhLTDVHWVQ1VkprQUlWNUdNMWNMdXdCNE9SVVlwQUxXdEhtYW0wZFhWWGU1d2NCTkFIcVk5MzRHSHB1eU1sQ0hIMTJEaVpnN1VXMUJ5c0JuSXdtdnpIOTZnMXdpb2xGaGVEZENHRkhCNlZ3UFUwWTlMdkxaTEgxMFhYV1ZyODRvcUZudnQwd1ZDUEhFSkVFV0J4NnJ3cnBGT1dFQmtnZHhwdzlIZ0E?oc=5",
-          "label": "aviNews"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE51Z3hON3lpNWdUX2NkV04zVFVZbWg3bmNabzZ2dFhYZTNHN2lCeDFpNFJ2Zlhla3V1MW82VUptRE5pVGNHQXFJY0NsZm91Ym9TWEMxMQ?oc=5",
-          "label": "Marketeer Online"
-        }
-      ]
-    },
-    {
-      "id": "0faeb4585721",
-      "brandName": "ของขาดก็ไม่อาจต้าน",
-      "companyName": "ของขาดก็ไม่อาจต้าน",
-      "industry": "Entertainment",
-      "brandType": "Established / Growing",
-      "thailandEvidence": "ของขาดก็ไม่อาจต้าน! 'PALIT' ทุ่มงบดัน AI PC เตรียมยึดเบอร์ 1 ในไทย . ผู้ผลิตการ์ดจอระดับโลกอย่าง PALIT (พาลิท) ประกาศเดินเกมรุกครั้งใหญ่กลางงาน Thailand Game Show 2026 ผ่านการผนึกกำลังกับ บริษัท อาชิวา เทคโนโลยี (ประเทศไทย) จำกัด เพื่อสร้างปรากฏการณ์ใหม่ ด้วยการเข้าถึงไลฟ์สไตล์ของเกมเมอร์ชาวไทยแบบครบวงจร ทั้งการปั้นแอมบาสเดอร์สายอนิเมะ การขยายทัพสินค้าสู่ยุค AI PC ตลอดจนแคมเปญเทิร์นการ์ดจอสุดคุ้มที่จะมาช่วยฝ่าวิกฤตสินค้าไอทีขาดตลาด . ความเคลื่อนไหวที่สร้างสีสันที่สุดคือการที่ PALIT เลือกไทยเป็นประเทศแรกในภูมิภาคสำหรับการเปิดตัว RITONA ดิจิทัลแบรนด์แอมบาสเดอร์สาวสไตล์อนิเมะที่เคยประสบความสำเร็จกวาดหัวใจแฟนๆ ในญี่ปุ่น ออสเตรเลีย และยุโรปมาแล้วกว่า 5-6 ปี โดย เบอร์นิช หลิน รองประธานฝ่ายขาย บริษัท พาลิท ไมโครซิสเต็มส์ จำกัด ได้กล่าวถึงเบื้องหลังความสำคัญของตลาดเมืองไทยไว้อย่างน่าสนใจว่า . \"ฉันรู้สึกยินดีมากที่ได้มาเยือนประเทศไทย เพราะที่นี่คือหนึ่งในตลาดที่มีความสำคัญและมีศักยภาพสูงมากสำหรับ PALIT นั่นจึงเป็นเหตุผลที่เราเลือกเปิดตัวแอมบาสเดอร์ RITONA ในไทยเป็นประเทศแรก ผู้บริโภคชาวไทยให้กา",
-      "buyingSignal": "Major product launch",
-      "signalDate": "2026-10-31",
-      "whyNow": "ของขาดก็ไม่อาจต้าน! 'PALIT' ทุ่มงบดัน AI PC เตรียมยึดเบอร์ 1 ในไทย . ผู้ผลิตการ์ดจอระดับโลกอย่าง PALIT (พาลิท) ประกาศเดินเกมรุกครั้งใหญ่กลางงาน Thailand Game Show 2026 ผ่านการผนึกกำลังกับ บริษัท อาชิวา เทคโนโลยี (ประเทศไทย) จำกัด เพื่อสร้างปรากฏการณ์ใหม่ ด้วยการเข้าถึงไลฟ์สไตล์ของเกมเมอร์ชาวไทยแบบครบวงจร ทั้งการปั้นแอมบาสเดอร์สายอนิเมะ การขยายทัพสินค้าสู่ยุค AI PC ตลอดจนแคมเปญเทิร์นการ์ดจอสุดคุ้มที่จะมาช่วยฝ่าวิกฤตสินค้าไอทีขาดตลาด . ความเคลื่อนไหวที่สร้างสีสันที่สุดคือการที่ PALIT เลือกไทยเป็นประเทศแรกในภูมิภาคสำหรับการเปิดตัว RITONA ดิจิทัลแบรนด์แอมบาสเดอร์สาวสไตล์อนิเมะที่เคยประสบความสำเร็จกวาดหัวใจแฟนๆ ในญี่ปุ่น ออสเตรเลีย และยุโรปมาแล้วกว่า 5-6 ปี โดย เบอร์นิช หลิน รองประธานฝ่ายขาย บริษัท พาลิท ไมโครซิสเต็มส์ จำกัด ได้กล่าวถึงเบื้องหลังความสำคัญของตลาดเมืองไทยไว้อย่างน่าสนใจว่า . \"ฉันรู้สึกยินดีมากที่ได้มาเยือนประเทศไทย เพราะที่นี่คือหนึ่งในตลาดที่มีความสำคัญและมีศักยภาพสูงมากสำหรับ PALIT นั่นจึงเป็นเหตุผลที่เราเลือกเปิดตัวแอมบาสเดอร์ RITONA ในไทยเป็นประเทศแรก ผู้บริโภคชาวไทยให้กา",
-      "momentum": "Rising",
-      "revenueMinM": 3,
-      "revenueMaxM": 6,
-      "score": 86,
-      "scores": {
-        "thailand_relevance": 18,
-        "buying_signal_strength": 19,
-        "revenue_potential": 16,
-        "ooh_fit": 14,
-        "momentum": 6,
-        "timing": 10,
-        "evidence_quality": 3
-      },
-      "priority": "HOT",
-      "isNew": true,
-      "isUpdated": false,
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMi8gZBVV95cUxOcWNCNXhCSWdhUXR6azJadDhGQ3owbzMtYVhoM0s4bGpwWklEOGhsQnN1Y0kzcGhJMGFiREpGUWVUNjVEWnJCUWlFTm5JMmVocy1TSFM0YXpXOHRRNmthRkZsbDhQQTNZQU54N1doOXdNaXpBRkd4Rl9XNXIyNzQ4SzJpUEFZOXRGOHB0YmtCTjJ3WGxHb0IzLTNlUkRWTjBDdFVOVlUxVUVJbVk1V3k1LUZ6MXBOaEw0X2xESVVsbVZzUnNNYVhJNllxc3ZsQ3pwT2R3aE9ESUhXdXdvTWsySktiQTJMSnh0Vmd2V3FYTFdNZVk5ZThYT0FNR3ZfUTJkSldXSXVxWk9VUjBVNzdtdEYxZ0V0a0pBR0NzOUI2SWotcWV5QnRFN3FCcUllWVVFR2NuQy15SGNQdUMzeEZhblVWY2xtemZuaUs1YUk0OWlVZHdUQ29rN1E2QmVDQnlMZkNDcVh3WFh5X0ZXNG5wQVFiSXMzZ0VLME5hSEMzUzVXejBTN2dZTXJva3ViTmt6UGF2Wm12NTM5X3BiN29tWXR4M19nV3N0S1JMY082MUo1dkpMbV95ZDZRal92ZmpsMmtZeTNUZzVVYWVzNDcwY3RFVnBEQi1LR2lZTW1Qcmw0Y0NUaGZoWFdydmo0TWdacUJPX0tOU05maE1WNFpIS05IZmp5Tm9IMXhRZFRWaXNKTkhMdmxoUG5ING9td3BvckgwS29fSmtvdkloUFppV3dmbnd6SWR2dU5MNjNkVllFNFBpMm5GV3d2ZVhVX3RvdEJzaVpDbWJsZFVyTmxHT0p4M0xCYnREX2htSzBPaVJoay01WU5OY2t4UllMNUlPX3l6MDJsN0pmRGJETkJja2ZIOFlib0RfWldKTDR6NGlGMm10TG9YT1d0SEFtYjhJZnpEVU1JRkZhX2lyT0hTaWpfWUhFYTItanpLYkM0anVOeWpXUXl4Xy05VVJZWUFpMFBaMXBXbFVCdHNkWHVhV0NQRFRwVUxxaVljc1Y3ZGxyRElMQi1LazNwRW1pMUF2aVlLNUtTYXlEMUxsSGNoTkNMc2FEOE5TQUtSdWc0Rzc2bkV5MTdyLW9EMFllYnJGS25NbFhiSzVNU19vWUJZUGYyNlR2U2EwQ1hDYWpsWFpGajVRUXNvVFVwdE1vM2xEVkE?oc=5",
-          "label": "Facebook"
-        }
-      ]
-    },
-    {
-      "id": "0b3768e5b4cd",
-      "brandName": "Thaimart",
-      "companyName": "Thaimart",
-      "industry": "E-Commerce / Platform",
-      "brandType": "Established / Growing",
-      "thailandEvidence": "นอท พันธ์ธวัช’ เดินเกม Thaimart เปิด 4 กลยุทธ์ใหม่ ดัน Marketplace ไทย ชู Affiliate ค่าคอมฯ สูงสุด 50%",
-      "buyingSignal": "Major product launch",
-      "signalDate": "2026-11-09",
-      "whyNow": "นอท พันธ์ธวัช’ เดินเกม Thaimart เปิด 4 กลยุทธ์ใหม่ ดัน Marketplace ไทย ชู Affiliate ค่าคอมฯ สูงสุด 50%",
-      "momentum": "Active",
-      "revenueMinM": 3,
-      "revenueMaxM": 6,
-      "score": 82,
-      "scores": {
-        "thailand_relevance": 14,
-        "buying_signal_strength": 19,
-        "revenue_potential": 16,
-        "ooh_fit": 14,
-        "momentum": 4,
-        "timing": 10,
-        "evidence_quality": 5
-      },
-      "priority": "HIGH",
-      "isNew": false,
-      "isUpdated": true,
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ydF9ZWUI5a3VQZE5tWWdkYTliNEdpYkxpT1QwZXpIaFpyR05fY3FXdjJ0QWJTVVFxSDJPbHgzVUplMjVpckV5RE5QZTNoc0F6RExIVzZRRThucjRaUlpCXzV0WWZuekE2Rm1YYg?oc=5",
-          "label": "workpointtoday.com"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QX1otT1RwczJtcFdYWHBuMG5tb3daY0JOWHQ5QkhiWVQ3bUF3ZDczckd1aDBlQkFPR0pSUm8yQ2hYZm8xS21jTFlTaHhnTkNkN0R6TXN5YlMtQ0xFRFZ4NnBVdW0wUlZJclE?oc=5",
-          "label": "bangkokbiznews"
-        }
-      ]
-    },
-    {
-      "id": "6a577a7743f4",
-      "brandName": "BUSINESS",
-      "companyName": "BUSINESS",
-      "industry": "Food / QSR",
-      "brandType": "Established / Growing",
-      "thailandEvidence": "BUSINESS: ‘รอแยล-ดี’ เปิดตัว ‘มาริโอ้ เมาเร่อ’ นั่งแท่นพรีเซนเตอร์คนใหม่ ชูภาพลักษณ์แบรนด์ยุคใหม่ สร้างภาพจำ ดื่มดี ได้ทุกกิจกรรม เครื่องดื่มเกลือแร่ \"รอแยล-ดี” (Royal-D) คว้าตัว \"มาริโอ้ เมาเร่อ\" เป็นพรีเซ็นเตอร์คนใหม่ ร่วมสร้างปรากฏการณ์รีเฟรชแบรนด์ครั้งใหญ่ ตอกย้ำภาพลักษณ์แบรนด์ยุคใหม่ เชื่อมต่อพลังคนรุ่นใหม่ตอบโจทย์ทุกไลฟ์สไตล์ ภายใต้ แนวคิด “รอแยล-ดี ดื่มดี ได้ทุกกิจกรรม” นายพงษ์ธร วงศ์วัชรไพบูลย์ ประธานเจ้าหน้าที่บริหาร บริษัท รอแยล-ดี (ไทยแลนด์) จำกัด เปิดเผยว่า การเลือก “มาริโอ้ เมาเร่อ” มาเป็นพรีเซนเตอร์เครื่องดื่มรอแยล-ดี เป็นหนึ่งในไฮไลต์และกลยุทธ์สำคัญของการรีเฟรชภาพลักษณ์แบรนด์ในปี 2569 เนื่องจากมาริโอ้มีภาพลักษณ์สดใส เปี่ยมด้วยพลัง มีความเป็นธรรมชาติ และเข้าถึงผู้บริโภคหลากหลายกลุ่ม สอดรับกับเป้าหมายของแบรนด์ที่ต้องการพัฒนาให้มีความทันสมัยและใกล้ชิดกับผู้คนมากขึ้น ทั้งนี้ แบรนด์ไม่ได้ต้องการเพียงแค่สร้างการจดจำผ่านพรีเซนเตอร์ แต่ต้องการให้มาริโอ้เป็นตัวแทนในการถ่ายทอดตัวตนของ Royal-D เป็นเครื่องดื่มที่อยู่เคียงข้าง และเติมความสดชื่นในทุกกิจกรรมของชีวิตประจำวัน ตั้งเป้า",
-      "buyingSignal": "Major product launch",
-      "signalDate": "2026-11-22",
-      "whyNow": "BUSINESS: ‘รอแยล-ดี’ เปิดตัว ‘มาริโอ้ เมาเร่อ’ นั่งแท่นพรีเซนเตอร์คนใหม่ ชูภาพลักษณ์แบรนด์ยุคใหม่ สร้างภาพจำ ดื่มดี ได้ทุกกิจกรรม เครื่องดื่มเกลือแร่ \"รอแยล-ดี” (Royal-D) คว้าตัว \"มาริโอ้ เมาเร่อ\" เป็นพรีเซ็นเตอร์คนใหม่ ร่วมสร้างปรากฏการณ์รีเฟรชแบรนด์ครั้งใหญ่ ตอกย้ำภาพลักษณ์แบรนด์ยุคใหม่ เชื่อมต่อพลังคนรุ่นใหม่ตอบโจทย์ทุกไลฟ์สไตล์ ภายใต้ แนวคิด “รอแยล-ดี ดื่มดี ได้ทุกกิจกรรม” นายพงษ์ธร วงศ์วัชรไพบูลย์ ประธานเจ้าหน้าที่บริหาร บริษัท รอแยล-ดี (ไทยแลนด์) จำกัด เปิดเผยว่า การเลือก “มาริโอ้ เมาเร่อ” มาเป็นพรีเซนเตอร์เครื่องดื่มรอแยล-ดี เป็นหนึ่งในไฮไลต์และกลยุทธ์สำคัญของการรีเฟรชภาพลักษณ์แบรนด์ในปี 2569 เนื่องจากมาริโอ้มีภาพลักษณ์สดใส เปี่ยมด้วยพลัง มีความเป็นธรรมชาติ และเข้าถึงผู้บริโภคหลากหลายกลุ่ม สอดรับกับเป้าหมายของแบรนด์ที่ต้องการพัฒนาให้มีความทันสมัยและใกล้ชิดกับผู้คนมากขึ้น ทั้งนี้ แบรนด์ไม่ได้ต้องการเพียงแค่สร้างการจดจำผ่านพรีเซนเตอร์ แต่ต้องการให้มาริโอ้เป็นตัวแทนในการถ่ายทอดตัวตนของ Royal-D เป็นเครื่องดื่มที่อยู่เคียงข้าง และเติมความสดชื่นในทุกกิจกรรมของชีวิตประจำวัน ตั้งเป้า",
-      "momentum": "Active",
-      "revenueMinM": 3,
-      "revenueMaxM": 6,
-      "score": 80,
-      "scores": {
-        "thailand_relevance": 14,
-        "buying_signal_strength": 19,
-        "revenue_potential": 16,
-        "ooh_fit": 14,
-        "momentum": 4,
-        "timing": 10,
-        "evidence_quality": 3
-      },
-      "priority": "HIGH",
-      "isNew": true,
-      "isUpdated": false,
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMikgdBVV95cUxOVWhVdmdBU0pmQk5YUFVHUkRoSWdRdHhwZGhIU2lWTEtMMmx2UnJyVDdvcXYwMGhjQUFGZWFsSndUZTNhVE9SODVOMGIzU1ZZSU1IS0V2Qi15X3hGTGR1dXdNVDRWZXd2RWF0TDQ0WDFnQkFvNXNjZ20xREpCTlB1bXBQYXNIRFQ1ZDZNcHBHdFNKTm1xVy1pNzh5UHFjTUMtRkJkZ3VSbFBTYkV0OEhGa1hqaUhmQmV4cnZsUnpMOVpXdVNrYUtmVVBJckJvZDBIcUxQUEw4WjdQN0RHV1VYRHRKZktQZE9fMWpNUWJWb01oWHVtTGF5T1VjdFk2TUwzTFFEdzdtdDZXODB6RlJjdUxFSXBsLWhmcFVOUzk1VFFCN05yLWRpN0VLUXo5SlRjdHdQd1p3U21vMFMxdWJ6YTIwWWptUFI1OEhqWUtGNW14Q0RYZGJEZ0hRZ2MxR3FhZ0tKR281N3NPNzJtUXBFY0o2V2F2Y1g1NlFYZHBzR3NCTE1FNmFudnNUYTdJQXByYm1ZeVdWYlhDSGR4cnIzOVZRaWl3QTBmMzBOOUdMSzZHU3M1NFJ6TVhzcnpFcEhzVFptb1VfY2ViWDUtVDBqR1R5TWwzcTRsWFMzYS05dW1McUloT0FPTjVXLTd6dkhCVFFwV3NnNjhkRWo4VEwyZm9mLXd0VmJQUW9mWUx2UkJHYmlJSnpZSUFiU3NheVpLVXQxR0N3Q0p0d2FNWXNmUUZtamJ3NXJCZzJkWmtjakxWNm15TVNBeWxDRFc0ZWxTVlkwdUc4MzhOVDRmQlBETTdvT21mSThiblF2QzZnQTJjam4xazNPS3ViYm4tV2tjay01TGNFVEYzbnRGeTVZQTZQbHZtVUFUbHA0dUpxdWJOaTFrVEdDTzR5WnBlVGlZejNwZmRBT3lUSzJtRlNfUUFlT2NNcWFMV0xaeWlzdUVCYUJpTXB3SnpRNUZMZjBjM3d1NmgxNV9uOXhfVnV6eFJpbDlMU0ZKWTFFaGxoMU05ekhFSFNJRkJaQ2xobENTQlZhbEp3Wi1sUTN0ZWZQWjhwZU55NXVPcmQ1Qm5GNXZsTTNzaDY0U0JBYlNoNzUtZVJ3MEJ0X3BIdUh0SE85eEFNTFhpZC1BRWJaU0xWRU9lS29tY29rRHU5VERoRlhueERjeHFVVmZTd3RsYjVaODBJdjUwcEEtMEJ2SzFzcnZzQQ?oc=5",
-          "label": "Facebook"
-        }
-      ]
-    },
-    {
-      "id": "ee477751f52b",
-      "brandName": "VOYAH",
-      "companyName": "VOYAH",
-      "industry": "Consumer / Other",
-      "brandType": "Established / Growing",
-      "thailandEvidence": "VOYAH เดินหน้ารุกตลาดโลก เปิดตัวฮ่องกง เตรียมเสริมรุ่นย่อยในไทย",
-      "buyingSignal": "Thailand market entry",
-      "signalDate": "2026-12-21",
-      "whyNow": "VOYAH เดินหน้ารุกตลาดโลก เปิดตัวฮ่องกง เตรียมเสริมรุ่นย่อยในไทย",
-      "momentum": "Active",
-      "revenueMinM": 1.5,
-      "revenueMaxM": 4,
-      "score": 80,
-      "scores": {
-        "thailand_relevance": 18,
-        "buying_signal_strength": 20,
-        "revenue_potential": 13,
-        "ooh_fit": 10,
-        "momentum": 4,
-        "timing": 10,
-        "evidence_quality": 5
-      },
-      "priority": "HIGH",
-      "isNew": false,
-      "isUpdated": true,
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HMEtQWWdJNkpGXzUzaVFva1FvdkRwOVdEcjYwUEF2MGh0M1pXSFFhX2tLckN3VWNsM2RERHoyTTBZQ2xlSnBnMFlHajgxb0pPNzVuVTJn?oc=5",
-          "label": "bangkokbiznews"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PNVgwUTVFeGgyZGp5ZjdONFZSb3oyZlZoRWFkNTRDa0U4YW40R3hPV20xajRqQzBMMHpjMFJQbVJVUG53MEVmVFYtWHotblZUS2xwbDJ3?oc=5",
-          "label": "bangkokbiznews"
-        }
-      ]
-    },
     {
       "id": "70781841ee63",
       "brandName": "TikTok Shop",
       "companyName": "TikTok Shop",
       "industry": "E-Commerce / Platform",
       "brandType": "Emerging / Social-first",
-      "thailandEvidence": "TikTok Shop แซง Shopee ขึ้นเบอร์ 1 แต่ขายดีจนผู้ค้าบางรายเจ๊ง จริงหรือ?",
+      "thailandEvidence": "\"TikTok Shop\" กับความท้าทายของผู้ค้าในยุค Discovery Commerce",
       "buyingSignal": "Thailand market entry",
-      "signalDate": "2026-12-25",
-      "whyNow": "TikTok Shop แซง Shopee ขึ้นเบอร์ 1 แต่ขายดีจนผู้ค้าบางรายเจ๊ง จริงหรือ?",
-      "momentum": "Active",
+      "signalDate": "2026-12-16",
+      "whyNow": "\"TikTok Shop\" กับความท้าทายของผู้ค้าในยุค Discovery Commerce",
+      "momentum": "Exploding",
       "revenueMinM": 3,
       "revenueMaxM": 6,
-      "score": 79,
+      "score": 93,
       "scores": {
         "thailand_relevance": 20,
         "buying_signal_strength": 20,
         "revenue_potential": 16,
         "ooh_fit": 14,
-        "momentum": 4,
+        "momentum": 8,
         "timing": 10,
         "evidence_quality": 5
       },
-      "priority": "HIGH",
+      "priority": "HOT",
       "isNew": false,
-      "isUpdated": false,
+      "isUpdated": true,
       "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11eTF5dFRrWmtXaERjZWdIVzRodFRZNFhJVlhxb2RRWExrc0cyVVdCSGpZS2RNcUhTYTRXQVhUNXRYQ1Y1QW9mTkhXSU1wUWxKbVFITmxtR2FtSDRyZDc0ZjdBcWt6V0xMQjZjd2VEeWI?oc=5",
-          "label": "Thairath.co.th"
-        },
         {
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TQzYxVUk0cHNFMjJKX280ME90Ul91alFnZzVBaVJyc0tWejEtaGlIQklBRTRPell6NG4xTkU1WENFU1RNZ2FLUnZBcHN4MVd4SGhIUnRhRXo2RmI0Skl2azJ4SGxfV2gtRlk0b1owVzRNM0xnajJGOHh1MkprQkU?oc=5",
           "label": "BiztalkNEWS"
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81OTBRZEt4UC0xR3gySTBuTDNLSjNTNG1CdmJyV29UcmhjTTVPWWY2bGRmYVp1UEJualE5ckpxY1FURjRtYTBrQlJ3WkJkY1VuanhUSEF3?oc=5",
-          "label": "LINE TODAY"
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORXV4a3Y3TjlTX2xpamZxWTlhYzVmTy1Xcm5CLUhYb1pxYnJZb0J5aDNIa2FZOWFWemlEYjI1ZllySGNjc0ZCdExfeWhfaURHRmg0WEllaFhxb0d5QVJXdjFNWkd4djJPTjBuMGRETFdEa2tsZFBRVklwN3NMZkJpSEp2LTNEdHdHRzhOSjdCTkd3MlZGTkhqeA?oc=5",
+          "label": "Brand Inside"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03bzh4LWZqWE15RnNheVg3dkdGdjZmYVRqUTdTUFFXQmF3ZWs1S1c4SUprN3lyRnpOOVoyb2xNRmJDYzNTdjJzX25xV2xQWkRFT1FMaTVKR0lxMmtKYVZkX2hKODVKN1ozbjU0TmxDeUk?oc=5",
+          "label": "ข่าวสด"
         }
-      ]
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
+        "confidence": 0.95,
+        "businessContext": "TikTok Shop เติบโตอย่างรวดเร็วในไทยภายใน 3 ปี โดยเน้นกลยุทธ์ Discovery Commerce และการสร้างคอนเทนต์เพื่อกระตุ้นการตัดสินใจซื้อ",
+        "whyNow": "การแข่งขันในตลาด E-commerce ไทยรุนแรงขึ้น TikTok Shop จึงต้องเร่งปรับกลยุทธ์คอนเทนต์เพื่อรักษาฐานผู้ใช้งานและยอดขาย",
+        "salesAngle": "แบรนด์ของคุณมีกลยุทธ์การทำคอนเทนต์เพื่อรองรับพฤติกรรม Discovery Commerce บน TikTok Shop อย่างไร",
+        "nextBestAction": "นัดหมายพูดคุยกับผู้บริหารฝ่ายการตลาดเพื่อวิเคราะห์ประสิทธิภาพของคอนเทนต์แคมเปญบนแพลตฟอร์ม",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
     },
     {
-      "id": "f4a3d4a200a1",
-      "brandName": "แฟชั่นเกาหลี MUSINSA STANDARD",
-      "companyName": "แฟชั่นเกาหลี MUSINSA STANDARD",
+      "id": "2a2e21d43435",
+      "brandName": "KFC",
+      "companyName": "KFC",
+      "industry": "Food / QSR",
+      "brandType": "Established / Growing",
+      "thailandEvidence": "KFC ไทยเร่งเครื่องรีเฟรชแบรนด์ ปักหมุดขยายสาขาปีละ 40–50 แห่ง รับศึกตลาดไก่ทอด",
+      "buyingSignal": "Expansion / new branches",
+      "signalDate": "2026-10-20",
+      "whyNow": "KFC ไทยเร่งเครื่องรีเฟรชแบรนด์ ปักหมุดขยายสาขาปีละ 40–50 แห่ง รับศึกตลาดไก่ทอด",
+      "momentum": "Rising",
+      "revenueMinM": 3,
+      "revenueMaxM": 6,
+      "score": 87,
+      "scores": {
+        "thailand_relevance": 18,
+        "buying_signal_strength": 18,
+        "revenue_potential": 16,
+        "ooh_fit": 14,
+        "momentum": 6,
+        "timing": 10,
+        "evidence_quality": 5
+      },
+      "priority": "HOT",
+      "isNew": false,
+      "isUpdated": true,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQOVFSYVBwUlBfRHg0YmVIcURydnp2NHRKM0RfUkN2NFFIdUpOeGo0ZnFaWm82STFSWTNXallwS2lMOEdKOHhxemRlTkdhazVUbjVxZW10dkd4dzBsYUU0TUwydHVDOU13OEhGaUhVX2NReUp5a2s4aWZHdXRUOTFmdjdyTFRGTWU5bHBjbmVMZFFnTmo0dEI0dXhLTDVHWVQ1VkprQUlWNUdNMWNMdXdCNE9SVVlwQUxXdEhtYW0wZFhWWGU1d2NCTkFIcVk5MzRHSHB1eU1sQ0hIMTJEaVpnN1VXMUJ5c0JuSXdtdnpIOTZnMXdpb2xGaGVEZENHRkhCNlZ3UFUwWTlMdkxaTEgxMFhYV1ZyODRvcUZudnQwd1ZDUEhFSkVFV0J4NnJ3cnBGT1dFQmtnZHhwdzlIZ0E?oc=5",
+          "label": "aviNews"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX1RwVUJSeWZfbHltNEF3V285WnVYOTRnZG1ielJmRTRINmxBQkxXYno2a3JMa0R2U004UU1ESGFfc24tZm5Hbkxwb2FJcHJUUjdmakMwQjd3ZnJPYjFLNF8xT05fOWZfNXJvTGF5eDhXOG85aGxYSkVBT0thOVVPWVZGODJ0WWRNMzNPcktjdl9WSThMS0VmR0RlRFB0QUxoc3BxZmg4RTVieWJZRHc?oc=5",
+          "label": "Forbes Thailand"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5c1FqaTcwSkNUTFBUNTE3OHVELTJIX3lVVWlzdkJBWmdmYTlOZWRsSjlCV0ZkZW1BMzhrd201SFd4ckRCb1ptZm9UWlloOUFNVG5NTFpobFhVV1ZSZ3RfRQ?oc=5",
+          "label": "ผู้จัดการออนไลน์"
+        }
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
+        "confidence": 0.95,
+        "businessContext": "KFC ไทยเดินหน้าขยายสาขาใหม่ 40-50 แห่งต่อปี พร้อมปรับภาพลักษณ์แบรนด์และเพิ่มทางเลือกการปรับแต่งรสชาติให้ลูกค้า",
+        "whyNow": "เพื่อรักษาความเป็นผู้นำในตลาดไก่ทอดที่มีการแข่งขันสูงและตอบโจทย์ความต้องการของผู้บริโภคยุคใหม่",
+        "salesAngle": "การขยายสาขาจำนวนมากในแต่ละปีส่งผลต่อการบริหารจัดการประสบการณ์ลูกค้าในแต่ละพื้นที่อย่างไร",
+        "nextBestAction": "ติดต่อฝ่ายพัฒนาธุรกิจเพื่อสอบถามแนวทางการสร้างความสัมพันธ์กับลูกค้าในสาขาใหม่",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
+    },
+    {
+      "id": "38c022ea57eb",
+      "brandName": "MUSINSA STANDARD",
+      "companyName": "MUSINSA STANDARD",
       "industry": "Retail / Fashion",
       "brandType": "Established / Growing",
       "thailandEvidence": "แบรนด์แฟชั่นเกาหลี MUSINSA STANDARD บุกไทย เครือเซ็นทรัลคว้าสิทธิ์ตัวแทนจำหน่าย เตรียมเปิดสาขาแรกปี 2570",
@@ -263,12 +145,23 @@
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRjRyWVUtN0J1UkZ2d2JJOFUyWUJjUVRfdXRuVzM2U0FrakRNenhWQy1BOFlLTlJfcnZiOFU4dVJXMUYyV0dzc0VsNmJqSUcySWhhQkRvSUxQc0sxYTBzY0JCb1lpRGk5UWR2M3hkYUZPR3BuSEhnWkQ4MGI0ZmRVOWVQTFA?oc=5",
           "label": "Forbes Thailand"
         }
-      ]
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
+        "confidence": 0.95,
+        "businessContext": "เครือเซ็นทรัลได้รับสิทธิ์เป็นตัวแทนจำหน่ายแบรนด์แฟชั่นเกาหลี MUSINSA STANDARD และมีแผนเปิดสาขาแรกในปี 2570",
+        "whyNow": "เป็นการขยายพอร์ตโฟลิโอแฟชั่นของเครือเซ็นทรัลเพื่อรองรับความนิยมในสินค้าแฟชั่นเกาหลีในไทย",
+        "salesAngle": "การนำแบรนด์แฟชั่นระดับโลกเข้ามาทำตลาดในไทยมีกลยุทธ์การสร้างการรับรู้ในกลุ่มเป้าหมายอย่างไร",
+        "nextBestAction": "นัดพบทีมการตลาดของเครือเซ็นทรัลเพื่อหารือเกี่ยวกับแผนการเปิดตัวแบรนด์ใหม่",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
     },
     {
-      "id": "894611ba4254",
-      "brandName": "Nara Group เจ้าของ ‘ร้านอาหารไทย’",
-      "companyName": "Nara Group เจ้าของ ‘ร้านอาหารไทย’",
+      "id": "880e5be2a6af",
+      "brandName": "Nara Group",
+      "companyName": "Nara Group",
       "industry": "Food / QSR",
       "brandType": "Established / Growing",
       "thailandEvidence": "Nara Group เจ้าของ ‘ร้านอาหารไทย’ ที่คนไทยไม่ค่อยรู้จัก แต่ต่างชาติรัก มีสาขาทั่วโลก งัดแผนลุยตลาดไทย ลงทุน ‘แบรนด์แมส’ ตอนนี้มี 14 แบรนด์แล้ว",
@@ -296,7 +189,18 @@
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBQWXR0cFNNbWV5VnlhdEROWTJuSjJHa3lBdG5NbGNEUTV1NThQV1FKb2NiYUZ5Y3N3QWJjdWM2NWRfX1RsWDFreFFEUWtFalppd21PSHRqRnBiYkRGcUstTGRZa01YUQ?oc=5",
           "label": "Brand Inside"
         }
-      ]
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
+        "confidence": 0.9,
+        "businessContext": "Nara Group เจ้าของ 14 แบรนด์ร้านอาหารระดับโลก กำลังวางแผนรุกตลาดไทยด้วยกลยุทธ์แบรนด์แมส",
+        "whyNow": "เพื่อขยายฐานธุรกิจในไทยหลังจากประสบความสำเร็จในตลาดต่างประเทศ",
+        "salesAngle": "การปรับกลยุทธ์จากแบรนด์ระดับโลกสู่ตลาดแมสในไทยมีความท้าทายด้านการสื่อสารอย่างไร",
+        "nextBestAction": "ติดต่อฝ่ายบริหารของ Nara Group เพื่อทำความเข้าใจทิศทางการขยายธุรกิจในไทย",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
     },
     {
       "id": "471720cc72bd",
@@ -329,40 +233,18 @@
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMVdRbXozQ3FRRFk3Mm96VHZrVjZIbTB5OFRTUEVPeDBaNkhoT05fZUZqVXplaHNCc3FKV3NLR3U3bU9fTTBzTld0c1hTdXdtYXFINlZuMUs4T1RMbUNPemRLLXJWcU9wY1lUanhobFVjUS1xdTlaMEJDTUMwYlBjdGFMZzBxQ01G?oc=5",
           "label": "spacebar.th"
         }
-      ]
-    },
-    {
-      "id": "b73b1a6e29f3",
-      "brandName": "TSUTAYA BOOKSTORE",
-      "companyName": "TSUTAYA BOOKSTORE",
-      "industry": "Food / QSR",
-      "brandType": "Established / Growing",
-      "thailandEvidence": "TSUTAYA BOOKSTORE บุกไทยแล้ว! เปิดสาขาแรกที่ One Bangkok ร้าน 2 ชั้น 1,000 ตร.ม. มีคาเฟ่ Cocoa Dutch X Wawee เตรียมขยายสาขาต่อ ปักหมุด “เชียงใหม่-ภูเก็ต”",
-      "buyingSignal": "Thailand market entry",
-      "signalDate": "2026-11-13",
-      "whyNow": "TSUTAYA BOOKSTORE บุกไทยแล้ว! เปิดสาขาแรกที่ One Bangkok ร้าน 2 ชั้น 1,000 ตร.ม. มีคาเฟ่ Cocoa Dutch X Wawee เตรียมขยายสาขาต่อ ปักหมุด “เชียงใหม่-ภูเก็ต”",
-      "momentum": "Rising",
-      "revenueMinM": 3,
-      "revenueMaxM": 6,
-      "score": 77,
-      "scores": {
-        "thailand_relevance": 18,
-        "buying_signal_strength": 20,
-        "revenue_potential": 16,
-        "ooh_fit": 14,
-        "momentum": 6,
-        "timing": 10,
-        "evidence_quality": 3
-      },
-      "priority": "HIGH",
-      "isNew": false,
-      "isUpdated": false,
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeVFnSkhsV1FaWEJNRE10M2pvMnVTdHQxTWdnWFZ0TGxEbE5iVUZXWEtNaHRjYmVIWkJRSXRJbHZwMjJKaGFEY3pBOVg5SElZRUs4Z0NXYTBkeTRIbmVqdXBYbDBxSUNNVTBnR0FIZExwNjNDTGtLM0ZNdjJoeWVwUktZcVFNSm5GelFHUXpiQTI0QQ?oc=5",
-          "label": "Forbes Thailand"
-        }
-      ]
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
+        "confidence": 0.95,
+        "businessContext": "สยาม ทาคาชิมายะ นำเข้าแบรนด์แฟชั่นเด็ก MARKEY’S จากญี่ปุ่นเพื่อขยายพอร์ตสินค้าในไทย",
+        "whyNow": "เพื่อตอบสนองความต้องการสินค้าแฟชั่นเด็กคุณภาพสูงในตลาดไทย",
+        "salesAngle": "การนำเข้าแบรนด์เฉพาะทางจากญี่ปุ่นมีกลยุทธ์การเข้าถึงกลุ่มคุณแม่ยุคใหม่ในไทยอย่างไร",
+        "nextBestAction": "นัดหมายทีมบริหารสินค้าของสยาม ทาคาชิมายะ เพื่อสอบถามแผนการตลาดสำหรับแบรนด์ใหม่",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
     },
     {
       "id": "037950b07116",
@@ -399,7 +281,62 @@
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaGpaOXY0c2ZXTnVWMXhhU1pRNVlQdmNRZ2IzZFpmWFkwUWxIdm9xOHZiVUlabnlfU3prcjM3M2FYOWZXVGRZZmlwSlFLZVFlN0tXVEVMM1VOdG9zNjU1V3lxaW9xb0FmYTlVQUdNQURlT1YxSGxpRjRZS2k0M216Qk5FaGVFYVYwQmRsbUxOdTFNcDBpSGo1a0dYV2NJVUpXT2ZrQnZsOVg3R0dn?oc=5",
           "label": "Forbes Thailand"
         }
-      ]
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
+        "confidence": 0.95,
+        "businessContext": "Taobao เร่งเครื่องตลาดไทยด้วยการเพิ่มช่องทางชำระเงิน PromptPay และบริการขนส่งสินค้าชิ้นใหญ่",
+        "whyNow": "เพื่อแก้ปัญหาความเชื่อมั่นและเพิ่มความสะดวกให้ผู้บริโภคไทยในการสั่งซื้อสินค้าจากจีน",
+        "salesAngle": "การปรับปรุงบริการเพื่อรองรับผู้บริโภคไทยมีผลต่อการเพิ่มยอดขายในระยะยาวอย่างไร",
+        "nextBestAction": "นัดพบตัวแทนฝ่ายปฏิบัติการของ Taobao ในไทยเพื่อหารือเกี่ยวกับประสบการณ์ผู้ใช้งาน",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
+    },
+    {
+      "id": "a78d2013a456",
+      "brandName": "North Miznon",
+      "companyName": "North Miznon",
+      "industry": "Food / QSR",
+      "brandType": "Established / Growing",
+      "thailandEvidence": "North Miznon บุกไทย! เปิดสาขาแรกสุขุมวิท ปักหมุดฮับร้านอาหารเมดิเตอร์เรเนียน ดันตลาด Dining Experience รับกำลังซื้อสายไลฟ์สไตล์",
+      "buyingSignal": "Thailand market entry",
+      "signalDate": "2026-12-24",
+      "whyNow": "North Miznon บุกไทย! เปิดสาขาแรกสุขุมวิท ปักหมุดฮับร้านอาหารเมดิเตอร์เรเนียน ดันตลาด Dining Experience รับกำลังซื้อสายไลฟ์สไตล์",
+      "momentum": "Rising",
+      "revenueMinM": 3,
+      "revenueMaxM": 6,
+      "score": 77,
+      "scores": {
+        "thailand_relevance": 18,
+        "buying_signal_strength": 20,
+        "revenue_potential": 16,
+        "ooh_fit": 14,
+        "momentum": 6,
+        "timing": 10,
+        "evidence_quality": 3
+      },
+      "priority": "HIGH",
+      "isNew": false,
+      "isUpdated": false,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VYjFfSWUwNWUwTlpSRW83NjJ5bXN3WHZsclN6TVFkaGM4eVhMcHh6VDgzYlNUa0VsZXRBMGFZWFdRTy1NUjB2WmNxNFczbDBJX0NpclRDUGpUUQ?oc=5",
+          "label": "Thaipost.net"
+        }
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
+        "confidence": 0.95,
+        "businessContext": "North Miznon เปิดสาขาแรกที่สุขุมวิท เพื่อเจาะตลาด Dining Experience และกลุ่มลูกค้าไลฟ์สไตล์",
+        "whyNow": "เพื่อรองรับกำลังซื้อของกลุ่มลูกค้าที่มองหาประสบการณ์การรับประทานอาหารระดับพรีเมียม",
+        "salesAngle": "การสร้างจุดเด่นในตลาดร้านอาหารระดับพรีเมียมในย่านสุขุมวิทมีกลยุทธ์อย่างไร",
+        "nextBestAction": "ติดต่อผู้จัดการร้านเพื่อสอบถามแนวทางการสร้างฐานลูกค้ากลุ่มไลฟ์สไตล์",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
     },
     {
       "id": "215a280d78f7",
@@ -432,7 +369,18 @@
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORFBmNVpzOWxXRXBJclNaRmc4REZXSWdBN2F1c2RBdV8xdkl4R3pMRGdmT2xpbGppU3EtNFhMNXpReUJRd2tZM05kMG9yQ0ZGUUo2alFRZ2ZhUzZiTFE1eWhhcFNsa19sOWIxY1NwblZ4VWNWNHRXTlZPZVcteTZtUU1ZRWtMM2k0Z01OU0JOMXNBYUhVeTVGbE4zUzdjU3k3OWV4Y1RJSQ?oc=5",
           "label": "HeadLight Magazine -"
         }
-      ]
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
+        "confidence": 0.95,
+        "businessContext": "Honda เริ่มผลิต Avancier ในไทย เตรียมเปิดตัว Flagship SUV ขุมพลัง Hybrid ในเดือนธันวาคม",
+        "whyNow": "เพื่อตอบรับเทรนด์รถยนต์ Hybrid และเสริมความแข็งแกร่งในกลุ่ม SUV ระดับบน",
+        "salesAngle": "การเปิดตัวรถยนต์รุ่นเรือธงในกลุ่ม Hybrid มีกลยุทธ์การสื่อสารอย่างไรให้โดนใจกลุ่มเป้าหมาย",
+        "nextBestAction": "ติดต่อฝ่ายการตลาดของ Honda เพื่อสอบถามทิศทางการเปิดตัวผลิตภัณฑ์ใหม่",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
     },
     {
       "id": "7082ceb3393f",
@@ -465,40 +413,62 @@
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rZ1o2NlhlcW4xeGRFZFdpUkZqeDhfeVQwblhvbnk2bndza1ZPTW1iWDN1cGF1VTFYRHBadVQyNDgzZF9PUFNwVEVjS1I3d3VJXzBBdGY5U2FIQWplRUhmdkdfMkUzNkJySFB2YVJoNWlERUhNVDdZMUduWkx5YWM?oc=5",
           "label": "iMoD"
         }
-      ]
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
+        "confidence": 0.95,
+        "businessContext": "กลุ่มธนบุรีได้รับสิทธิ์จำหน่ายรถยนต์ smart เตรียมเปิดตัวรถยนต์ไฟฟ้าพรีเมียม 3 รุ่นในไทย",
+        "whyNow": "เพื่อขยายตลาดรถยนต์ไฟฟ้าพรีเมียมในไทยตามความต้องการของตลาดที่เติบโตขึ้น",
+        "salesAngle": "การนำแบรนด์รถยนต์ไฟฟ้าพรีเมียมเข้ามาทำตลาดในไทยมีกลยุทธ์การสร้างความเชื่อมั่นอย่างไร",
+        "nextBestAction": "นัดพบผู้บริหารกลุ่มธนบุรีเพื่อหารือเกี่ยวกับแผนการเปิดตัวแบรนด์ใหม่",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
     },
     {
-      "id": "a9cce88168b0",
-      "brandName": "Thailand J Food",
-      "companyName": "Thailand J Food",
-      "industry": "Banking / Finance",
+      "id": "17a2af413c43",
+      "brandName": "PALIT",
+      "companyName": "PALIT",
+      "industry": "Entertainment",
       "brandType": "Established / Growing",
-      "thailandEvidence": "เซ็นทรัลพัฒนา เปิดแคมเปญ ‘Thailand J Food Festival 2026’ พลิกเทศกาลเจสู่ไลฟ์สไตล์ของทุกเจน ชวน ‘อีทเจให้จอย’ ยกทัพเจสตรีทฟู้ด – J Market และแบรนด์ชั้นนำภายในศูนย์ฯ เริ่ม 9–18 ต.ค. 69",
-      "buyingSignal": "New campaign",
-      "signalDate": "2026-10-06",
-      "whyNow": "เซ็นทรัลพัฒนา เปิดแคมเปญ ‘Thailand J Food Festival 2026’ พลิกเทศกาลเจสู่ไลฟ์สไตล์ของทุกเจน ชวน ‘อีทเจให้จอย’ ยกทัพเจสตรีทฟู้ด – J Market และแบรนด์ชั้นนำภายในศูนย์ฯ เริ่ม 9–18 ต.ค. 69",
-      "momentum": "Active",
+      "thailandEvidence": "ของขาดก็ไม่อาจต้าน! 'PALIT' ทุ่มงบดัน AI PC เตรียมยึดเบอร์ 1 ในไทย . ผู้ผลิตการ์ดจอระดับโลกอย่าง PALIT (พาลิท) ประกาศเดินเกมรุกครั้งใหญ่กลางงาน Thailand Game Show 2026 ผ่านการผนึกกำลังกับ บริษัท อาชิวา เทคโนโลยี (ประเทศไทย) จำกัด เพื่อสร้างปรากฏการณ์ใหม่ ด้วยการเข้าถึงไลฟ์สไตล์ของเกมเมอร์ชาวไทยแบบครบวงจร ทั้งการปั้นแอมบาสเดอร์สายอนิเมะ การขยายทัพสินค้าสู่ยุค AI PC ตลอดจนแคมเปญเทิร์นการ์ดจอสุดคุ้มที่จะมาช่วยฝ่าวิกฤตสินค้าไอทีขาดตลาด . ความเคลื่อนไหวที่สร้างสีสันที่สุดคือการที่ PALIT เลือกไทยเป็นประเทศแรกในภูมิภาคสำหรับการเปิดตัว RITONA ดิจิทัลแบรนด์แอมบาสเดอร์สาวสไตล์อนิเมะที่เคยประสบความสำเร็จกวาดหัวใจแฟนๆ ในญี่ปุ่น ออสเตรเลีย และยุโรปมาแล้วกว่า 5-6 ปี โดย เบอร์นิช หลิน รองประธานฝ่ายขาย บริษัท พาลิท ไมโครซิสเต็มส์ จำกัด ได้กล่าวถึงเบื้องหลังความสำคัญของตลาดเมืองไทยไว้อย่างน่าสนใจว่า . \"ฉันรู้สึกยินดีมากที่ได้มาเยือนประเทศไทย เพราะที่นี่คือหนึ่งในตลาดที่มีความสำคัญและมีศักยภาพสูงมากสำหรับ PALIT นั่นจึงเป็นเหตุผลที่เราเลือกเปิดตัวแอมบาสเดอร์ RITONA ในไทยเป็นประเทศแรก ผู้บริโภคชาวไทยให้กา",
+      "buyingSignal": "Major product launch",
+      "signalDate": "2026-10-31",
+      "whyNow": "ของขาดก็ไม่อาจต้าน! 'PALIT' ทุ่มงบดัน AI PC เตรียมยึดเบอร์ 1 ในไทย . ผู้ผลิตการ์ดจอระดับโลกอย่าง PALIT (พาลิท) ประกาศเดินเกมรุกครั้งใหญ่กลางงาน Thailand Game Show 2026 ผ่านการผนึกกำลังกับ บริษัท อาชิวา เทคโนโลยี (ประเทศไทย) จำกัด เพื่อสร้างปรากฏการณ์ใหม่ ด้วยการเข้าถึงไลฟ์สไตล์ของเกมเมอร์ชาวไทยแบบครบวงจร ทั้งการปั้นแอมบาสเดอร์สายอนิเมะ การขยายทัพสินค้าสู่ยุค AI PC ตลอดจนแคมเปญเทิร์นการ์ดจอสุดคุ้มที่จะมาช่วยฝ่าวิกฤตสินค้าไอทีขาดตลาด . ความเคลื่อนไหวที่สร้างสีสันที่สุดคือการที่ PALIT เลือกไทยเป็นประเทศแรกในภูมิภาคสำหรับการเปิดตัว RITONA ดิจิทัลแบรนด์แอมบาสเดอร์สาวสไตล์อนิเมะที่เคยประสบความสำเร็จกวาดหัวใจแฟนๆ ในญี่ปุ่น ออสเตรเลีย และยุโรปมาแล้วกว่า 5-6 ปี โดย เบอร์นิช หลิน รองประธานฝ่ายขาย บริษัท พาลิท ไมโครซิสเต็มส์ จำกัด ได้กล่าวถึงเบื้องหลังความสำคัญของตลาดเมืองไทยไว้อย่างน่าสนใจว่า . \"ฉันรู้สึกยินดีมากที่ได้มาเยือนประเทศไทย เพราะที่นี่คือหนึ่งในตลาดที่มีความสำคัญและมีศักยภาพสูงมากสำหรับ PALIT นั่นจึงเป็นเหตุผลที่เราเลือกเปิดตัวแอมบาสเดอร์ RITONA ในไทยเป็นประเทศแรก ผู้บริโภคชาวไทยให้กา",
+      "momentum": "Rising",
       "revenueMinM": 3,
       "revenueMaxM": 6,
-      "score": 75,
+      "score": 76,
       "scores": {
-        "thailand_relevance": 14,
-        "buying_signal_strength": 16,
+        "thailand_relevance": 18,
+        "buying_signal_strength": 19,
         "revenue_potential": 16,
         "ooh_fit": 14,
-        "momentum": 4,
-        "timing": 8,
+        "momentum": 6,
+        "timing": 10,
         "evidence_quality": 3
       },
       "priority": "HIGH",
-      "isNew": true,
+      "isNew": false,
       "isUpdated": false,
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE14RUJqazJRWWlidXN0T24yTHRLRTMyZUNOeHV3V2U3a3Q5WjEyZldQYjlHV2hmT2JnaGZKN0ZUY3AySEthTmxSbjJycDVKNVo0YkpxTldkVGR3eGFad2dWQTJn?oc=5",
-          "label": "efin.finance"
+          "url": "https://news.google.com/rss/articles/CBMi8gZBVV95cUxOcWNCNXhCSWdhUXR6azJadDhGQ3owbzMtYVhoM0s4bGpwWklEOGhsQnN1Y0kzcGhJMGFiREpGUWVUNjVEWnJCUWlFTm5JMmVocy1TSFM0YXpXOHRRNmthRkZsbDhQQTNZQU54N1doOXdNaXpBRkd4Rl9XNXIyNzQ4SzJpUEFZOXRGOHB0YmtCTjJ3WGxHb0IzLTNlUkRWTjBDdFVOVlUxVUVJbVk1V3k1LUZ6MXBOaEw0X2xESVVsbVZzUnNNYVhJNllxc3ZsQ3pwT2R3aE9ESUhXdXdvTWsySktiQTJMSnh0Vmd2V3FYTFdNZVk5ZThYT0FNR3ZfUTJkSldXSXVxWk9VUjBVNzdtdEYxZ0V0a0pBR0NzOUI2SWotcWV5QnRFN3FCcUllWVVFR2NuQy15SGNQdUMzeEZhblVWY2xtemZuaUs1YUk0OWlVZHdUQ29rN1E2QmVDQnlMZkNDcVh3WFh5X0ZXNG5wQVFiSXMzZ0VLME5hSEMzUzVXejBTN2dZTXJva3ViTmt6UGF2Wm12NTM5X3BiN29tWXR4M19nV3N0S1JMY082MUo1dkpMbV95ZDZRal92ZmpsMmtZeTNUZzVVYWVzNDcwY3RFVnBEQi1LR2lZTW1Qcmw0Y0NUaGZoWFdydmo0TWdacUJPX0tOU05maE1WNFpIS05IZmp5Tm9IMXhRZFRWaXNKTkhMdmxoUG5ING9td3BvckgwS29fSmtvdkloUFppV3dmbnd6SWR2dU5MNjNkVllFNFBpMm5GV3d2ZVhVX3RvdEJzaVpDbWJsZFVyTmxHT0p4M0xCYnREX2htSzBPaVJoay01WU5OY2t4UllMNUlPX3l6MDJsN0pmRGJETkJja2ZIOFlib0RfWldKTDR6NGlGMm10TG9YT1d0SEFtYjhJZnpEVU1JRkZhX2lyT0hTaWpfWUhFYTItanpLYkM0anVOeWpXUXl4Xy05VVJZWUFpMFBaMXBXbFVCdHNkWHVhV0NQRFRwVUxxaVljc1Y3ZGxyRElMQi1LazNwRW1pMUF2aVlLNUtTYXlEMUxsSGNoTkNMc2FEOE5TQUtSdWc0Rzc2bkV5MTdyLW9EMFllYnJGS25NbFhiSzVNU19vWUJZUGYyNlR2U2EwQ1hDYWpsWFpGajVRUXNvVFVwdE1vM2xEVkE?oc=5",
+          "label": "Facebook"
         }
-      ]
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
+        "confidence": 0.95,
+        "businessContext": "PALIT รุกตลาดไทยด้วยการเปิดตัว AI PC และแอมบาสเดอร์เสมือน RITONA เพื่อเข้าถึงกลุ่มเกมเมอร์",
+        "whyNow": "เพื่อชิงส่วนแบ่งตลาดในกลุ่มสินค้าไอทีและสร้างความแตกต่างด้วยแบรนด์แอมบาสเดอร์",
+        "salesAngle": "การใช้แอมบาสเดอร์เสมือนในการทำตลาดสินค้าไอทีมีผลต่อการสร้างความผูกพันกับกลุ่มเกมเมอร์อย่างไร",
+        "nextBestAction": "นัดหมายทีมการตลาดของ PALIT เพื่อหารือเกี่ยวกับกลยุทธ์การสร้างแบรนด์ผ่านแอมบาสเดอร์",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
     },
     {
       "id": "492859f43b0c",
@@ -531,7 +501,18 @@
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pdE9DUnZudnpCSnQtaURBakR3QkpZUDlpOGRyWHBmSFVXdFYza3RFeVB2aHZaMEI4M3BIbzVJUHZGOFpBMkxPRk5ZZU5RVGNPN1J5VQ?oc=5",
           "label": "Marketeer Online"
         }
-      ]
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
+        "confidence": 0.95,
+        "businessContext": "แบรนด์แฟชั่นจากจีนเปิดสาขาแรกในเอเชียตะวันออกเฉียงใต้ที่สยามเซ็นเตอร์ พร้อมเปิดตัวสินค้าคอลเลกชันพิเศษสำหรับตลาดไทย",
+        "whyNow": "เป็นการขยายฐานธุรกิจสู่ภูมิภาคโดยใช้ไทยเป็นจุดยุทธศาสตร์แรก",
+        "salesAngle": "แบรนด์มีแผนการสื่อสารการตลาดอย่างไรเพื่อสร้างการรับรู้ในกลุ่มลูกค้าแฟชั่นไทยช่วงเปิดตัวสาขาแรก",
+        "nextBestAction": "นัดหมายเพื่อสอบถามถึงกลยุทธ์การสร้างแบรนด์และการทำตลาดสำหรับสินค้าคอลเลกชันพิเศษ",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
     },
     {
       "id": "379fc0d5299a",
@@ -564,44 +545,62 @@
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9YbG5xZHlnLXhOV0lMZU1EcVhRR1ZrU3loa1B5QWhNZlpUeTlmZlBjMUN6ZG8zN1ByZFFPRDQ1RXkwNG9ScDBuam5POHRlWmtvYk04eQ?oc=5",
           "label": "Marketeer Online"
         }
-      ]
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
+        "confidence": 0.85,
+        "businessContext": "PAÑPURI ประสบความสำเร็จในการขยายตลาดน้ำหอมไปต่างประเทศอย่างญี่ปุ่นและจีน โดยมีรายได้รวมกว่า 1.4 พันล้านบาท",
+        "whyNow": "ตลาดในประเทศเริ่มอิ่มตัว ทำให้แบรนด์ต้องเร่งขยายตลาดต่างประเทศเพื่อสร้างการเติบโต",
+        "salesAngle": "แบรนด์มีแนวทางในการรักษาฐานลูกค้าในไทยอย่างไรในขณะที่มุ่งเน้นการขยายตลาดต่างประเทศ",
+        "nextBestAction": "ติดต่อสอบถามถึงทิศทางการตลาดในประเทศและการรักษาความสัมพันธ์กับลูกค้ากลุ่มพรีเมียม",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
     },
     {
-      "id": "45b7596b84d2",
-      "brandName": "Amaze Super App",
-      "companyName": "Amaze Super App",
-      "industry": "E-Commerce / Platform",
+      "id": "85a5aed4461e",
+      "brandName": "Komeda",
+      "companyName": "Komeda",
+      "industry": "Food / QSR",
       "brandType": "Established / Growing",
-      "thailandEvidence": "Amaze Super App ฉลองสมาชิกครบ 5 ล้านราย เดินหน้าจัดอีเว้นท์ใหญ่แคมเปญ “Amaze Food ฟรีเวอออร์” ผนึก 30 แบรนด์ดังคืนกำไรให้คนไทย [PR]",
-      "buyingSignal": "New campaign",
-      "signalDate": "2026-12-08",
-      "whyNow": "Amaze Super App ฉลองสมาชิกครบ 5 ล้านราย เดินหน้าจัดอีเว้นท์ใหญ่แคมเปญ “Amaze Food ฟรีเวอออร์” ผนึก 30 แบรนด์ดังคืนกำไรให้คนไทย [PR]",
-      "momentum": "Active",
-      "revenueMinM": 1.5,
-      "revenueMaxM": 4,
+      "thailandEvidence": "Komeda’s Coffee คาเฟ่ดังญี่ปุ่นเปิดสาขาแรกอโศก ดึงเสน่ห์คาเฟ่นั่งยาวสู้ตลาดร้านกาแฟ ใช้ไทยเป็นฐานขยายตลาดอาเซียน",
+      "buyingSignal": "Expansion / new branches",
+      "signalDate": "2026-11-20",
+      "whyNow": "Komeda’s Coffee คาเฟ่ดังญี่ปุ่นเปิดสาขาแรกอโศก ดึงเสน่ห์คาเฟ่นั่งยาวสู้ตลาดร้านกาแฟ ใช้ไทยเป็นฐานขยายตลาดอาเซียน",
+      "momentum": "Rising",
+      "revenueMinM": 3,
+      "revenueMaxM": 6,
       "score": 75,
       "scores": {
-        "thailand_relevance": 14,
-        "buying_signal_strength": 16,
-        "revenue_potential": 14,
+        "thailand_relevance": 18,
+        "buying_signal_strength": 18,
+        "revenue_potential": 16,
         "ooh_fit": 14,
-        "momentum": 4,
-        "timing": 8,
-        "evidence_quality": 5
+        "momentum": 6,
+        "timing": 10,
+        "evidence_quality": 3
       },
       "priority": "HIGH",
       "isNew": false,
-      "isUpdated": true,
+      "isUpdated": false,
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ERHFvbW41SU9FNEIzTGlQby0wUE1sWEI4SW1ocXY1WjVtT3JHdFRocFl1eEdFQl9fN2lnWUtlWElUSTJ2ekt2ckVmYTlsNjBQY2pVWXlKUWdwWlNRWEFqdVJzTFZkSG9BaXl2eC1sa0ZKd1E?oc=5",
-          "label": "Brand Buffet"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLSC1IYjVmT3h1QWVMSHNIRjZLNjk4STZnb2RidjhpMjZ0TjgtOUNIVkVHLUpRd1QzSE9Sd1JlVkpnRk80ZDRaLWNNUWd6alRXR1VFRG5xakRXQQ?oc=5",
-          "label": "Thaipost.net"
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5BenRycWFPNFBTaDN4VFU1WUpka1U3Vkdnd3NFUk11SEZUblN5LWdySDEyYUpqb2dRX1I0M1pVNlZRRnNiWW5XQW1LeUIwV3U5bDJLcg?oc=5",
+          "label": "Marketeer Online"
         }
-      ]
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
+        "confidence": 0.95,
+        "businessContext": "Komeda’s Coffee เปิดสาขาแรกที่อโศก โดยใช้ไทยเป็นฐานในการขยายธุรกิจสู่ตลาดอาเซียน",
+        "whyNow": "ต้องการสร้างฐานที่มั่นในไทยเพื่อรองรับการขยายตัวในระดับภูมิภาค",
+        "salesAngle": "แบรนด์มีกลยุทธ์ในการสร้างความแตกต่างในตลาดร้านกาแฟไทยที่มีการแข่งขันสูงอย่างไร",
+        "nextBestAction": "นัดหมายเพื่อพูดคุยถึงแผนการขยายสาขาและกลยุทธ์การเข้าถึงกลุ่มลูกค้าในไทย",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
     },
     {
       "id": "dfa4386abf78",
@@ -634,7 +633,18 @@
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5tNTZqUnhuUUNLQ1pyaklDeTFwNGNOZzNNMVlFd2p0bzQwcUtqWVI5RzZaVFZGZ0JDS2c1NW4yOWlEZUF1ajQ0NC1xVjlUUnZTNmprRUFSR1VLTW5aN0E?oc=5",
           "label": "Thairath.co.th"
         }
-      ]
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
+        "confidence": 0.95,
+        "businessContext": "MERCEDES-BENZ วางแผนเปิดตัวรถยนต์ใหม่ 40 รุ่นในช่วงปี 2570-2571 โดยให้ความสำคัญกับไทยในฐานะฐานการผลิตยานยนต์ไฟฟ้า",
+        "whyNow": "เป็นการเตรียมความพร้อมระยะยาวเพื่อยึดตำแหน่งผู้นำในตลาดรถยนต์ไฟฟ้า",
+        "salesAngle": "แบรนด์มีกลยุทธ์การสื่อสารการตลาดอย่างไรเพื่อรองรับการเปิดตัวรถยนต์รุ่นใหม่จำนวนมากในอนาคต",
+        "nextBestAction": "นัดหมายเพื่อพูดคุยถึงทิศทางการตลาดและการเตรียมความพร้อมสำหรับกลุ่มยานยนต์ไฟฟ้า",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
     },
     {
       "id": "a9af3ccc97d2",
@@ -667,12 +677,23 @@
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSUFlRzFCNlFqckl3dEYyMEtCSFBnbEdGdFdtSVUyNVlad1JPVnZXVXp1VDdwTEZ5UTBVUkhHVWMybjN5Y0EtcGlVekNLWG9LMnBsMGd1Ukt2MHN1YkxKVEF4WWdNSnVkanNzWmFlTEJGOTJWR2JLMG9ZWUVpMHFQSTIzeG9pMVI2QlZveS1VN1RoT3lfNGF4Um1wWlprRTZRRHc?oc=5",
           "label": "Autostation.com"
         }
-      ]
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
+        "confidence": 0.95,
+        "businessContext": "GAC Thailand เปิดตัวรถยนต์รุ่นใหม่ GAC AION i60 พร้อมประกาศกลยุทธ์ Thailand Action 2.0 ในงาน Motor Expo 2026",
+        "whyNow": "ใช้โอกาสจากงานแสดงรถยนต์เพื่อเปิดตัวสินค้าและกลยุทธ์ใหม่",
+        "salesAngle": "แบรนด์มีแผนการสร้างความเชื่อมั่นให้กับผู้บริโภคไทยภายใต้กลยุทธ์ Thailand Action 2.0 อย่างไร",
+        "nextBestAction": "นัดหมายเพื่อสอบถามถึงรายละเอียดกลยุทธ์การตลาดและการสนับสนุนการขายรถยนต์รุ่นใหม่",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
     },
     {
       "id": "4954ccf587d7",
-      "brandName": "JOURNAL",
-      "companyName": "JOURNAL",
+      "brandName": "Journal",
+      "companyName": "Journal",
       "industry": "Beauty / Personal Care",
       "brandType": "Established / Growing",
       "thailandEvidence": "JOURNAL กางแผนรุกตลาดน้ำหอมไทย ดัน Body Mist เจาะกลุ่ม Gen Z",
@@ -701,14 +722,202 @@
           "label": "thansettakij"
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MTURTeEVEOG1EQTN3OXlyWHFqSFdza043dUpBeFYzTkk4SzdvcVpTVkJyOEJ0RGs5bFRBRDVwaklWTV9EaHI1WkRXMHVoZllaV0NSeEtyemNYUQ?oc=5",
-          "label": "thaipost.net"
-        },
-        {
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03S1VxdHpuOG9hOHFOWksxRjJlRkpnM1dnSXlZVWU3dUhaVWM2eXNWQlc0dkM5cGRuRXQzcGNYY2JJUlcyQUJWZEMwQkloemlxX1gteQ?oc=5",
           "label": "Marketeer Online"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MTURTeEVEOG1EQTN3OXlyWHFqSFdza043dUpBeFYzTkk4SzdvcVpTVkJyOEJ0RGs5bFRBRDVwaklWTV9EaHI1WkRXMHVoZllaV0NSeEtyemNYUQ?oc=5",
+          "label": "thaipost.net"
+        }
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
+        "confidence": 0.95,
+        "businessContext": "JOURNAL รุกตลาดน้ำหอมไทยด้วยการเปิดตัว Body Mist เจาะกลุ่ม Gen Z และดึงพรีเซนเตอร์ชื่อดังมาสร้างกระแส",
+        "whyNow": "ต้องการขยายฐานลูกค้าสู่กลุ่มคนรุ่นใหม่และเพิ่มส่วนแบ่งการตลาดน้ำหอมไทย",
+        "salesAngle": "แบรนด์มีแผนการใช้สื่อและกิจกรรมการตลาดอย่างไรเพื่อสนับสนุนการเปิดตัวสินค้าใหม่ในกลุ่ม Gen Z",
+        "nextBestAction": "นัดหมายเพื่อสอบถามถึงกลยุทธ์การสื่อสารการตลาดสำหรับสินค้าใหม่",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
+    },
+    {
+      "id": "0a25ba599131",
+      "brandName": "UPDATE",
+      "companyName": "UPDATE",
+      "industry": "Property",
+      "brandType": "Emerging / Social-first",
+      "thailandEvidence": "UPDATE: เปิดอินไซต์ผู้บริโภคยุคใหม่ ไม่กลัวแพง แต่กลัวไม่คุ้ม บทพิสูจน์ YUZU โอมากาเสะ คอร์ส 1.5-2 หมื่นบาท ยังขายดี คลื่นลูกใหญ่กำลังซัดเข้าใส่ธุรกิจร้านอาหารญี่ปุ่นในประเทศไทย เมื่อต้องเผชิญศึกหนักรอบด้าน ทั้งสภาวะเศรษฐกิจฝืดเคือง กำลังซื้อที่ชะลอตัว และตัวแปรอย่าง ‘ค่าเงินเยนอ่อนค่า’ ที่เปิดโอกาสให้คนไทยบินไปสัมผัสประสบการณ์ต้นตำรับถึงญี่ปุ่นได้ง่ายขึ้นในราคาที่สบายกระเป๋า ปัจจัยดังกล่าวส่งผลให้สูตรสำเร็จเดิมๆ ไม่ว่าจะเป็นรสชาติที่ดีหรือกระแสไวรัล เริ่มเสื่อมมนต์ขลังลง ทางรอดเดียวของผู้ประกอบการในวันนี้คือการ \"พลิกเกม\" สร้างเอกลักษณ์ที่เลียนแบบได้ยาก พร้อมยังต้องบริหารจัดการต้นทุนที่แม่นยำกว่าเดิม THE STANDARD WEALTH มีโอกาสร่วมวงสัมภาษณ์ ปรมินทร์ เปรื่องเมธางกูร ประธานเจ้าหน้าที่บริหาร บริษัท ส้มพาสุข จำกัด หรือ YUZU GROUP ถึงก้าวต่อไปหลังดำเนินธุรกิจครบ 8 ปี กับการรับมือกับปัจจัยลบต่างๆ ที่เกิดขึ้น 🟠 บทเรียนจากไฟไหม้ สู่การเติบโตแบบ ‘เร็วแต่ชัวร์’ ปรมินทร์ย้อนภาพจุดเปลี่ยนสำคัญในช่วงปลายปี 2567 ถึงต้นปี 2568 เมื่อบริษัทต้องเผชิญเหตุไม่คาดฝันจากไฟฟ้าลัดวงจรจนเกิดเพลิงไหม้ถึง 2",
+      "buyingSignal": "Rebrand",
+      "signalDate": "2026-12-14",
+      "whyNow": "UPDATE: เปิดอินไซต์ผู้บริโภคยุคใหม่ ไม่กลัวแพง แต่กลัวไม่คุ้ม บทพิสูจน์ YUZU โอมากาเสะ คอร์ส 1.5-2 หมื่นบาท ยังขายดี คลื่นลูกใหญ่กำลังซัดเข้าใส่ธุรกิจร้านอาหารญี่ปุ่นในประเทศไทย เมื่อต้องเผชิญศึกหนักรอบด้าน ทั้งสภาวะเศรษฐกิจฝืดเคือง กำลังซื้อที่ชะลอตัว และตัวแปรอย่าง ‘ค่าเงินเยนอ่อนค่า’ ที่เปิดโอกาสให้คนไทยบินไปสัมผัสประสบการณ์ต้นตำรับถึงญี่ปุ่นได้ง่ายขึ้นในราคาที่สบายกระเป๋า ปัจจัยดังกล่าวส่งผลให้สูตรสำเร็จเดิมๆ ไม่ว่าจะเป็นรสชาติที่ดีหรือกระแสไวรัล เริ่มเสื่อมมนต์ขลังลง ทางรอดเดียวของผู้ประกอบการในวันนี้คือการ \"พลิกเกม\" สร้างเอกลักษณ์ที่เลียนแบบได้ยาก พร้อมยังต้องบริหารจัดการต้นทุนที่แม่นยำกว่าเดิม THE STANDARD WEALTH มีโอกาสร่วมวงสัมภาษณ์ ปรมินทร์ เปรื่องเมธางกูร ประธานเจ้าหน้าที่บริหาร บริษัท ส้มพาสุข จำกัด หรือ YUZU GROUP ถึงก้าวต่อไปหลังดำเนินธุรกิจครบ 8 ปี กับการรับมือกับปัจจัยลบต่างๆ ที่เกิดขึ้น 🟠 บทเรียนจากไฟไหม้ สู่การเติบโตแบบ ‘เร็วแต่ชัวร์’ ปรมินทร์ย้อนภาพจุดเปลี่ยนสำคัญในช่วงปลายปี 2567 ถึงต้นปี 2568 เมื่อบริษัทต้องเผชิญเหตุไม่คาดฝันจากไฟฟ้าลัดวงจรจนเกิดเพลิงไหม้ถึง 2",
+      "momentum": "Exploding",
+      "revenueMinM": 3,
+      "revenueMaxM": 6,
+      "score": 72,
+      "scores": {
+        "thailand_relevance": 14,
+        "buying_signal_strength": 15,
+        "revenue_potential": 16,
+        "ooh_fit": 14,
+        "momentum": 10,
+        "timing": 8,
+        "evidence_quality": 5
+      },
+      "priority": "HIGH",
+      "isNew": false,
+      "isUpdated": false,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwdBVV95cUxObjJwTUc1djBKOGpLb2R5NEtyYzB1Q2xubHMxVktlNUNEOThaYktKZy02MFZ4ZzBYMDlxUkcxUmpfU0JTNXBlNl96X0FqbEZvMGlpM2cyQ25jNUV3XzVnZHhoclNsMlNlOWlJV2FkV2x4OEtBY3AxcEpMdHF5X3g1eVFCSjA0dEQwbi1MUTQwdkN3bl9MQmJCNWN5aTlPVjk4Y1l4SnkxSTNVWWJzRExkRGtCdm1CWHk0cEJSTGFKVERZLTFPVFMxNHVVRklhQXpST0VwalhOTVJWdlc1bEFIdkF2cWh1YUVPWkhSWWNfZDhFUUlLYmNTQXRwN0FoMU1HZFhIb3NvNzI4TnBSQzNuMGR2cWFqbXNYT2F6MWtHMFVSQnR0bEpNb0NwdUpta2w0czZKRm9vN2JoSjNBQTk4UktLRGRDZUtoZWozemg3NTZYbUYwM21MVkx3cS14NzNjanplZnFiY1Z4RlRGcUVRRU0wdV9jdmVseXZsSzQ3eXVOU2VwWlVmTy1yY3IyOHZJbHBUeTJJeXNIWnhhYlVBaXBDS0puLUlEM1N3UXN0TmVPRkJNdVprVWszOUZnTnlpUjRUR280RmpROTktTEx0emo3N2c2dHhWWmtWV2w2QnhsU0ZuT3VqZE1TdjAxZDlBeGI5NFNrT3N3RFF4OFo4ZUtFSWZxR2xCQmVaam92VS1VNHg5UVFqWmZsXzd5bVpIWTdRNXFvcFBrM2YxekZGQ1hRMXJJb2VnaW1VWnZHMnU3dHhKSTZTbkRSYUtta0xUektqRjRQMnBSeHA1b2tSd0U5c0hyYWdBenQtdHdGNnJyQ2ZyajQ3ZENRT3Ffd05EaWhONVlucUtITWhtaGw1LWRWdDFEZE1WZDQ5ZE5xSzhQemhHaG8teWxRUERYdGRJNE1Kei1hQnQ3aUxHcWJTTXVUY0tDR2xfTjlIV3hQbk5kenNiNFVIR0xOZ2Z4bW1jYXFVdm82Q3lURkROVVlDTVZpMVd6ZUU4NGZvV09xc29iYWFZdHE1dnJKUTNHSGF2Sk1WUGphb1RoaElZcVNIOEVvOXJmcWpteTRjSHV5emNxN1o2Nm9HbmN0MHU2dzhOM1pjVnpuR3NXY1VPTktTbDlDMG9LcUZMSHJlUl81SUdNc3Zsbm8tMmFaS1Yya3psVVgwdHB0VjYtSjhsT190M0NraE1aZlNZWWJN?oc=5",
+          "label": "Facebook"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMioAVBVV95cUxNc3hQaXUwbUNXY1hfNVB2QmhTOHN5a01vb2h0b1NuWXJPWnhoaWRWNjR3ejA2MHlXZ0F6SjNmaG1vVEF4OTdiT2V0MFdZdnlkSEs2U0dGenZRWWp6Q3dWZEllWGZYRUJkd0RxOG1BdW1aVGlGcHJfZ2dYZ2ZNUzh5QWdHRS1UVGJUYWhUSnlxWFNJdENQc0RyOEpYMkJ1eUNGTDBmRF9aVC0tc3pWckRiUDBwcm01OWMtX2JnTm9uTVBuMmV5cF8tMDhSNXh5QXFyYk9VbnBaRUF0Q2ItSm9VSEVFWkRlQ1FHUGFfZHBZRmRLaGYtanJVd3cwZG9xaXFWSkRzUnA4LWpaekR1R3gzXzJtUkZveE9hVGozaWFuTnhVcEFNeTV3V0JzYWtjYXFyODJxVHZyeVZDR0JvQV90a2g4LUNYeHFsTGFYZ2x5RkNOMmJ0WmY0b0NmbHZ6SXFKd2l5VkMwbXB2aUFJWUtSdDFMb29xVEdwNlY3dXBIZmdYWnJwNU15ZDJXdXdQU2pPT3pRM3BlYm9pY1lpNjZOeU1icWdBbDR4LXdrV19zSFI1NWkxN0dxMUw4NEE2TkNiOXdvNDY3dEQ1RlRJLVpMc252azZqZVlIYi12djJXYmE5V1IzQ3BVc3Boc2ZyQzNWdFh1cklkZGdKYzhtdmhrUlJiMFJoVXFnbmNuRkVlM09VdTl5NkJiNDY0SF9iU05EX3ZCU0E5TnFZVnZIR2dsYUx0TnFjR1hHMVNjQTdicW43S253X19Idy01bmlvblRKVkpZYmQtMm9za1BNZ3F3QXduMEoySDV0X3BpT2toNzF0b0pVMnNGUE9ZRDRjNDJ0M3J1YkZTRURoVzhfaV9jT252RXpJMjYtRmRlNmhZMTI?oc=5",
+          "label": "Facebook"
         }
       ]
+    },
+    {
+      "id": "0b3768e5b4cd",
+      "brandName": "Thaimart",
+      "companyName": "Thaimart",
+      "industry": "E-Commerce / Platform",
+      "brandType": "Established / Growing",
+      "thailandEvidence": "นอท พันธ์ธวัช’ เดินเกม Thaimart เปิด 4 กลยุทธ์ใหม่ ดัน Marketplace ไทย ชู Affiliate ค่าคอมฯ สูงสุด 50%",
+      "buyingSignal": "Major product launch",
+      "signalDate": "2026-11-09",
+      "whyNow": "นอท พันธ์ธวัช’ เดินเกม Thaimart เปิด 4 กลยุทธ์ใหม่ ดัน Marketplace ไทย ชู Affiliate ค่าคอมฯ สูงสุด 50%",
+      "momentum": "Active",
+      "revenueMinM": 3,
+      "revenueMaxM": 6,
+      "score": 72,
+      "scores": {
+        "thailand_relevance": 14,
+        "buying_signal_strength": 19,
+        "revenue_potential": 16,
+        "ooh_fit": 14,
+        "momentum": 4,
+        "timing": 10,
+        "evidence_quality": 5
+      },
+      "priority": "HIGH",
+      "isNew": false,
+      "isUpdated": false,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ydF9ZWUI5a3VQZE5tWWdkYTliNEdpYkxpT1QwZXpIaFpyR05fY3FXdjJ0QWJTVVFxSDJPbHgzVUplMjVpckV5RE5QZTNoc0F6RExIVzZRRThucjRaUlpCXzV0WWZuekE2Rm1YYg?oc=5",
+          "label": "workpointtoday.com"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QX1otT1RwczJtcFdYWHBuMG5tb3daY0JOWHQ5QkhiWVQ3bUF3ZDczckd1aDBlQkFPR0pSUm8yQ2hYZm8xS21jTFlTaHhnTkNkN0R6TXN5YlMtQ0xFRFZ4NnBVdW0wUlZJclE?oc=5",
+          "label": "bangkokbiznews"
+        }
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
+        "confidence": 0.9,
+        "businessContext": "Thaimart ประกาศ 4 กลยุทธ์ใหม่และเปิดตัวพรีเซนเตอร์คู่แรกเพื่อกระตุ้นยอดขายผ่านระบบ Affiliate",
+        "whyNow": "ต้องการเร่งการเติบโตของ Marketplace ในช่วงครบ 120 วันของการดำเนินงาน",
+        "salesAngle": "แบรนด์มีแผนการบริหารจัดการระบบ Affiliate เพื่อดึงดูดพาร์ทเนอร์และผู้ใช้งานอย่างไร",
+        "nextBestAction": "นัดหมายเพื่อสอบถามถึงแผนการตลาดและการขยายฐานผู้ใช้งานผ่านระบบ Affiliate",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
+    },
+    {
+      "id": "dd9a4a5ca5bc",
+      "brandName": "คิง เพาเวอร์",
+      "companyName": "คิง เพาเวอร์",
+      "industry": "Beauty / Personal Care",
+      "brandType": "Established / Growing",
+      "thailandEvidence": "คิง เพาเวอร์ เปิดตัว ‘GATE TO GLOW’ รับเทรนด์ความงามเอเชีย",
+      "buyingSignal": "Major product launch",
+      "signalDate": "2026-12-09",
+      "whyNow": "คิง เพาเวอร์ เปิดตัว ‘GATE TO GLOW’ รับเทรนด์ความงามเอเชีย",
+      "momentum": "Active",
+      "revenueMinM": 3,
+      "revenueMaxM": 6,
+      "score": 70,
+      "scores": {
+        "thailand_relevance": 14,
+        "buying_signal_strength": 19,
+        "revenue_potential": 16,
+        "ooh_fit": 14,
+        "momentum": 4,
+        "timing": 10,
+        "evidence_quality": 3
+      },
+      "priority": "HIGH",
+      "isNew": false,
+      "isUpdated": false,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5faDhpdEhDTXBoU09tdVFHcWY1TUQxQTlyYXJqM0FHTkNJdkdHVndMZlh4bzBGZTctbHVGWFA2ZnI1Y21lanhiNXZWdlAwRDVEVUZRYTVtZVI5NzQ2YVFKX0VSSEp1dUE?oc=5",
+          "label": "The Bangkok Insight"
+        }
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
+        "confidence": 0.9,
+        "businessContext": "คิง เพาเวอร์ เปิดตัว 'GATE TO GLOW' เพื่อตอบรับเทรนด์ความงามในเอเชีย",
+        "whyNow": "เพื่อรองรับความต้องการของนักท่องเที่ยวและผู้บริโภคที่สนใจเทรนด์ความงาม",
+        "salesAngle": "การปรับตัวตามเทรนด์ความงามเอเชียมีผลต่อการจัดสรรพื้นที่และสินค้าในร้านค้าปลีกอย่างไร",
+        "nextBestAction": "นัดหมายฝ่ายการตลาดเพื่อสอบถามถึงแนวทางการพัฒนาโซนสินค้าความงามใหม่",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
+    },
+    {
+      "id": "ee477751f52b",
+      "brandName": "VOYAH",
+      "companyName": "VOYAH",
+      "industry": "Consumer / Other",
+      "brandType": "Established / Growing",
+      "thailandEvidence": "VOYAH เดินหน้ารุกตลาดโลก เปิดตัวฮ่องกง เตรียมเสริมรุ่นย่อยในไทย",
+      "buyingSignal": "Thailand market entry",
+      "signalDate": "2026-12-21",
+      "whyNow": "VOYAH เดินหน้ารุกตลาดโลก เปิดตัวฮ่องกง เตรียมเสริมรุ่นย่อยในไทย",
+      "momentum": "Active",
+      "revenueMinM": 1.5,
+      "revenueMaxM": 4,
+      "score": 70,
+      "scores": {
+        "thailand_relevance": 18,
+        "buying_signal_strength": 20,
+        "revenue_potential": 13,
+        "ooh_fit": 10,
+        "momentum": 4,
+        "timing": 10,
+        "evidence_quality": 5
+      },
+      "priority": "HIGH",
+      "isNew": false,
+      "isUpdated": false,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HMEtQWWdJNkpGXzUzaVFva1FvdkRwOVdEcjYwUEF2MGh0M1pXSFFhX2tLckN3VWNsM2RERHoyTTBZQ2xlSnBnMFlHajgxb0pPNzVuVTJn?oc=5",
+          "label": "bangkokbiznews"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PNVgwUTVFeGgyZGp5ZjdONFZSb3oyZlZoRWFkNTRDa0U4YW40R3hPV20xajRqQzBMMHpjMFJQbVJVUG53MEVmVFYtWHotblZUS2xwbDJ3?oc=5",
+          "label": "bangkokbiznews"
+        }
+      ],
+      "ai": {
+        "status": "validated",
+        "model": "gemini-3.1-flash-lite",
+        "confidence": 0.95,
+        "businessContext": "VOYAH แบรนด์รถยนต์ไฟฟ้ากำลังรุกตลาดโลกและมีแผนเสริมรุ่นย่อยรวมถึงการผลิตแบบ CKD ในประเทศไทย",
+        "whyNow": "บริษัทกำลังขยายฐานการผลิตและทำตลาดในภูมิภาคเอเชียรวมถึงไทยอย่างจริงจัง",
+        "salesAngle": "การวางกลยุทธ์การผลิตในประเทศ (CKD) มีผลต่อการแข่งขันในตลาดรถยนต์ไฟฟ้าไทยอย่างไร",
+        "nextBestAction": "ติดต่อตัวแทนฝ่ายพัฒนาธุรกิจเพื่อสอบถามถึงแผนการดำเนินงานในประเทศไทย",
+        "sourceBasis": "Public RSS headlines only",
+        "interpretation": "AI analysis / sales hypothesis; verify against source"
+      }
     }
   ]
 }
