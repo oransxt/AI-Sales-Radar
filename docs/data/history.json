@@ -611,8 +611,8 @@
     },
     "thaimart": {
       "firstSeen": "2026-08-15",
-      "lastSeen": "2027-01-01",
-      "timesDetected": 32,
+      "lastSeen": "2027-01-02",
+      "timesDetected": 33,
       "lastSignalHash": "259f20a9fa",
       "lastSignal": "Major product launch"
     },
@@ -1199,8 +1199,8 @@
     },
     "journal": {
       "firstSeen": "2026-09-01",
-      "lastSeen": "2027-01-01",
-      "timesDetected": 11,
+      "lastSeen": "2027-01-02",
+      "timesDetected": 12,
       "lastSignalHash": "427914d9ed",
       "lastSignal": "Major product launch"
     },
@@ -1486,8 +1486,8 @@
     },
     "kfc": {
       "firstSeen": "2026-09-15",
-      "lastSeen": "2027-01-01",
-      "timesDetected": 45,
+      "lastSeen": "2027-01-02",
+      "timesDetected": 46,
       "lastSignalHash": "fb508c75bf",
       "lastSignal": "Expansion / new branches"
     },
@@ -1696,8 +1696,8 @@
     },
     "กลุ่มธนบุรี": {
       "firstSeen": "2026-09-25",
-      "lastSeen": "2027-01-01",
-      "timesDetected": 68,
+      "lastSeen": "2027-01-02",
+      "timesDetected": 69,
       "lastSignalHash": "3693777278",
       "lastSignal": "Major product launch"
     },
@@ -2319,8 +2319,8 @@
     },
     "w.management": {
       "firstSeen": "2026-10-23",
-      "lastSeen": "2027-01-01",
-      "timesDetected": 19,
+      "lastSeen": "2027-01-02",
+      "timesDetected": 20,
       "lastSignalHash": "bed5070eb7",
       "lastSignal": "Thailand market entry"
     },
@@ -2466,8 +2466,8 @@
     },
     "taobao": {
       "firstSeen": "2026-10-30",
-      "lastSeen": "2027-01-01",
-      "timesDetected": 34,
+      "lastSeen": "2027-01-02",
+      "timesDetected": 35,
       "lastSignalHash": "9fd4bde42d",
       "lastSignal": "Thailand market entry"
     },
@@ -2942,8 +2942,8 @@
     },
     "nara group": {
       "firstSeen": "2026-11-20",
-      "lastSeen": "2027-01-01",
-      "timesDetected": 28,
+      "lastSeen": "2027-01-02",
+      "timesDetected": 29,
       "lastSignalHash": "44667c28dd",
       "lastSignal": "Thailand market entry"
     },
@@ -2970,8 +2970,8 @@
     },
     "komeda": {
       "firstSeen": "2026-11-21",
-      "lastSeen": "2027-01-01",
-      "timesDetected": 5,
+      "lastSeen": "2027-01-02",
+      "timesDetected": 6,
       "lastSignalHash": "7df65bb8fd",
       "lastSignal": "Expansion / new branches"
     },
@@ -2984,8 +2984,8 @@
     },
     "แฟชั่นเกาหลี musinsa standard": {
       "firstSeen": "2026-11-22",
-      "lastSeen": "2026-12-29",
-      "timesDetected": 11,
+      "lastSeen": "2027-01-02",
+      "timesDetected": 12,
       "lastSignalHash": "de56cdedd1",
       "lastSignal": "Thailand market entry"
     },
@@ -3012,8 +3012,8 @@
     },
     "honda avancier": {
       "firstSeen": "2026-11-22",
-      "lastSeen": "2027-01-01",
-      "timesDetected": 23,
+      "lastSeen": "2027-01-02",
+      "timesDetected": 24,
       "lastSignalHash": "85d65e35b2",
       "lastSignal": "Major product launch"
     },
@@ -3523,10 +3523,10 @@
     },
     "pa": {
       "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-30",
-      "timesDetected": 4,
-      "lastSignalHash": "a62149b214",
-      "lastSignal": "Thailand market entry"
+      "lastSeen": "2027-01-02",
+      "timesDetected": 5,
+      "lastSignalHash": "987fe598f7",
+      "lastSignal": "Expansion / new branches"
     },
     "ส.อ.ท. ผนึก 8 พันธมิตรการเงิน": {
       "firstSeen": "2026-12-17",
@@ -3551,8 +3551,8 @@
     },
     "gwm wey v9x": {
       "firstSeen": "2026-12-18",
-      "lastSeen": "2027-01-01",
-      "timesDetected": 9,
+      "lastSeen": "2027-01-02",
+      "timesDetected": 10,
       "lastSignalHash": "92281accec",
       "lastSignal": "Thailand market entry"
     },
@@ -3565,8 +3565,8 @@
     },
     "lepas thailand": {
       "firstSeen": "2026-12-18",
-      "lastSeen": "2027-01-01",
-      "timesDetected": 3,
+      "lastSeen": "2027-01-02",
+      "timesDetected": 4,
       "lastSignalHash": "c6e900c8a3",
       "lastSignal": "Major product launch"
     },
@@ -3593,17 +3593,17 @@
     },
     "จุฬาเฮิร์บ": {
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-20",
-      "timesDetected": 3,
-      "lastSignalHash": "7f7f4333d2",
+      "lastSeen": "2027-01-02",
+      "timesDetected": 4,
+      "lastSignalHash": "f2bbbd8b6c",
       "lastSignal": "Major product launch"
     },
     "yuzu group": {
       "firstSeen": "2026-12-20",
-      "lastSeen": "2026-12-26",
-      "timesDetected": 5,
+      "lastSeen": "2027-01-02",
+      "timesDetected": 6,
       "lastSignalHash": "466a57acda",
-      "lastSignal": "Expansion / new branches"
+      "lastSignal": "Rebrand"
     },
     "royal-d": {
       "firstSeen": "2026-12-20",
@@ -3642,8 +3642,8 @@
     },
     "สยาม ทาคาชิมายะ": {
       "firstSeen": "2026-12-25",
-      "lastSeen": "2027-01-01",
-      "timesDetected": 7,
+      "lastSeen": "2027-01-02",
+      "timesDetected": 8,
       "lastSignalHash": "19c1e1df16",
       "lastSignal": "Thailand market entry"
     },
@@ -3670,15 +3670,15 @@
     },
     "palit": {
       "firstSeen": "2026-12-27",
-      "lastSeen": "2027-01-01",
-      "timesDetected": 5,
+      "lastSeen": "2027-01-02",
+      "timesDetected": 6,
       "lastSignalHash": "65a6b34c85",
       "lastSignal": "Major product launch"
     },
     "universal bag duo": {
       "firstSeen": "2026-12-27",
-      "lastSeen": "2027-01-01",
-      "timesDetected": 3,
+      "lastSeen": "2027-01-02",
+      "timesDetected": 4,
       "lastSignalHash": "143753b79e",
       "lastSignal": "Major product launch"
     },
@@ -3730,6 +3730,20 @@
       "timesDetected": 1,
       "lastSignalHash": "451dd14253",
       "lastSignal": "New campaign"
+    },
+    "centel": {
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "timesDetected": 1,
+      "lastSignalHash": "710fa4e8ff",
+      "lastSignal": "Rebrand"
+    },
+    "เชสเตอร์’ รีเฟรชแบรนด์": {
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "timesDetected": 1,
+      "lastSignalHash": "ba830b2a38",
+      "lastSignal": "Major product launch"
     }
   }
 }
